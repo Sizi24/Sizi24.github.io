@@ -49,18 +49,18 @@ const jsonld = [{
     <p class="empty" id="leer" role="status" aria-live="polite" hidden data-bogeys={data.bogeys.join(',')}
       data-none={L('Kein Finish gefunden. Gesucht wird von 2 bis 170.', 'No finish found. Scores go from 2 to 170.')}
       data-bogey={L('# ist ein Bogey: dafür gibt es kein Finish mit drei Darts.', '# is a bogey: there is no three-dart finish for it.')}></p>
-    <p class="legend">{L('T = Triple, D = Doppel, Zahl allein = Single, Bull = 50, 25 = Single Bull.', 'T = treble, D = double, number alone = single, Bull = 50, 25 = outer bull.')}</p>
+    <p class="legend">{L('T = Triple, D = Doppel, Zahl allein = Single, Bull = 50, 25 = Single Bull.', 'T = treble, D = double, number alone = single, Bull = 50, 25 = outer bull.')}<span class="noprint">{L(' Tippe auf einen Rest für Weg und Warum.', ' Tap a score for the route and the why.')}</span></p>
     <nav class="jump noprint" id="jump" aria-label={L('Springen zu', 'Jump to')}>{JUMP.map((n) => <a href={'#r' + n}>{n}</a>)}</nav>
     <ul class="rows" id="rows" style={`--prow:${Math.ceil((rows.length + groupAt.size) / 3)}`}>
       {rows.map((r) => (<>
         {groupAt.has(r) && <li class="grp" aria-hidden="true">{groupAt.get(r)}</li>}
-        <li class="row" data-n={r} id={'r' + r}>
-          <span class="n">{r}</span>
+        <li class="row lnk" data-n={r} id={'r' + r}>
+          <span class="n"><a href={(lang === 'de' ? '/checkout/' : '/en/checkout/') + r + '/'} aria-label={L(`${r}: Weg und Warum`, `${r}: route and why`)}>{r}</a></span>
           <span class="rt"><Route codes={first[r]} value /></span>
         </li>
       </>))}
     </ul>
-    <div class="card bogey"><b>{L('Kein Finish mit drei Darts (Bogeys):', 'No three-dart finish (bogeys):')}</b> <span style="color:var(--t72)">{data.bogeys.join(', ')}.</span></div>
+    <div class="card bogey"><b>{L('Kein Finish mit drei Darts (Bogeys):', 'No three-dart finish (bogeys):')}</b> <span style="color:var(--t72)">{data.bogeys.map((b, i) => <>{i > 0 && ', '}<a href={(lang === 'de' ? '/checkout/' : '/en/checkout/') + b + '/'}>{b}</a></>)}.</span></div>
     <div class="card route-mail noprint"><p>{L('Siehst du einen Weg anders? Schreib uns an ', 'See a route differently? Email us at ')}<a href={routeMail}>{SUPPORT_MAIL}</a>{L('. Jede Nachricht wird gelesen.', '. We read every message.')}</p></div>
     <p class="print-foot print-only">{L('Nicht nachschlagen, sondern können: Die App Dardo übt jeden Rest mit dir. dardoapp.com', 'Don’t look it up, know it: the Dardo app practises every score with you. dardoapp.com')}</p>
     <div class="card app-card noprint">

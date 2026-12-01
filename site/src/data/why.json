@@ -1,0 +1,4847 @@
+{
+ "de": {
+  "10": {
+   "alts": [],
+   "miss": [
+    "1|D5|5|5|1 · D2"
+   ],
+   "route": "D5",
+   "why": [
+    "Gerade Zahl bis 40: direkt auf die D5.",
+    "Trifft der Dart auf D5 nur die Single 5, bleiben 5, und das ist ungerade: Dafür brauchst du zwei Darts."
+   ]
+  },
+  "100": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|80|T20 · D10",
+    "2|D20|20|20|D10"
+   ],
+   "route": "T20 · D20",
+   "why": [
+    "1. Dart: 100 − T20 = 40  ·  2. Dart: D20",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 40.",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10."
+   ]
+  },
+  "101": {
+   "alts": [
+    "T17 · Bull"
+   ],
+   "miss": [
+    "1|T20|20|81|T19 · D12",
+    "2|9|-|32|D16"
+   ],
+   "route": "T20 · 9 · D16",
+   "why": [
+    "1. Dart: 101 − T20 = 41  ·  2. Dart: 41 − 9 = 32  ·  3. Dart: D16",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 41.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8.",
+    "Alternative mit zwei Darts: T17 · Bull. Das spart einen Dart, aber das Bull ist ein kleines Ziel."
+   ]
+  },
+  "102": {
+   "alts": [
+    "T20 · 6 · D18"
+   ],
+   "miss": [
+    "1|T20|20|82|Bull · D16",
+    "2|10|-|32|D16"
+   ],
+   "route": "T20 · 10 · D16",
+   "why": [
+    "1. Dart: 102 − T20 = 42  ·  2. Dart: 42 − 10 = 32  ·  3. Dart: D16",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 42.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8.",
+    "Alternative, auch richtig: T20 · 6 · D18"
+   ]
+  },
+  "103": {
+   "alts": [
+    "T19 · 6 · D20",
+    "T20 · 11 · D16"
+   ],
+   "miss": [
+    "1|T20|20|83|T17 · D16",
+    "2|3|-|40|D20"
+   ],
+   "route": "T20 · 3 · D20",
+   "why": [
+    "1. Dart: 103 − T20 = 43  ·  2. Dart: 43 − 3 = 40  ·  3. Dart: D20",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 43.",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10.",
+    "Alternative, auch richtig: T19 · 6 · D20"
+   ]
+  },
+  "104": {
+   "alts": [
+    "T18 · Bull",
+    "T16 · 16 · D20"
+   ],
+   "miss": [
+    "1|T18|18|86|T18 · D16",
+    "2|18|-|32|D16"
+   ],
+   "route": "T18 · 18 · D16",
+   "why": [
+    "1. Dart: 104 − T18 = 50  ·  2. Dart: 50 − 18 = 32  ·  3. Dart: D16",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8.",
+    "Alternative mit zwei Darts: T18 · Bull. Das spart einen Dart, aber das Bull ist ein kleines Ziel."
+   ]
+  },
+  "105": {
+   "alts": [
+    "T19 · 16 · D16"
+   ],
+   "miss": [
+    "1|T20|20|85|T15 · D20",
+    "2|13|-|32|D16"
+   ],
+   "route": "T20 · 13 · D16",
+   "why": [
+    "1. Dart: 105 − T20 = 45  ·  2. Dart: 45 − 13 = 32  ·  3. Dart: D16",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 45.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8.",
+    "Alternative, auch richtig: T19 · 16 · D16"
+   ]
+  },
+  "106": {
+   "alts": [
+    "T20 · 14 · D16",
+    "T20 · 10 · D18"
+   ],
+   "miss": [
+    "1|T20|20|86|T18 · D16",
+    "2|6|-|40|D20"
+   ],
+   "route": "T20 · 6 · D20",
+   "why": [
+    "1. Dart: 106 − T20 = 46  ·  2. Dart: 46 − 6 = 40  ·  3. Dart: D20",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 46.",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10.",
+    "Alternative, auch richtig: T20 · 14 · D16"
+   ]
+  },
+  "107": {
+   "alts": [
+    "T19 · Bull"
+   ],
+   "miss": [
+    "1|T19|19|88|T20 · D14",
+    "2|18|-|32|D16"
+   ],
+   "route": "T19 · 18 · D16",
+   "why": [
+    "1. Dart: 107 − T19 = 50  ·  2. Dart: 50 − 18 = 32  ·  3. Dart: D16",
+    "107 ist ungerade: Das ungerade T19 macht den Rest gerade (50).",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8.",
+    "Alternative mit zwei Darts: T19 · Bull. Das spart einen Dart, aber das Bull ist ein kleines Ziel."
+   ]
+  },
+  "108": {
+   "alts": [
+    "T19 · 19 · D16"
+   ],
+   "miss": [
+    "1|T20|20|88|T20 · D14",
+    "2|16|-|32|D16"
+   ],
+   "route": "T20 · 16 · D16",
+   "why": [
+    "1. Dart: 108 − T20 = 48  ·  2. Dart: 48 − 16 = 32  ·  3. Dart: D16",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 48.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8.",
+    "Alternative, auch richtig: T19 · 19 · D16"
+   ]
+  },
+  "109": {
+   "alts": [
+    "T20 · 9 · D20",
+    "T19 · 12 · D20"
+   ],
+   "miss": [
+    "1|T20|20|89|T19 · D16",
+    "2|17|-|32|D16"
+   ],
+   "route": "T20 · 17 · D16",
+   "why": [
+    "1. Dart: 109 − T20 = 49  ·  2. Dart: 49 − 17 = 32  ·  3. Dart: D16",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 49.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8.",
+    "Alternative, auch richtig: T20 · 9 · D20"
+   ]
+  },
+  "11": {
+   "alts": [],
+   "miss": [
+    "1|3|-|8|D4",
+    "2|D4|4|4|D2"
+   ],
+   "route": "3 · D4",
+   "why": [
+    "1. Dart: 11 − 3 = 8  ·  2. Dart: D4",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "Trifft der Dart auf D4 nur die Single 4, bleiben 4 = D2."
+   ]
+  },
+  "110": {
+   "alts": [
+    "T20 · Bull",
+    "T20 · 18 · D16"
+   ],
+   "miss": [
+    "1|T20|20|90|T20 · D15",
+    "2|10|-|40|D20"
+   ],
+   "route": "T20 · 10 · D20",
+   "why": [
+    "1. Dart: 110 − T20 = 50  ·  2. Dart: 50 − 10 = 40  ·  3. Dart: D20",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 50.",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10.",
+    "Alternative mit zwei Darts: T20 · Bull. Das spart einen Dart, aber das Bull ist ein kleines Ziel."
+   ]
+  },
+  "111": {
+   "alts": [
+    "T19 · 14 · D20"
+   ],
+   "miss": [
+    "1|T20|20|91|T17 · D20",
+    "2|11|-|40|D20"
+   ],
+   "route": "T20 · 11 · D20",
+   "why": [
+    "1. Dart: 111 − T20 = 51  ·  2. Dart: 51 − 11 = 40  ·  3. Dart: D20",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 51.",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10.",
+    "Alternative, auch richtig: T19 · 14 · D20"
+   ]
+  },
+  "112": {
+   "alts": [
+    "T20 · 20 · D16"
+   ],
+   "miss": [
+    "1|T20|20|92|T20 · D16",
+    "2|12|-|40|D20"
+   ],
+   "route": "T20 · 12 · D20",
+   "why": [
+    "1. Dart: 112 − T20 = 52  ·  2. Dart: 52 − 12 = 40  ·  3. Dart: D20",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 52.",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10.",
+    "Alternative, auch richtig: T20 · 20 · D16"
+   ]
+  },
+  "113": {
+   "alts": [
+    "T20 · 13 · D20"
+   ],
+   "miss": [
+    "1|T19|19|94|T18 · D20",
+    "2|16|-|40|D20"
+   ],
+   "route": "T19 · 16 · D20",
+   "why": [
+    "1. Dart: 113 − T19 = 56  ·  2. Dart: 56 − 16 = 40  ·  3. Dart: D20",
+    "113 ist ungerade: Das ungerade T19 macht den Rest gerade (56).",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10.",
+    "Alternative, auch richtig: T20 · 13 · D20"
+   ]
+  },
+  "114": {
+   "alts": [
+    "T18 · 20 · D20"
+   ],
+   "miss": [
+    "1|T20|20|94|T18 · D20",
+    "2|14|-|40|D20"
+   ],
+   "route": "T20 · 14 · D20",
+   "why": [
+    "1. Dart: 114 − T20 = 54  ·  2. Dart: 54 − 14 = 40  ·  3. Dart: D20",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 54.",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10.",
+    "Alternative, auch richtig: T18 · 20 · D20"
+   ]
+  },
+  "115": {
+   "alts": [
+    "T19 · 18 · D20"
+   ],
+   "miss": [
+    "1|T20|20|95|T19 · D19",
+    "2|15|-|40|D20"
+   ],
+   "route": "T20 · 15 · D20",
+   "why": [
+    "1. Dart: 115 − T20 = 55  ·  2. Dart: 55 − 15 = 40  ·  3. Dart: D20",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 55.",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10.",
+    "Alternative, auch richtig: T19 · 18 · D20"
+   ]
+  },
+  "116": {
+   "alts": [
+    "T19 · 19 · D20"
+   ],
+   "miss": [
+    "1|T20|20|96|T20 · D18",
+    "2|16|-|40|D20"
+   ],
+   "route": "T20 · 16 · D20",
+   "why": [
+    "1. Dart: 116 − T20 = 56  ·  2. Dart: 56 − 16 = 40  ·  3. Dart: D20",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 56.",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10.",
+    "Alternative, auch richtig: T19 · 19 · D20"
+   ]
+  },
+  "117": {
+   "alts": [
+    "T19 · 20 · D20"
+   ],
+   "miss": [
+    "1|T20|20|97|T19 · D20",
+    "2|17|-|40|D20"
+   ],
+   "route": "T20 · 17 · D20",
+   "why": [
+    "1. Dart: 117 − T20 = 57  ·  2. Dart: 57 − 17 = 40  ·  3. Dart: D20",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 57.",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10.",
+    "Alternative, auch richtig: T19 · 20 · D20"
+   ]
+  },
+  "118": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|98|T20 · D19",
+    "2|18|-|40|D20"
+   ],
+   "route": "T20 · 18 · D20",
+   "why": [
+    "1. Dart: 118 − T20 = 58  ·  2. Dart: 58 − 18 = 40  ·  3. Dart: D20",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 58.",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10."
+   ]
+  },
+  "119": {
+   "alts": [
+    "T19 · 12 · Bull",
+    "T19 · T10 · D16"
+   ],
+   "miss": [
+    "1|T19|19|100|T20 · D20",
+    "2|T12|12|50|Bull"
+   ],
+   "route": "T19 · T12 · D13",
+   "why": [
+    "1. Dart: 119 − T19 = 62  ·  2. Dart: 62 − T12 = 26  ·  3. Dart: D13",
+    "119 ist ungerade: Das ungerade T19 macht den Rest gerade (62).",
+    "Trifft der Dart auf D13 nur die Single 13, bleiben 13, und das ist ungerade: Dafür brauchst du zwei Darts.",
+    "Alternative, auch richtig: T19 · 12 · Bull"
+   ]
+  },
+  "12": {
+   "alts": [],
+   "miss": [
+    "1|D6|6|6|D3"
+   ],
+   "route": "D6",
+   "why": [
+    "Gerade Zahl bis 40: direkt auf die D6.",
+    "Trifft der Dart auf D6 nur die Single 6, bleiben 6 = D3."
+   ]
+  },
+  "120": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|100|T20 · D20",
+    "2|20|-|40|D20"
+   ],
+   "route": "T20 · 20 · D20",
+   "why": [
+    "1. Dart: 120 − T20 = 60  ·  2. Dart: 60 − 20 = 40  ·  3. Dart: D20",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 60.",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10."
+   ]
+  },
+  "121": {
+   "alts": [
+    "T20 · 11 · Bull",
+    "T17 · T10 · D20"
+   ],
+   "miss": [
+    "1|T20|20|101|T17 · Bull",
+    "2|T11|11|50|Bull"
+   ],
+   "route": "T20 · T11 · D14",
+   "why": [
+    "1. Dart: 121 − T20 = 61  ·  2. Dart: 61 − T11 = 28  ·  3. Dart: D14",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 61.",
+    "Trifft der Dart auf D14 nur die Single 14, bleiben 14 = D7.",
+    "Alternative, auch richtig: T20 · 11 · Bull"
+   ]
+  },
+  "122": {
+   "alts": [
+    "T18 · 18 · Bull",
+    "T18 · T20 · D4"
+   ],
+   "miss": [
+    "1|T18|18|104|T18 · Bull",
+    "2|T18|18|50|Bull"
+   ],
+   "route": "T18 · T18 · D7",
+   "why": [
+    "1. Dart: 122 − T18 = 68  ·  2. Dart: 68 − T18 = 14  ·  3. Dart: D7",
+    "Trifft der Dart auf D7 nur die Single 7, bleiben 7, und das ist ungerade: Dafür brauchst du zwei Darts.",
+    "Alternative, auch richtig: T18 · 18 · Bull"
+   ]
+  },
+  "123": {
+   "alts": [
+    "T19 · 16 · Bull"
+   ],
+   "miss": [
+    "1|T19|19|104|T18 · Bull",
+    "2|T16|16|50|Bull"
+   ],
+   "route": "T19 · T16 · D9",
+   "why": [
+    "1. Dart: 123 − T19 = 66  ·  2. Dart: 66 − T16 = 18  ·  3. Dart: D9",
+    "123 ist ungerade: Das ungerade T19 macht den Rest gerade (66).",
+    "Trifft der Dart auf D9 nur die Single 9, bleiben 9, und das ist ungerade: Dafür brauchst du zwei Darts.",
+    "Alternative, auch richtig: T19 · 16 · Bull"
+   ]
+  },
+  "124": {
+   "alts": [
+    "T20 · 14 · Bull",
+    "T20 · T16 · D8"
+   ],
+   "miss": [
+    "1|T20|20|104|T18 · Bull",
+    "2|T14|14|50|Bull"
+   ],
+   "route": "T20 · T14 · D11",
+   "why": [
+    "1. Dart: 124 − T20 = 64  ·  2. Dart: 64 − T14 = 22  ·  3. Dart: D11",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 64.",
+    "Trifft der Dart auf D11 nur die Single 11, bleiben 11, und das ist ungerade: Dafür brauchst du zwei Darts.",
+    "Alternative, auch richtig: T20 · 14 · Bull"
+   ]
+  },
+  "125": {
+   "alts": [
+    "Bull · T17 · D12",
+    "T18 · T13 · D16"
+   ],
+   "miss": [
+    "1|25|-|100|T20 · D20",
+    "2|T20|20|80|-"
+   ],
+   "route": "25 · T20 · D20",
+   "why": [
+    "1. Dart: 125 − 25 = 100  ·  2. Dart: 100 − T20 = 40  ·  3. Dart: D20",
+    "Die 25 lässt genau 100: T20 · D20.",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10.",
+    "Alternative, auch richtig: Bull · T17 · D12"
+   ]
+  },
+  "126": {
+   "alts": [
+    "T19 · 19 · Bull"
+   ],
+   "miss": [
+    "1|T19|19|107|T19 · Bull",
+    "2|T19|19|50|Bull"
+   ],
+   "route": "T19 · T19 · D6",
+   "why": [
+    "1. Dart: 126 − T19 = 69  ·  2. Dart: 69 − T19 = 12  ·  3. Dart: D6",
+    "Trifft der Dart auf D6 nur die Single 6, bleiben 6 = D3.",
+    "Alternative, auch richtig: T19 · 19 · Bull"
+   ]
+  },
+  "127": {
+   "alts": [
+    "T20 · 17 · Bull"
+   ],
+   "miss": [
+    "1|T20|20|107|T19 · Bull",
+    "2|T17|17|50|Bull"
+   ],
+   "route": "T20 · T17 · D8",
+   "why": [
+    "1. Dart: 127 − T20 = 67  ·  2. Dart: 67 − T17 = 16  ·  3. Dart: D8",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 67.",
+    "D8 lässt sich gut halbieren: 8 → 4 → 2 → 1. Trifft der Dart auf D8 nur die Single 8, bleiben 8 = D4.",
+    "Alternative, auch richtig: T20 · 17 · Bull"
+   ]
+  },
+  "128": {
+   "alts": [
+    "18 · T20 · Bull",
+    "T18 · T18 · D10"
+   ],
+   "miss": [
+    "1|T18|18|110|T20 · Bull",
+    "2|T14|14|60|-"
+   ],
+   "route": "T18 · T14 · D16",
+   "why": [
+    "1. Dart: 128 − T18 = 74  ·  2. Dart: 74 − T14 = 32  ·  3. Dart: D16",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8.",
+    "Alternative, auch richtig: 18 · T20 · Bull"
+   ]
+  },
+  "129": {
+   "alts": [
+    "19 · T20 · Bull",
+    "T20 · T19 · D6"
+   ],
+   "miss": [
+    "1|T19|19|110|T20 · Bull",
+    "2|T16|16|56|-"
+   ],
+   "route": "T19 · T16 · D12",
+   "why": [
+    "1. Dart: 129 − T19 = 72  ·  2. Dart: 72 − T16 = 24  ·  3. Dart: D12",
+    "129 ist ungerade: Das ungerade T19 macht den Rest gerade (72).",
+    "Trifft der Dart auf D12 nur die Single 12, bleiben 12 = D6.",
+    "Alternative, auch richtig: 19 · T20 · Bull"
+   ]
+  },
+  "13": {
+   "alts": [],
+   "miss": [
+    "1|5|-|8|D4",
+    "2|D4|4|4|D2"
+   ],
+   "route": "5 · D4",
+   "why": [
+    "1. Dart: 13 − 5 = 8  ·  2. Dart: D4",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "Trifft der Dart auf D4 nur die Single 4, bleiben 4 = D2."
+   ]
+  },
+  "130": {
+   "alts": [
+    "T20 · 20 · Bull",
+    "T20 · T18 · D8"
+   ],
+   "miss": [
+    "1|T20|20|110|T20 · Bull",
+    "2|T20|20|50|Bull"
+   ],
+   "route": "T20 · T20 · D5",
+   "why": [
+    "1. Dart: 130 − T20 = 70  ·  2. Dart: 70 − T20 = 10  ·  3. Dart: D5",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 70.",
+    "Trifft der Dart auf D5 nur die Single 5, bleiben 5, und das ist ungerade: Dafür brauchst du zwei Darts.",
+    "Alternative, auch richtig: T20 · 20 · Bull"
+   ]
+  },
+  "131": {
+   "alts": [
+    "T19 · T14 · D16"
+   ],
+   "miss": [
+    "1|T20|20|111|-",
+    "2|T13|13|58|-"
+   ],
+   "route": "T20 · T13 · D16",
+   "why": [
+    "1. Dart: 131 − T20 = 71  ·  2. Dart: 71 − T13 = 32  ·  3. Dart: D16",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 71.",
+    "Nur die Single 20 lässt 111, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8.",
+    "Alternative, auch richtig: T19 · T14 · D16"
+   ]
+  },
+  "132": {
+   "alts": [
+    "25 · T19 · Bull",
+    "Bull · Bull · D16",
+    "Bull · T14 · D20"
+   ],
+   "miss": [
+    "1|T20|20|112|-",
+    "2|T16|16|56|-"
+   ],
+   "route": "T20 · T16 · D12",
+   "why": [
+    "1. Dart: 132 − T20 = 72  ·  2. Dart: 72 − T16 = 24  ·  3. Dart: D12",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 72.",
+    "Nur die Single 20 lässt 112, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "Trifft der Dart auf D12 nur die Single 12, bleiben 12 = D6.",
+    "Alternative, auch richtig: 25 · T19 · Bull"
+   ]
+  },
+  "133": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|113|-",
+    "2|T19|19|54|-"
+   ],
+   "route": "T20 · T19 · D8",
+   "why": [
+    "1. Dart: 133 − T20 = 73  ·  2. Dart: 73 − T19 = 16  ·  3. Dart: D8",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 73.",
+    "Nur die Single 20 lässt 113, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "D8 lässt sich gut halbieren: 8 → 4 → 2 → 1. Trifft der Dart auf D8 nur die Single 8, bleiben 8 = D4."
+   ]
+  },
+  "134": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|114|-",
+    "2|T14|14|60|-"
+   ],
+   "route": "T20 · T14 · D16",
+   "why": [
+    "1. Dart: 134 − T20 = 74  ·  2. Dart: 74 − T14 = 32  ·  3. Dart: D16",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 74.",
+    "Nur die Single 20 lässt 114, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8."
+   ]
+  },
+  "135": {
+   "alts": [
+    "25 · T20 · Bull",
+    "Bull · T15 · D20"
+   ],
+   "miss": [
+    "1|T20|20|115|-",
+    "2|T17|17|58|-"
+   ],
+   "route": "T20 · T17 · D12",
+   "why": [
+    "1. Dart: 135 − T20 = 75  ·  2. Dart: 75 − T17 = 24  ·  3. Dart: D12",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 75.",
+    "Nur die Single 20 lässt 115, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "Trifft der Dart auf D12 nur die Single 12, bleiben 12 = D6.",
+    "Alternative, auch richtig: 25 · T20 · Bull"
+   ]
+  },
+  "136": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|116|-",
+    "2|T20|20|56|-"
+   ],
+   "route": "T20 · T20 · D8",
+   "why": [
+    "1. Dart: 136 − T20 = 76  ·  2. Dart: 76 − T20 = 16  ·  3. Dart: D8",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 76.",
+    "Nur die Single 20 lässt 116, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "D8 lässt sich gut halbieren: 8 → 4 → 2 → 1. Trifft der Dart auf D8 nur die Single 8, bleiben 8 = D4."
+   ]
+  },
+  "137": {
+   "alts": [
+    "T19 · T16 · D16"
+   ],
+   "miss": [
+    "1|T20|20|117|-",
+    "2|T19|19|58|-"
+   ],
+   "route": "T20 · T19 · D10",
+   "why": [
+    "1. Dart: 137 − T20 = 77  ·  2. Dart: 77 − T19 = 20  ·  3. Dart: D10",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 77.",
+    "Nur die Single 20 lässt 117, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "Trifft der Dart auf D10 nur die Single 10, bleiben 10 = D5.",
+    "Alternative, auch richtig: T19 · T16 · D16"
+   ]
+  },
+  "138": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|118|-",
+    "2|T18|18|60|-"
+   ],
+   "route": "T20 · T18 · D12",
+   "why": [
+    "1. Dart: 138 − T20 = 78  ·  2. Dart: 78 − T18 = 24  ·  3. Dart: D12",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 78.",
+    "Nur die Single 20 lässt 118, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "Trifft der Dart auf D12 nur die Single 12, bleiben 12 = D6."
+   ]
+  },
+  "139": {
+   "alts": [
+    "T20 · T19 · D11",
+    "T20 · T13 · D20"
+   ],
+   "miss": [
+    "1|T19|19|120|-",
+    "2|T14|14|68|-"
+   ],
+   "route": "T19 · T14 · D20",
+   "why": [
+    "1. Dart: 139 − T19 = 82  ·  2. Dart: 82 − T14 = 40  ·  3. Dart: D20",
+    "139 ist ungerade: Das ungerade T19 macht den Rest gerade (82).",
+    "Nur die Single 19 lässt 120, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10.",
+    "Alternative, auch richtig: T20 · T19 · D11"
+   ]
+  },
+  "14": {
+   "alts": [],
+   "miss": [
+    "1|D7|7|7|3 · D2"
+   ],
+   "route": "D7",
+   "why": [
+    "Gerade Zahl bis 40: direkt auf die D7.",
+    "Trifft der Dart auf D7 nur die Single 7, bleiben 7, und das ist ungerade: Dafür brauchst du zwei Darts."
+   ]
+  },
+  "140": {
+   "alts": [
+    "T20 · T16 · D16"
+   ],
+   "miss": [
+    "1|T20|20|120|-",
+    "2|T20|20|60|-"
+   ],
+   "route": "T20 · T20 · D10",
+   "why": [
+    "1. Dart: 140 − T20 = 80  ·  2. Dart: 80 − T20 = 20  ·  3. Dart: D10",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 80.",
+    "Nur die Single 20 lässt 120, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "Trifft der Dart auf D10 nur die Single 10, bleiben 10 = D5.",
+    "Alternative, auch richtig: T20 · T16 · D16"
+   ]
+  },
+  "141": {
+   "alts": [
+    "T17 · T18 · D18"
+   ],
+   "miss": [
+    "1|T20|20|121|-",
+    "2|T19|19|62|-"
+   ],
+   "route": "T20 · T19 · D12",
+   "why": [
+    "1. Dart: 141 − T20 = 81  ·  2. Dart: 81 − T19 = 24  ·  3. Dart: D12",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 81.",
+    "Nur die Single 20 lässt 121, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "Trifft der Dart auf D12 nur die Single 12, bleiben 12 = D6.",
+    "Alternative, auch richtig: T17 · T18 · D18"
+   ]
+  },
+  "142": {
+   "alts": [
+    "T20 · T18 · D14"
+   ],
+   "miss": [
+    "1|T20|20|122|-",
+    "2|T14|14|68|-"
+   ],
+   "route": "T20 · T14 · D20",
+   "why": [
+    "1. Dart: 142 − T20 = 82  ·  2. Dart: 82 − T14 = 40  ·  3. Dart: D20",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 82.",
+    "Nur die Single 20 lässt 122, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10.",
+    "Alternative, auch richtig: T20 · T18 · D14"
+   ]
+  },
+  "143": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|123|-",
+    "2|T17|17|66|-"
+   ],
+   "route": "T20 · T17 · D16",
+   "why": [
+    "1. Dart: 143 − T20 = 83  ·  2. Dart: 83 − T17 = 32  ·  3. Dart: D16",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 83.",
+    "Nur die Single 20 lässt 123, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8."
+   ]
+  },
+  "144": {
+   "alts": [
+    "T18 · T18 · D18"
+   ],
+   "miss": [
+    "1|T20|20|124|-",
+    "2|T20|20|64|-"
+   ],
+   "route": "T20 · T20 · D12",
+   "why": [
+    "1. Dart: 144 − T20 = 84  ·  2. Dart: 84 − T20 = 24  ·  3. Dart: D12",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 84.",
+    "Nur die Single 20 lässt 124, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "Trifft der Dart auf D12 nur die Single 12, bleiben 12 = D6.",
+    "Alternative, auch richtig: T18 · T18 · D18"
+   ]
+  },
+  "145": {
+   "alts": [
+    "T20 · T19 · D14"
+   ],
+   "miss": [
+    "1|T20|20|125|-",
+    "2|T15|15|70|-"
+   ],
+   "route": "T20 · T15 · D20",
+   "why": [
+    "1. Dart: 145 − T20 = 85  ·  2. Dart: 85 − T15 = 40  ·  3. Dart: D20",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 85.",
+    "Nur die Single 20 lässt 125, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10.",
+    "Alternative, auch richtig: T20 · T19 · D14"
+   ]
+  },
+  "146": {
+   "alts": [
+    "T19 · T19 · D16"
+   ],
+   "miss": [
+    "1|T20|20|126|-",
+    "2|T18|18|68|-"
+   ],
+   "route": "T20 · T18 · D16",
+   "why": [
+    "1. Dart: 146 − T20 = 86  ·  2. Dart: 86 − T18 = 32  ·  3. Dart: D16",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 86.",
+    "Nur die Single 20 lässt 126, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8.",
+    "Alternative, auch richtig: T19 · T19 · D16"
+   ]
+  },
+  "147": {
+   "alts": [
+    "T19 · T18 · D18"
+   ],
+   "miss": [
+    "1|T20|20|127|-",
+    "2|T17|17|70|-"
+   ],
+   "route": "T20 · T17 · D18",
+   "why": [
+    "1. Dart: 147 − T20 = 87  ·  2. Dart: 87 − T17 = 36  ·  3. Dart: D18",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 87.",
+    "Nur die Single 20 lässt 127, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "Trifft der Dart auf D18 nur die Single 18, bleiben 18 = D9.",
+    "Alternative, auch richtig: T19 · T18 · D18"
+   ]
+  },
+  "148": {
+   "alts": [
+    "T20 · T20 · D14"
+   ],
+   "miss": [
+    "1|T20|20|128|-",
+    "2|T16|16|72|-"
+   ],
+   "route": "T20 · T16 · D20",
+   "why": [
+    "1. Dart: 148 − T20 = 88  ·  2. Dart: 88 − T16 = 40  ·  3. Dart: D20",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 88.",
+    "Nur die Single 20 lässt 128, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10.",
+    "Alternative, auch richtig: T20 · T20 · D14"
+   ]
+  },
+  "149": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|129|-",
+    "2|T19|19|70|-"
+   ],
+   "route": "T20 · T19 · D16",
+   "why": [
+    "1. Dart: 149 − T20 = 89  ·  2. Dart: 89 − T19 = 32  ·  3. Dart: D16",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 89.",
+    "Nur die Single 20 lässt 129, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8."
+   ]
+  },
+  "15": {
+   "alts": [],
+   "miss": [
+    "1|7|-|8|D4",
+    "2|D4|4|4|D2"
+   ],
+   "route": "7 · D4",
+   "why": [
+    "1. Dart: 15 − 7 = 8  ·  2. Dart: D4",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "Trifft der Dart auf D4 nur die Single 4, bleiben 4 = D2."
+   ]
+  },
+  "150": {
+   "alts": [
+    "T19 · T19 · D18"
+   ],
+   "miss": [
+    "1|T20|20|130|-",
+    "2|T18|18|72|-"
+   ],
+   "route": "T20 · T18 · D18",
+   "why": [
+    "1. Dart: 150 − T20 = 90  ·  2. Dart: 90 − T18 = 36  ·  3. Dart: D18",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 90.",
+    "Nur die Single 20 lässt 130, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "Trifft der Dart auf D18 nur die Single 18, bleiben 18 = D9.",
+    "Alternative, auch richtig: T19 · T19 · D18"
+   ]
+  },
+  "151": {
+   "alts": [
+    "T19 · T18 · D20"
+   ],
+   "miss": [
+    "1|T20|20|131|-",
+    "2|T17|17|74|-"
+   ],
+   "route": "T20 · T17 · D20",
+   "why": [
+    "1. Dart: 151 − T20 = 91  ·  2. Dart: 91 − T17 = 40  ·  3. Dart: D20",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 91.",
+    "Nur die Single 20 lässt 131, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10.",
+    "Alternative, auch richtig: T19 · T18 · D20"
+   ]
+  },
+  "152": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|132|-",
+    "2|T20|20|72|-"
+   ],
+   "route": "T20 · T20 · D16",
+   "why": [
+    "1. Dart: 152 − T20 = 92  ·  2. Dart: 92 − T20 = 32  ·  3. Dart: D16",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 92.",
+    "Nur die Single 20 lässt 132, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8."
+   ]
+  },
+  "153": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|133|-",
+    "2|T19|19|74|-"
+   ],
+   "route": "T20 · T19 · D18",
+   "why": [
+    "1. Dart: 153 − T20 = 93  ·  2. Dart: 93 − T19 = 36  ·  3. Dart: D18",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 93.",
+    "Nur die Single 20 lässt 133, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "Trifft der Dart auf D18 nur die Single 18, bleiben 18 = D9."
+   ]
+  },
+  "154": {
+   "alts": [
+    "T19 · T19 · D20"
+   ],
+   "miss": [
+    "1|T20|20|134|-",
+    "2|T18|18|76|-"
+   ],
+   "route": "T20 · T18 · D20",
+   "why": [
+    "1. Dart: 154 − T20 = 94  ·  2. Dart: 94 − T18 = 40  ·  3. Dart: D20",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 94.",
+    "Nur die Single 20 lässt 134, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10.",
+    "Alternative, auch richtig: T19 · T19 · D20"
+   ]
+  },
+  "155": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|135|-",
+    "2|T19|19|76|-"
+   ],
+   "route": "T20 · T19 · D19",
+   "why": [
+    "1. Dart: 155 − T20 = 95  ·  2. Dart: 95 − T19 = 38  ·  3. Dart: D19",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 95.",
+    "Nur die Single 20 lässt 135, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "Trifft der Dart auf D19 nur die Single 19, bleiben 19, und das ist ungerade: Dafür brauchst du zwei Darts."
+   ]
+  },
+  "156": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|136|-",
+    "2|T20|20|76|-"
+   ],
+   "route": "T20 · T20 · D18",
+   "why": [
+    "1. Dart: 156 − T20 = 96  ·  2. Dart: 96 − T20 = 36  ·  3. Dart: D18",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 96.",
+    "Nur die Single 20 lässt 136, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "Trifft der Dart auf D18 nur die Single 18, bleiben 18 = D9."
+   ]
+  },
+  "157": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|137|-",
+    "2|T19|19|78|-"
+   ],
+   "route": "T20 · T19 · D20",
+   "why": [
+    "1. Dart: 157 − T20 = 97  ·  2. Dart: 97 − T19 = 40  ·  3. Dart: D20",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 97.",
+    "Nur die Single 20 lässt 137, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10."
+   ]
+  },
+  "158": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|138|-",
+    "2|T20|20|78|-"
+   ],
+   "route": "T20 · T20 · D19",
+   "why": [
+    "1. Dart: 158 − T20 = 98  ·  2. Dart: 98 − T20 = 38  ·  3. Dart: D19",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 98.",
+    "Nur die Single 20 lässt 138, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "Trifft der Dart auf D19 nur die Single 19, bleiben 19, und das ist ungerade: Dafür brauchst du zwei Darts."
+   ]
+  },
+  "159": {
+   "bogey": {
+    "leave": "1-Dart-Finish: D16",
+    "left": 32,
+    "plan": "T20 · T19 · 10",
+    "then": "D16"
+   },
+   "why": [
+    "159 ist ein Bogey: mit drei Darts nicht zu checken."
+   ]
+  },
+  "16": {
+   "alts": [],
+   "miss": [
+    "1|D8|8|8|D4"
+   ],
+   "route": "D8",
+   "why": [
+    "Gerade Zahl bis 40: direkt auf die D8.",
+    "D8 lässt sich gut halbieren: 8 → 4 → 2 → 1. Trifft der Dart auf D8 nur die Single 8, bleiben 8 = D4."
+   ]
+  },
+  "160": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|140|-",
+    "2|T20|20|80|-"
+   ],
+   "route": "T20 · T20 · D20",
+   "why": [
+    "1. Dart: 160 − T20 = 100  ·  2. Dart: 100 − T20 = 40  ·  3. Dart: D20",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 100.",
+    "Nur die Single 20 lässt 140, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10."
+   ]
+  },
+  "161": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|141|-",
+    "2|T17|17|84|-"
+   ],
+   "route": "T20 · T17 · Bull",
+   "why": [
+    "1. Dart: 161 − T20 = 101  ·  2. Dart: 101 − T17 = 50  ·  3. Dart: Bull",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 101.",
+    "Nur die Single 20 lässt 141, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "Das Bull ist klein. Spiel es nur, wenn es nötig ist oder Darts spart."
+   ]
+  },
+  "162": {
+   "bogey": {
+    "leave": "1-Dart-Finish: D16",
+    "left": 32,
+    "plan": "T20 · T20 · 10",
+    "then": "D16"
+   },
+   "why": [
+    "162 ist ein Bogey: mit drei Darts nicht zu checken."
+   ]
+  },
+  "163": {
+   "bogey": {
+    "leave": "1-Dart-Finish: D16",
+    "left": 32,
+    "plan": "T20 · T20 · 11",
+    "then": "D16"
+   },
+   "why": [
+    "163 ist ein Bogey: mit drei Darts nicht zu checken."
+   ]
+  },
+  "164": {
+   "alts": [
+    "T19 · T19 · Bull"
+   ],
+   "miss": [
+    "1|T20|20|144|-",
+    "2|T18|18|86|-"
+   ],
+   "route": "T20 · T18 · Bull",
+   "why": [
+    "1. Dart: 164 − T20 = 104  ·  2. Dart: 104 − T18 = 50  ·  3. Dart: Bull",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 104.",
+    "Nur die Single 20 lässt 144, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "Das Bull ist klein. Spiel es nur, wenn es nötig ist oder Darts spart.",
+    "Alternative, auch richtig: T19 · T19 · Bull"
+   ]
+  },
+  "165": {
+   "bogey": {
+    "leave": "1-Dart-Finish: D16",
+    "left": 32,
+    "plan": "T20 · T20 · 13",
+    "then": "D16"
+   },
+   "why": [
+    "165 ist ein Bogey: mit drei Darts nicht zu checken."
+   ]
+  },
+  "166": {
+   "bogey": {
+    "leave": "1-Dart-Finish: D16",
+    "left": 32,
+    "plan": "T20 · T20 · 14",
+    "then": "D16"
+   },
+   "why": [
+    "166 ist ein Bogey: mit drei Darts nicht zu checken."
+   ]
+  },
+  "167": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|147|-",
+    "2|T19|19|88|-"
+   ],
+   "route": "T20 · T19 · Bull",
+   "why": [
+    "1. Dart: 167 − T20 = 107  ·  2. Dart: 107 − T19 = 50  ·  3. Dart: Bull",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 107.",
+    "Nur die Single 20 lässt 147, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "Das Bull ist klein. Spiel es nur, wenn es nötig ist oder Darts spart."
+   ]
+  },
+  "168": {
+   "bogey": {
+    "leave": "1-Dart-Finish: D16",
+    "left": 32,
+    "plan": "T20 · T19 · 19",
+    "then": "D16"
+   },
+   "why": [
+    "168 ist ein Bogey: mit drei Darts nicht zu checken."
+   ]
+  },
+  "169": {
+   "bogey": {
+    "leave": "1-Dart-Finish: D16",
+    "left": 32,
+    "plan": "T20 · T20 · 17",
+    "then": "D16"
+   },
+   "why": [
+    "169 ist ein Bogey: mit drei Darts nicht zu checken."
+   ]
+  },
+  "17": {
+   "alts": [],
+   "miss": [
+    "1|1|-|16|D8",
+    "2|D8|8|8|D4"
+   ],
+   "route": "1 · D8",
+   "why": [
+    "1. Dart: 17 − 1 = 16  ·  2. Dart: D8",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D8 lässt sich gut halbieren: 8 → 4 → 2 → 1. Trifft der Dart auf D8 nur die Single 8, bleiben 8 = D4."
+   ]
+  },
+  "170": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|150|-",
+    "2|T20|20|90|-"
+   ],
+   "route": "T20 · T20 · Bull",
+   "why": [
+    "1. Dart: 170 − T20 = 110  ·  2. Dart: 110 − T20 = 50  ·  3. Dart: Bull",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 110.",
+    "Nur die Single 20 lässt 150, mit zwei Darts kein Finish mehr. Also den 2. Dart fürs Scoring nutzen und mit dem letzten Dart gut stellen.",
+    "Das Bull ist klein. Spiel es nur, wenn es nötig ist oder Darts spart."
+   ]
+  },
+  "18": {
+   "alts": [],
+   "miss": [
+    "1|D9|9|9|1 · D4"
+   ],
+   "route": "D9",
+   "why": [
+    "Gerade Zahl bis 40: direkt auf die D9.",
+    "Trifft der Dart auf D9 nur die Single 9, bleiben 9, und das ist ungerade: Dafür brauchst du zwei Darts."
+   ]
+  },
+  "19": {
+   "alts": [],
+   "miss": [
+    "1|3|-|16|D8",
+    "2|D8|8|8|D4"
+   ],
+   "route": "3 · D8",
+   "why": [
+    "1. Dart: 19 − 3 = 16  ·  2. Dart: D8",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D8 lässt sich gut halbieren: 8 → 4 → 2 → 1. Trifft der Dart auf D8 nur die Single 8, bleiben 8 = D4."
+   ]
+  },
+  "2": {
+   "alts": [],
+   "miss": [],
+   "route": "D1",
+   "why": [
+    "Gerade Zahl bis 40: direkt auf die D1.",
+    "D1 ist das letzte Doppel: Triffst du die Single 1, bleibt 1, und das ist überworfen."
+   ]
+  },
+  "20": {
+   "alts": [],
+   "miss": [
+    "1|D10|10|10|D5"
+   ],
+   "route": "D10",
+   "why": [
+    "Gerade Zahl bis 40: direkt auf die D10.",
+    "Trifft der Dart auf D10 nur die Single 10, bleiben 10 = D5."
+   ]
+  },
+  "21": {
+   "alts": [],
+   "miss": [
+    "1|5|-|16|D8",
+    "2|D8|8|8|D4"
+   ],
+   "route": "5 · D8",
+   "why": [
+    "1. Dart: 21 − 5 = 16  ·  2. Dart: D8",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D8 lässt sich gut halbieren: 8 → 4 → 2 → 1. Trifft der Dart auf D8 nur die Single 8, bleiben 8 = D4."
+   ]
+  },
+  "22": {
+   "alts": [],
+   "miss": [
+    "1|D11|11|11|3 · D4"
+   ],
+   "route": "D11",
+   "why": [
+    "Gerade Zahl bis 40: direkt auf die D11.",
+    "Trifft der Dart auf D11 nur die Single 11, bleiben 11, und das ist ungerade: Dafür brauchst du zwei Darts."
+   ]
+  },
+  "23": {
+   "alts": [],
+   "miss": [
+    "1|7|-|16|D8",
+    "2|D8|8|8|D4"
+   ],
+   "route": "7 · D8",
+   "why": [
+    "1. Dart: 23 − 7 = 16  ·  2. Dart: D8",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D8 lässt sich gut halbieren: 8 → 4 → 2 → 1. Trifft der Dart auf D8 nur die Single 8, bleiben 8 = D4."
+   ]
+  },
+  "24": {
+   "alts": [],
+   "miss": [
+    "1|D12|12|12|D6"
+   ],
+   "route": "D12",
+   "why": [
+    "Gerade Zahl bis 40: direkt auf die D12.",
+    "Trifft der Dart auf D12 nur die Single 12, bleiben 12 = D6."
+   ]
+  },
+  "25": {
+   "alts": [],
+   "miss": [
+    "1|9|-|16|D8",
+    "2|D8|8|8|D4"
+   ],
+   "route": "9 · D8",
+   "why": [
+    "1. Dart: 25 − 9 = 16  ·  2. Dart: D8",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D8 lässt sich gut halbieren: 8 → 4 → 2 → 1. Trifft der Dart auf D8 nur die Single 8, bleiben 8 = D4."
+   ]
+  },
+  "26": {
+   "alts": [],
+   "miss": [
+    "1|D13|13|13|5 · D4"
+   ],
+   "route": "D13",
+   "why": [
+    "Gerade Zahl bis 40: direkt auf die D13.",
+    "Trifft der Dart auf D13 nur die Single 13, bleiben 13, und das ist ungerade: Dafür brauchst du zwei Darts."
+   ]
+  },
+  "27": {
+   "alts": [],
+   "miss": [
+    "1|11|-|16|D8",
+    "2|D8|8|8|D4"
+   ],
+   "route": "11 · D8",
+   "why": [
+    "1. Dart: 27 − 11 = 16  ·  2. Dart: D8",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D8 lässt sich gut halbieren: 8 → 4 → 2 → 1. Trifft der Dart auf D8 nur die Single 8, bleiben 8 = D4."
+   ]
+  },
+  "28": {
+   "alts": [],
+   "miss": [
+    "1|D14|14|14|D7"
+   ],
+   "route": "D14",
+   "why": [
+    "Gerade Zahl bis 40: direkt auf die D14.",
+    "Trifft der Dart auf D14 nur die Single 14, bleiben 14 = D7."
+   ]
+  },
+  "29": {
+   "alts": [],
+   "miss": [
+    "1|13|-|16|D8",
+    "2|D8|8|8|D4"
+   ],
+   "route": "13 · D8",
+   "why": [
+    "1. Dart: 29 − 13 = 16  ·  2. Dart: D8",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D8 lässt sich gut halbieren: 8 → 4 → 2 → 1. Trifft der Dart auf D8 nur die Single 8, bleiben 8 = D4."
+   ]
+  },
+  "3": {
+   "alts": [],
+   "miss": [
+    "1|1|-|2|D1"
+   ],
+   "route": "1 · D1",
+   "why": [
+    "1. Dart: 3 − 1 = 2  ·  2. Dart: D1",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D1 ist das letzte Doppel: Triffst du die Single 1, bleibt 1, und das ist überworfen."
+   ]
+  },
+  "30": {
+   "alts": [],
+   "miss": [
+    "1|D15|15|15|7 · D4"
+   ],
+   "route": "D15",
+   "why": [
+    "Gerade Zahl bis 40: direkt auf die D15.",
+    "Trifft der Dart auf D15 nur die Single 15, bleiben 15, und das ist ungerade: Dafür brauchst du zwei Darts."
+   ]
+  },
+  "31": {
+   "alts": [],
+   "miss": [
+    "1|15|-|16|D8",
+    "2|D8|8|8|D4"
+   ],
+   "route": "15 · D8",
+   "why": [
+    "1. Dart: 31 − 15 = 16  ·  2. Dart: D8",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D8 lässt sich gut halbieren: 8 → 4 → 2 → 1. Trifft der Dart auf D8 nur die Single 8, bleiben 8 = D4."
+   ]
+  },
+  "32": {
+   "alts": [],
+   "miss": [
+    "1|D16|16|16|D8"
+   ],
+   "route": "D16",
+   "why": [
+    "Gerade Zahl bis 40: direkt auf die D16.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8."
+   ]
+  },
+  "33": {
+   "alts": [],
+   "miss": [
+    "1|1|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "1 · D16",
+   "why": [
+    "1. Dart: 33 − 1 = 32  ·  2. Dart: D16",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8."
+   ]
+  },
+  "34": {
+   "alts": [],
+   "miss": [
+    "1|D17|17|17|1 · D8"
+   ],
+   "route": "D17",
+   "why": [
+    "Gerade Zahl bis 40: direkt auf die D17.",
+    "Trifft der Dart auf D17 nur die Single 17, bleiben 17, und das ist ungerade: Dafür brauchst du zwei Darts."
+   ]
+  },
+  "35": {
+   "alts": [],
+   "miss": [
+    "1|3|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "3 · D16",
+   "why": [
+    "1. Dart: 35 − 3 = 32  ·  2. Dart: D16",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8."
+   ]
+  },
+  "36": {
+   "alts": [],
+   "miss": [
+    "1|D18|18|18|D9"
+   ],
+   "route": "D18",
+   "why": [
+    "Gerade Zahl bis 40: direkt auf die D18.",
+    "Trifft der Dart auf D18 nur die Single 18, bleiben 18 = D9."
+   ]
+  },
+  "37": {
+   "alts": [],
+   "miss": [
+    "1|5|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "5 · D16",
+   "why": [
+    "1. Dart: 37 − 5 = 32  ·  2. Dart: D16",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8."
+   ]
+  },
+  "38": {
+   "alts": [],
+   "miss": [
+    "1|D19|19|19|3 · D8"
+   ],
+   "route": "D19",
+   "why": [
+    "Gerade Zahl bis 40: direkt auf die D19.",
+    "Trifft der Dart auf D19 nur die Single 19, bleiben 19, und das ist ungerade: Dafür brauchst du zwei Darts."
+   ]
+  },
+  "39": {
+   "alts": [],
+   "miss": [
+    "1|7|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "7 · D16",
+   "why": [
+    "1. Dart: 39 − 7 = 32  ·  2. Dart: D16",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8."
+   ]
+  },
+  "4": {
+   "alts": [],
+   "miss": [
+    "1|D2|2|2|D1"
+   ],
+   "route": "D2",
+   "why": [
+    "Gerade Zahl bis 40: direkt auf die D2.",
+    "Trifft der Dart auf D2 nur die Single 2, bleiben 2 = D1."
+   ]
+  },
+  "40": {
+   "alts": [],
+   "miss": [
+    "1|D20|20|20|D10"
+   ],
+   "route": "D20",
+   "why": [
+    "Gerade Zahl bis 40: direkt auf die D20.",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10."
+   ]
+  },
+  "41": {
+   "alts": [
+    "1 · D20"
+   ],
+   "miss": [
+    "1|9|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "9 · D16",
+   "why": [
+    "1. Dart: 41 − 9 = 32  ·  2. Dart: D16",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8.",
+    "Alternative, auch richtig: 1 · D20"
+   ]
+  },
+  "42": {
+   "alts": [
+    "2 · D20"
+   ],
+   "miss": [
+    "1|10|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "10 · D16",
+   "why": [
+    "1. Dart: 42 − 10 = 32  ·  2. Dart: D16",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8.",
+    "Alternative, auch richtig: 2 · D20"
+   ]
+  },
+  "43": {
+   "alts": [
+    "3 · D20"
+   ],
+   "miss": [
+    "1|11|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "11 · D16",
+   "why": [
+    "1. Dart: 43 − 11 = 32  ·  2. Dart: D16",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8.",
+    "Alternative, auch richtig: 3 · D20"
+   ]
+  },
+  "44": {
+   "alts": [
+    "4 · D20"
+   ],
+   "miss": [
+    "1|12|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "12 · D16",
+   "why": [
+    "1. Dart: 44 − 12 = 32  ·  2. Dart: D16",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8.",
+    "Alternative, auch richtig: 4 · D20"
+   ]
+  },
+  "45": {
+   "alts": [
+    "5 · D20"
+   ],
+   "miss": [
+    "1|13|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "13 · D16",
+   "why": [
+    "1. Dart: 45 − 13 = 32  ·  2. Dart: D16",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8.",
+    "Alternative, auch richtig: 5 · D20"
+   ]
+  },
+  "46": {
+   "alts": [
+    "6 · D20"
+   ],
+   "miss": [
+    "1|14|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "14 · D16",
+   "why": [
+    "1. Dart: 46 − 14 = 32  ·  2. Dart: D16",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8.",
+    "Alternative, auch richtig: 6 · D20"
+   ]
+  },
+  "47": {
+   "alts": [],
+   "miss": [
+    "1|15|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "15 · D16",
+   "why": [
+    "1. Dart: 47 − 15 = 32  ·  2. Dart: D16",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8."
+   ]
+  },
+  "48": {
+   "alts": [],
+   "miss": [
+    "1|16|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "16 · D16",
+   "why": [
+    "1. Dart: 48 − 16 = 32  ·  2. Dart: D16",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8."
+   ]
+  },
+  "49": {
+   "alts": [],
+   "miss": [
+    "1|17|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "17 · D16",
+   "why": [
+    "1. Dart: 49 − 17 = 32  ·  2. Dart: D16",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8."
+   ]
+  },
+  "5": {
+   "alts": [],
+   "miss": [
+    "1|1|-|4|D2",
+    "2|D2|2|2|D1"
+   ],
+   "route": "1 · D2",
+   "why": [
+    "1. Dart: 5 − 1 = 4  ·  2. Dart: D2",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "Trifft der Dart auf D2 nur die Single 2, bleiben 2 = D1."
+   ]
+  },
+  "50": {
+   "alts": [
+    "Bull"
+   ],
+   "miss": [
+    "1|18|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "18 · D16",
+   "why": [
+    "1. Dart: 50 − 18 = 32  ·  2. Dart: D16",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8.",
+    "Alternative mit einem Dart (kleineres Ziel): Bull."
+   ]
+  },
+  "51": {
+   "alts": [],
+   "miss": [
+    "1|19|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "19 · D16",
+   "why": [
+    "1. Dart: 51 − 19 = 32  ·  2. Dart: D16",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8."
+   ]
+  },
+  "52": {
+   "alts": [],
+   "miss": [
+    "1|20|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "20 · D16",
+   "why": [
+    "1. Dart: 52 − 20 = 32  ·  2. Dart: D16",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8."
+   ]
+  },
+  "53": {
+   "alts": [],
+   "miss": [
+    "1|13|-|40|D20",
+    "2|D20|20|20|D10"
+   ],
+   "route": "13 · D20",
+   "why": [
+    "1. Dart: 53 − 13 = 40  ·  2. Dart: D20",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10."
+   ]
+  },
+  "54": {
+   "alts": [],
+   "miss": [
+    "1|14|-|40|D20",
+    "2|D20|20|20|D10"
+   ],
+   "route": "14 · D20",
+   "why": [
+    "1. Dart: 54 − 14 = 40  ·  2. Dart: D20",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10."
+   ]
+  },
+  "55": {
+   "alts": [],
+   "miss": [
+    "1|15|-|40|D20",
+    "2|D20|20|20|D10"
+   ],
+   "route": "15 · D20",
+   "why": [
+    "1. Dart: 55 − 15 = 40  ·  2. Dart: D20",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10."
+   ]
+  },
+  "56": {
+   "alts": [],
+   "miss": [
+    "1|16|-|40|D20",
+    "2|D20|20|20|D10"
+   ],
+   "route": "16 · D20",
+   "why": [
+    "1. Dart: 56 − 16 = 40  ·  2. Dart: D20",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10."
+   ]
+  },
+  "57": {
+   "alts": [],
+   "miss": [
+    "1|17|-|40|D20",
+    "2|D20|20|20|D10"
+   ],
+   "route": "17 · D20",
+   "why": [
+    "1. Dart: 57 − 17 = 40  ·  2. Dart: D20",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10."
+   ]
+  },
+  "58": {
+   "alts": [],
+   "miss": [
+    "1|18|-|40|D20",
+    "2|D20|20|20|D10"
+   ],
+   "route": "18 · D20",
+   "why": [
+    "1. Dart: 58 − 18 = 40  ·  2. Dart: D20",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10."
+   ]
+  },
+  "59": {
+   "alts": [],
+   "miss": [
+    "1|19|-|40|D20",
+    "2|D20|20|20|D10"
+   ],
+   "route": "19 · D20",
+   "why": [
+    "1. Dart: 59 − 19 = 40  ·  2. Dart: D20",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10."
+   ]
+  },
+  "6": {
+   "alts": [],
+   "miss": [
+    "1|D3|3|3|1 · D1"
+   ],
+   "route": "D3",
+   "why": [
+    "Gerade Zahl bis 40: direkt auf die D3.",
+    "Trifft der Dart auf D3 nur die Single 3, bleiben 3, und das ist ungerade: Dafür brauchst du zwei Darts."
+   ]
+  },
+  "60": {
+   "alts": [],
+   "miss": [
+    "1|20|-|40|D20",
+    "2|D20|20|20|D10"
+   ],
+   "route": "20 · D20",
+   "why": [
+    "1. Dart: 60 − 20 = 40  ·  2. Dart: D20",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10."
+   ]
+  },
+  "61": {
+   "alts": [
+    "T7 · D20",
+    "25 · D18"
+   ],
+   "miss": [
+    "1|T15|15|46|14 · D16",
+    "2|D8|8|8|D4"
+   ],
+   "route": "T15 · D8",
+   "why": [
+    "1. Dart: 61 − T15 = 16  ·  2. Dart: D8",
+    "61 ist ungerade: Das ungerade T15 macht den Rest gerade (16). T20 ließe 1, damit geht kein Finish mehr.",
+    "D8 lässt sich gut halbieren: 8 → 4 → 2 → 1. Trifft der Dart auf D8 nur die Single 8, bleiben 8 = D4.",
+    "Alternative, auch richtig: T7 · D20",
+    "Mit nur 2 Darts: T11 · D14. Warum T11? Triffst du nur die Single 11, bleiben 50 für Bull."
+   ]
+  },
+  "62": {
+   "alts": [],
+   "miss": [
+    "1|T10|10|52|20 · D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "T10 · D16",
+   "why": [
+    "1. Dart: 62 − T10 = 32  ·  2. Dart: D16",
+    "Mit T20 blieben 2 = D1, mit T10 bleibt das bessere Doppel D16.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8.",
+    "Mit nur 2 Darts: T12 · D13. Warum T12? Triffst du nur die Single 12, bleiben 50 für Bull."
+   ]
+  },
+  "63": {
+   "alts": [
+    "T17 · D6"
+   ],
+   "miss": [
+    "1|T13|13|50|18 · D16",
+    "2|D12|12|12|D6"
+   ],
+   "route": "T13 · D12",
+   "why": [
+    "1. Dart: 63 − T13 = 24  ·  2. Dart: D12",
+    "63 ist ungerade: Das ungerade T13 macht den Rest gerade (24). T20 ließe eine ungerade Zahl (3).",
+    "Trifft der Dart auf D12 nur die Single 12, bleiben 12 = D6.",
+    "Alternative, auch richtig: T17 · D6"
+   ]
+  },
+  "64": {
+   "alts": [],
+   "miss": [
+    "1|T16|16|48|16 · D16",
+    "2|D8|8|8|D4"
+   ],
+   "route": "T16 · D8",
+   "why": [
+    "1. Dart: 64 − T16 = 16  ·  2. Dart: D8",
+    "Mit T20 blieben 4 = D2, mit T16 bleibt das bessere Doppel D8.",
+    "D8 lässt sich gut halbieren: 8 → 4 → 2 → 1. Trifft der Dart auf D8 nur die Single 8, bleiben 8 = D4.",
+    "Mit nur 2 Darts: T14 · D11. Warum T14? Triffst du nur die Single 14, bleiben 50 für Bull."
+   ]
+  },
+  "65": {
+   "alts": [
+    "T19 · D4",
+    "T11 · D16"
+   ],
+   "miss": [
+    "1|25|-|40|D20",
+    "2|D20|20|20|D10"
+   ],
+   "route": "25 · D20",
+   "why": [
+    "1. Dart: 65 − 25 = 40  ·  2. Dart: D20",
+    "Die 25 lässt genau 40 = D20.",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10.",
+    "Alternative, auch richtig: T19 · D4"
+   ]
+  },
+  "66": {
+   "alts": [
+    "T10 · D18",
+    "T18 · D6"
+   ],
+   "miss": [
+    "1|T14|14|52|20 · D16",
+    "2|D12|12|12|D6"
+   ],
+   "route": "T14 · D12",
+   "why": [
+    "1. Dart: 66 − T14 = 24  ·  2. Dart: D12",
+    "Mit T20 blieben 6 = D3, mit T14 bleibt das bessere Doppel D12.",
+    "Trifft der Dart auf D12 nur die Single 12, bleiben 12 = D6.",
+    "Alternative, auch richtig: T10 · D18",
+    "Mit nur 2 Darts: T16 · D9. Warum T16? Triffst du nur die Single 16, bleiben 50 für Bull."
+   ]
+  },
+  "67": {
+   "alts": [],
+   "miss": [
+    "1|T17|17|50|18 · D16",
+    "2|D8|8|8|D4"
+   ],
+   "route": "T17 · D8",
+   "why": [
+    "1. Dart: 67 − T17 = 16  ·  2. Dart: D8",
+    "67 ist ungerade: Das ungerade T17 macht den Rest gerade (16). T20 ließe eine ungerade Zahl (7).",
+    "D8 lässt sich gut halbieren: 8 → 4 → 2 → 1. Trifft der Dart auf D8 nur die Single 8, bleiben 8 = D4."
+   ]
+  },
+  "68": {
+   "alts": [
+    "T12 · D16"
+   ],
+   "miss": [
+    "1|T20|20|48|16 · D16",
+    "2|D4|4|4|D2"
+   ],
+   "route": "T20 · D4",
+   "why": [
+    "1. Dart: 68 − T20 = 8  ·  2. Dart: D4",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 8.",
+    "Trifft der Dart auf D4 nur die Single 4, bleiben 4 = D2.",
+    "Alternative, auch richtig: T12 · D16",
+    "Mit nur 2 Darts: T18 · D7. Warum T18? Triffst du nur die Single 18, bleiben 50 für Bull."
+   ]
+  },
+  "69": {
+   "alts": [
+    "T19 · D6"
+   ],
+   "miss": [
+    "1|T15|15|54|14 · D20",
+    "2|D12|12|12|D6"
+   ],
+   "route": "T15 · D12",
+   "why": [
+    "1. Dart: 69 − T15 = 24  ·  2. Dart: D12",
+    "69 ist ungerade: Das ungerade T15 macht den Rest gerade (24). T20 ließe eine ungerade Zahl (9).",
+    "Trifft der Dart auf D12 nur die Single 12, bleiben 12 = D6.",
+    "Alternative, auch richtig: T19 · D6",
+    "Mit nur 2 Darts: T19 · D6. Warum T19? Triffst du nur die Single 19, bleiben 50 für Bull."
+   ]
+  },
+  "7": {
+   "alts": [],
+   "miss": [
+    "1|3|-|4|D2",
+    "2|D2|2|2|D1"
+   ],
+   "route": "3 · D2",
+   "why": [
+    "1. Dart: 7 − 3 = 4  ·  2. Dart: D2",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "Trifft der Dart auf D2 nur die Single 2, bleiben 2 = D1."
+   ]
+  },
+  "70": {
+   "alts": [
+    "T10 · D20"
+   ],
+   "miss": [
+    "1|T18|18|52|20 · D16",
+    "2|D8|8|8|D4"
+   ],
+   "route": "T18 · D8",
+   "why": [
+    "1. Dart: 70 − T18 = 16  ·  2. Dart: D8",
+    "Mit T20 blieben 10 = D5, mit T18 bleibt das bessere Doppel D8.",
+    "D8 lässt sich gut halbieren: 8 → 4 → 2 → 1. Trifft der Dart auf D8 nur die Single 8, bleiben 8 = D4.",
+    "Alternative, auch richtig: T10 · D20",
+    "Mit nur 2 Darts: T20 · D5. Warum T20? Triffst du nur die Single 20, bleiben 50 für Bull."
+   ]
+  },
+  "71": {
+   "alts": [
+    "T17 · D10"
+   ],
+   "miss": [
+    "1|T13|13|58|18 · D20",
+    "2|D16|16|16|D8"
+   ],
+   "route": "T13 · D16",
+   "why": [
+    "1. Dart: 71 − T13 = 32  ·  2. Dart: D16",
+    "71 ist ungerade: Das ungerade T13 macht den Rest gerade (32). T20 ließe eine ungerade Zahl (11).",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8.",
+    "Alternative, auch richtig: T17 · D10"
+   ]
+  },
+  "72": {
+   "alts": [
+    "T12 · D18",
+    "T20 · D6"
+   ],
+   "miss": [
+    "1|T16|16|56|16 · D20",
+    "2|D12|12|12|D6"
+   ],
+   "route": "T16 · D12",
+   "why": [
+    "1. Dart: 72 − T16 = 24  ·  2. Dart: D12",
+    "Mit T20 blieben 12 = D6, mit T16 bleibt das bessere Doppel D12.",
+    "Trifft der Dart auf D12 nur die Single 12, bleiben 12 = D6.",
+    "Alternative, auch richtig: T12 · D18"
+   ]
+  },
+  "73": {
+   "alts": [
+    "T11 · D20"
+   ],
+   "miss": [
+    "1|T19|19|54|14 · D20",
+    "2|D8|8|8|D4"
+   ],
+   "route": "T19 · D8",
+   "why": [
+    "1. Dart: 73 − T19 = 16  ·  2. Dart: D8",
+    "73 ist ungerade: Das ungerade T19 macht den Rest gerade (16). T20 ließe eine ungerade Zahl (13).",
+    "D8 lässt sich gut halbieren: 8 → 4 → 2 → 1. Trifft der Dart auf D8 nur die Single 8, bleiben 8 = D4.",
+    "Alternative, auch richtig: T11 · D20"
+   ]
+  },
+  "74": {
+   "alts": [
+    "T18 · D10"
+   ],
+   "miss": [
+    "1|T14|14|60|20 · D20",
+    "2|D16|16|16|D8"
+   ],
+   "route": "T14 · D16",
+   "why": [
+    "1. Dart: 74 − T14 = 32  ·  2. Dart: D16",
+    "Mit T20 blieben 14 = D7, mit T14 bleibt das bessere Doppel D16.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8.",
+    "Alternative, auch richtig: T18 · D10"
+   ]
+  },
+  "75": {
+   "alts": [
+    "25 · Bull"
+   ],
+   "miss": [
+    "1|T17|17|58|18 · D20",
+    "2|D12|12|12|D6"
+   ],
+   "route": "T17 · D12",
+   "why": [
+    "1. Dart: 75 − T17 = 24  ·  2. Dart: D12",
+    "75 ist ungerade: Das ungerade T17 macht den Rest gerade (24). T20 ließe eine ungerade Zahl (15).",
+    "Trifft der Dart auf D12 nur die Single 12, bleiben 12 = D6.",
+    "Alternative, auch richtig: 25 · Bull"
+   ]
+  },
+  "76": {
+   "alts": [
+    "T16 · D14"
+   ],
+   "miss": [
+    "1|T20|20|56|16 · D20",
+    "2|D8|8|8|D4"
+   ],
+   "route": "T20 · D8",
+   "why": [
+    "1. Dart: 76 − T20 = 16  ·  2. Dart: D8",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 16.",
+    "D8 lässt sich gut halbieren: 8 → 4 → 2 → 1. Trifft der Dart auf D8 nur die Single 8, bleiben 8 = D4.",
+    "Alternative, auch richtig: T16 · D14"
+   ]
+  },
+  "77": {
+   "alts": [
+    "T15 · D16"
+   ],
+   "miss": [
+    "1|T19|19|58|18 · D20",
+    "2|D10|10|10|D5"
+   ],
+   "route": "T19 · D10",
+   "why": [
+    "1. Dart: 77 − T19 = 20  ·  2. Dart: D10",
+    "77 ist ungerade: Das ungerade T19 macht den Rest gerade (20). T20 ließe eine ungerade Zahl (17).",
+    "Trifft der Dart auf D10 nur die Single 10, bleiben 10 = D5.",
+    "Alternative, auch richtig: T15 · D16"
+   ]
+  },
+  "78": {
+   "alts": [],
+   "miss": [
+    "1|T18|18|60|20 · D20",
+    "2|D12|12|12|D6"
+   ],
+   "route": "T18 · D12",
+   "why": [
+    "1. Dart: 78 − T18 = 24  ·  2. Dart: D12",
+    "Mit T20 blieben 18 = D9, mit T18 bleibt das bessere Doppel D12.",
+    "Trifft der Dart auf D12 nur die Single 12, bleiben 12 = D6."
+   ]
+  },
+  "79": {
+   "alts": [
+    "T13 · D20"
+   ],
+   "miss": [
+    "1|T19|19|60|20 · D20"
+   ],
+   "route": "T19 · D11",
+   "why": [
+    "1. Dart: 79 − T19 = 22  ·  2. Dart: D11",
+    "79 ist ungerade: Das ungerade T19 macht den Rest gerade (22). T20 ließe eine ungerade Zahl (19).",
+    "Trifft der Dart auf D11 nur die Single 11, bleiben 11, und das ist ungerade: Dafür brauchst du zwei Darts.",
+    "Alternative, auch richtig: T13 · D20"
+   ]
+  },
+  "8": {
+   "alts": [],
+   "miss": [
+    "1|D4|4|4|D2"
+   ],
+   "route": "D4",
+   "why": [
+    "Gerade Zahl bis 40: direkt auf die D4.",
+    "Trifft der Dart auf D4 nur die Single 4, bleiben 4 = D2."
+   ]
+  },
+  "80": {
+   "alts": [
+    "T16 · D16"
+   ],
+   "miss": [
+    "1|T20|20|60|20 · D20",
+    "2|D10|10|10|D5"
+   ],
+   "route": "T20 · D10",
+   "why": [
+    "1. Dart: 80 − T20 = 20  ·  2. Dart: D10",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 20.",
+    "Trifft der Dart auf D10 nur die Single 10, bleiben 10 = D5.",
+    "Alternative, auch richtig: T16 · D16"
+   ]
+  },
+  "81": {
+   "alts": [
+    "T15 · D18"
+   ],
+   "miss": [
+    "1|T19|19|62|T12 · D13",
+    "2|D12|12|12|D6"
+   ],
+   "route": "T19 · D12",
+   "why": [
+    "1. Dart: 81 − T19 = 24  ·  2. Dart: D12",
+    "81 ist ungerade: Das ungerade T19 macht den Rest gerade (24). T20 ließe eine ungerade Zahl (21).",
+    "Trifft der Dart auf D12 nur die Single 12, bleiben 12 = D6.",
+    "Alternative, auch richtig: T15 · D18"
+   ]
+  },
+  "82": {
+   "alts": [
+    "T14 · D20",
+    "25 · 17 · D20"
+   ],
+   "miss": [
+    "1|Bull|25|57|17 · D20",
+    "2|D16|16|16|D8"
+   ],
+   "route": "Bull · D16",
+   "why": [
+    "1. Dart: 82 − Bull = 32  ·  2. Dart: D16",
+    "Das Bull (50) lässt genau 32 = D16.",
+    "Nur die 25 getroffen? Dann bleiben 57, noch checkbar: 17 · D20.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8.",
+    "Alternative, auch richtig: T14 · D20"
+   ]
+  },
+  "83": {
+   "alts": [],
+   "miss": [
+    "1|T17|17|66|T16 · D9",
+    "2|D16|16|16|D8"
+   ],
+   "route": "T17 · D16",
+   "why": [
+    "1. Dart: 83 − T17 = 32  ·  2. Dart: D16",
+    "83 ist ungerade: Das ungerade T17 macht den Rest gerade (32). T20 ließe eine ungerade Zahl (23).",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8."
+   ]
+  },
+  "84": {
+   "alts": [
+    "T16 · D18"
+   ],
+   "miss": [
+    "1|T20|20|64|T14 · D11",
+    "2|D12|12|12|D6"
+   ],
+   "route": "T20 · D12",
+   "why": [
+    "1. Dart: 84 − T20 = 24  ·  2. Dart: D12",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 24.",
+    "Trifft der Dart auf D12 nur die Single 12, bleiben 12 = D6.",
+    "Alternative, auch richtig: T16 · D18"
+   ]
+  },
+  "85": {
+   "alts": [
+    "T19 · D14"
+   ],
+   "miss": [
+    "1|T15|15|70|T20 · D5",
+    "2|D20|20|20|D10"
+   ],
+   "route": "T15 · D20",
+   "why": [
+    "1. Dart: 85 − T15 = 40  ·  2. Dart: D20",
+    "85 ist ungerade: Das ungerade T15 macht den Rest gerade (40). T20 ließe eine ungerade Zahl (25).",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10.",
+    "Alternative, auch richtig: T19 · D14"
+   ]
+  },
+  "86": {
+   "alts": [],
+   "miss": [
+    "1|T18|18|68|T18 · D7",
+    "2|D16|16|16|D8"
+   ],
+   "route": "T18 · D16",
+   "why": [
+    "1. Dart: 86 − T18 = 32  ·  2. Dart: D16",
+    "Mit T20 blieben 26 = D13, mit T18 bleibt das bessere Doppel D16.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8."
+   ]
+  },
+  "87": {
+   "alts": [],
+   "miss": [
+    "1|T17|17|70|T20 · D5",
+    "2|D18|18|18|D9"
+   ],
+   "route": "T17 · D18",
+   "why": [
+    "1. Dart: 87 − T17 = 36  ·  2. Dart: D18",
+    "87 ist ungerade: Das ungerade T17 macht den Rest gerade (36). T20 ließe eine ungerade Zahl (27).",
+    "Trifft der Dart auf D18 nur die Single 18, bleiben 18 = D9."
+   ]
+  },
+  "88": {
+   "alts": [
+    "T16 · D20"
+   ],
+   "miss": [
+    "1|T20|20|68|T18 · D7",
+    "2|D14|14|14|D7"
+   ],
+   "route": "T20 · D14",
+   "why": [
+    "1. Dart: 88 − T20 = 28  ·  2. Dart: D14",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 28.",
+    "Trifft der Dart auf D14 nur die Single 14, bleiben 14 = D7.",
+    "Alternative, auch richtig: T16 · D20"
+   ]
+  },
+  "89": {
+   "alts": [],
+   "miss": [
+    "1|T19|19|70|T20 · D5",
+    "2|D16|16|16|D8"
+   ],
+   "route": "T19 · D16",
+   "why": [
+    "1. Dart: 89 − T19 = 32  ·  2. Dart: D16",
+    "89 ist ungerade: Das ungerade T19 macht den Rest gerade (32). T20 ließe eine ungerade Zahl (29).",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8."
+   ]
+  },
+  "9": {
+   "alts": [],
+   "miss": [
+    "1|1|-|8|D4",
+    "2|D4|4|4|D2"
+   ],
+   "route": "1 · D4",
+   "why": [
+    "1. Dart: 9 − 1 = 8  ·  2. Dart: D4",
+    "Erst eine Single, damit ein Doppel übrig bleibt. Die Single ist das größte, sicherste Ziel.",
+    "Trifft der Dart auf D4 nur die Single 4, bleiben 4 = D2."
+   ]
+  },
+  "90": {
+   "alts": [
+    "T18 · D18"
+   ],
+   "miss": [
+    "1|T20|20|70|T20 · D5"
+   ],
+   "route": "T20 · D15",
+   "why": [
+    "1. Dart: 90 − T20 = 30  ·  2. Dart: D15",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 30.",
+    "Trifft der Dart auf D15 nur die Single 15, bleiben 15, und das ist ungerade: Dafür brauchst du zwei Darts.",
+    "Alternative, auch richtig: T18 · D18"
+   ]
+  },
+  "91": {
+   "alts": [],
+   "miss": [
+    "1|T17|17|74|T14 · D16",
+    "2|D20|20|20|D10"
+   ],
+   "route": "T17 · D20",
+   "why": [
+    "1. Dart: 91 − T17 = 40  ·  2. Dart: D20",
+    "91 ist ungerade: Das ungerade T17 macht den Rest gerade (40). T20 ließe eine ungerade Zahl (31).",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10."
+   ]
+  },
+  "92": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|72|T16 · D12",
+    "2|D16|16|16|D8"
+   ],
+   "route": "T20 · D16",
+   "why": [
+    "1. Dart: 92 − T20 = 32  ·  2. Dart: D16",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 32.",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8."
+   ]
+  },
+  "93": {
+   "alts": [],
+   "miss": [
+    "1|T19|19|74|T14 · D16",
+    "2|D18|18|18|D9"
+   ],
+   "route": "T19 · D18",
+   "why": [
+    "1. Dart: 93 − T19 = 36  ·  2. Dart: D18",
+    "93 ist ungerade: Das ungerade T19 macht den Rest gerade (36). T20 ließe eine ungerade Zahl (33).",
+    "Trifft der Dart auf D18 nur die Single 18, bleiben 18 = D9."
+   ]
+  },
+  "94": {
+   "alts": [],
+   "miss": [
+    "1|T18|18|76|T20 · D8",
+    "2|D20|20|20|D10"
+   ],
+   "route": "T18 · D20",
+   "why": [
+    "1. Dart: 94 − T18 = 40  ·  2. Dart: D20",
+    "Mit T20 blieben 34 = D17, mit T18 bleibt das bessere Doppel D20.",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10."
+   ]
+  },
+  "95": {
+   "alts": [],
+   "miss": [
+    "1|T19|19|76|T20 · D8"
+   ],
+   "route": "T19 · D19",
+   "why": [
+    "1. Dart: 95 − T19 = 38  ·  2. Dart: D19",
+    "95 ist ungerade: Das ungerade T19 macht den Rest gerade (38). T20 ließe eine ungerade Zahl (35).",
+    "Trifft der Dart auf D19 nur die Single 19, bleiben 19, und das ist ungerade: Dafür brauchst du zwei Darts."
+   ]
+  },
+  "96": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|76|T20 · D8",
+    "2|D18|18|18|D9"
+   ],
+   "route": "T20 · D18",
+   "why": [
+    "1. Dart: 96 − T20 = 36  ·  2. Dart: D18",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 36.",
+    "Trifft der Dart auf D18 nur die Single 18, bleiben 18 = D9."
+   ]
+  },
+  "97": {
+   "alts": [],
+   "miss": [
+    "1|T19|19|78|T18 · D12",
+    "2|D20|20|20|D10"
+   ],
+   "route": "T19 · D20",
+   "why": [
+    "1. Dart: 97 − T19 = 40  ·  2. Dart: D20",
+    "97 ist ungerade: Das ungerade T19 macht den Rest gerade (40). T20 ließe eine ungerade Zahl (37).",
+    "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10."
+   ]
+  },
+  "98": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|78|T18 · D12"
+   ],
+   "route": "T20 · D19",
+   "why": [
+    "1. Dart: 98 − T20 = 38  ·  2. Dart: D19",
+    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 38.",
+    "Trifft der Dart auf D19 nur die Single 19, bleiben 19, und das ist ungerade: Dafür brauchst du zwei Darts."
+   ]
+  },
+  "99": {
+   "alts": [
+    "T19 · 6 · D18"
+   ],
+   "miss": [
+    "1|T19|19|80|T20 · D10",
+    "2|10|-|32|D16"
+   ],
+   "route": "T19 · 10 · D16",
+   "why": [
+    "1. Dart: 99 − T19 = 42  ·  2. Dart: 42 − 10 = 32  ·  3. Dart: D16",
+    "99 ist ungerade: Das ungerade T19 macht den Rest gerade (42).",
+    "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8.",
+    "Alternative, auch richtig: T19 · 6 · D18"
+   ]
+  }
+ },
+ "en": {
+  "10": {
+   "alts": [],
+   "miss": [
+    "1|D5|5|5|1 · D2"
+   ],
+   "route": "D5",
+   "why": [
+    "Even number up to 40: go straight for D5.",
+    "If the dart at D5 hits only single 5, 5 is left: odd, so you need two darts."
+   ]
+  },
+  "100": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|80|T20 · D10",
+    "2|D20|20|20|D10"
+   ],
+   "route": "T20 · D20",
+   "why": [
+    "1st dart: 100 − T20 = 40  ·  2nd dart: D20",
+    "Start on T20: you stay on your scoring target, then 40 is left.",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10."
+   ]
+  },
+  "101": {
+   "alts": [
+    "T17 · Bull"
+   ],
+   "miss": [
+    "1|T20|20|81|T19 · D12",
+    "2|9|-|32|D16"
+   ],
+   "route": "T20 · 9 · D16",
+   "why": [
+    "1st dart: 101 − T20 = 41  ·  2nd dart: 41 − 9 = 32  ·  3rd dart: D16",
+    "Start on T20: you stay on your scoring target, then 41 is left.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8.",
+    "Two-dart alternative: T17 · Bull. It saves a dart, but the bull is a small target."
+   ]
+  },
+  "102": {
+   "alts": [
+    "T20 · 6 · D18"
+   ],
+   "miss": [
+    "1|T20|20|82|Bull · D16",
+    "2|10|-|32|D16"
+   ],
+   "route": "T20 · 10 · D16",
+   "why": [
+    "1st dart: 102 − T20 = 42  ·  2nd dart: 42 − 10 = 32  ·  3rd dart: D16",
+    "Start on T20: you stay on your scoring target, then 42 is left.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8.",
+    "Alternative, also correct: T20 · 6 · D18"
+   ]
+  },
+  "103": {
+   "alts": [
+    "T19 · 6 · D20",
+    "T20 · 11 · D16"
+   ],
+   "miss": [
+    "1|T20|20|83|T17 · D16",
+    "2|3|-|40|D20"
+   ],
+   "route": "T20 · 3 · D20",
+   "why": [
+    "1st dart: 103 − T20 = 43  ·  2nd dart: 43 − 3 = 40  ·  3rd dart: D20",
+    "Start on T20: you stay on your scoring target, then 43 is left.",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10.",
+    "Alternative, also correct: T19 · 6 · D20"
+   ]
+  },
+  "104": {
+   "alts": [
+    "T18 · Bull",
+    "T16 · 16 · D20"
+   ],
+   "miss": [
+    "1|T18|18|86|T18 · D16",
+    "2|18|-|32|D16"
+   ],
+   "route": "T18 · 18 · D16",
+   "why": [
+    "1st dart: 104 − T18 = 50  ·  2nd dart: 50 − 18 = 32  ·  3rd dart: D16",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8.",
+    "Two-dart alternative: T18 · Bull. It saves a dart, but the bull is a small target."
+   ]
+  },
+  "105": {
+   "alts": [
+    "T19 · 16 · D16"
+   ],
+   "miss": [
+    "1|T20|20|85|T15 · D20",
+    "2|13|-|32|D16"
+   ],
+   "route": "T20 · 13 · D16",
+   "why": [
+    "1st dart: 105 − T20 = 45  ·  2nd dart: 45 − 13 = 32  ·  3rd dart: D16",
+    "Start on T20: you stay on your scoring target, then 45 is left.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8.",
+    "Alternative, also correct: T19 · 16 · D16"
+   ]
+  },
+  "106": {
+   "alts": [
+    "T20 · 14 · D16",
+    "T20 · 10 · D18"
+   ],
+   "miss": [
+    "1|T20|20|86|T18 · D16",
+    "2|6|-|40|D20"
+   ],
+   "route": "T20 · 6 · D20",
+   "why": [
+    "1st dart: 106 − T20 = 46  ·  2nd dart: 46 − 6 = 40  ·  3rd dart: D20",
+    "Start on T20: you stay on your scoring target, then 46 is left.",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10.",
+    "Alternative, also correct: T20 · 14 · D16"
+   ]
+  },
+  "107": {
+   "alts": [
+    "T19 · Bull"
+   ],
+   "miss": [
+    "1|T19|19|88|T20 · D14",
+    "2|18|-|32|D16"
+   ],
+   "route": "T19 · 18 · D16",
+   "why": [
+    "1st dart: 107 − T19 = 50  ·  2nd dart: 50 − 18 = 32  ·  3rd dart: D16",
+    "107 is odd: the odd T19 leaves an even number (50).",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8.",
+    "Two-dart alternative: T19 · Bull. It saves a dart, but the bull is a small target."
+   ]
+  },
+  "108": {
+   "alts": [
+    "T19 · 19 · D16"
+   ],
+   "miss": [
+    "1|T20|20|88|T20 · D14",
+    "2|16|-|32|D16"
+   ],
+   "route": "T20 · 16 · D16",
+   "why": [
+    "1st dart: 108 − T20 = 48  ·  2nd dart: 48 − 16 = 32  ·  3rd dart: D16",
+    "Start on T20: you stay on your scoring target, then 48 is left.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8.",
+    "Alternative, also correct: T19 · 19 · D16"
+   ]
+  },
+  "109": {
+   "alts": [
+    "T20 · 9 · D20",
+    "T19 · 12 · D20"
+   ],
+   "miss": [
+    "1|T20|20|89|T19 · D16",
+    "2|17|-|32|D16"
+   ],
+   "route": "T20 · 17 · D16",
+   "why": [
+    "1st dart: 109 − T20 = 49  ·  2nd dart: 49 − 17 = 32  ·  3rd dart: D16",
+    "Start on T20: you stay on your scoring target, then 49 is left.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8.",
+    "Alternative, also correct: T20 · 9 · D20"
+   ]
+  },
+  "11": {
+   "alts": [],
+   "miss": [
+    "1|3|-|8|D4",
+    "2|D4|4|4|D2"
+   ],
+   "route": "3 · D4",
+   "why": [
+    "1st dart: 11 − 3 = 8  ·  2nd dart: D4",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "If the dart at D4 hits only single 4, 4 is left = D2."
+   ]
+  },
+  "110": {
+   "alts": [
+    "T20 · Bull",
+    "T20 · 18 · D16"
+   ],
+   "miss": [
+    "1|T20|20|90|T20 · D15",
+    "2|10|-|40|D20"
+   ],
+   "route": "T20 · 10 · D20",
+   "why": [
+    "1st dart: 110 − T20 = 50  ·  2nd dart: 50 − 10 = 40  ·  3rd dart: D20",
+    "Start on T20: you stay on your scoring target, then 50 is left.",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10.",
+    "Two-dart alternative: T20 · Bull. It saves a dart, but the bull is a small target."
+   ]
+  },
+  "111": {
+   "alts": [
+    "T19 · 14 · D20"
+   ],
+   "miss": [
+    "1|T20|20|91|T17 · D20",
+    "2|11|-|40|D20"
+   ],
+   "route": "T20 · 11 · D20",
+   "why": [
+    "1st dart: 111 − T20 = 51  ·  2nd dart: 51 − 11 = 40  ·  3rd dart: D20",
+    "Start on T20: you stay on your scoring target, then 51 is left.",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10.",
+    "Alternative, also correct: T19 · 14 · D20"
+   ]
+  },
+  "112": {
+   "alts": [
+    "T20 · 20 · D16"
+   ],
+   "miss": [
+    "1|T20|20|92|T20 · D16",
+    "2|12|-|40|D20"
+   ],
+   "route": "T20 · 12 · D20",
+   "why": [
+    "1st dart: 112 − T20 = 52  ·  2nd dart: 52 − 12 = 40  ·  3rd dart: D20",
+    "Start on T20: you stay on your scoring target, then 52 is left.",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10.",
+    "Alternative, also correct: T20 · 20 · D16"
+   ]
+  },
+  "113": {
+   "alts": [
+    "T20 · 13 · D20"
+   ],
+   "miss": [
+    "1|T19|19|94|T18 · D20",
+    "2|16|-|40|D20"
+   ],
+   "route": "T19 · 16 · D20",
+   "why": [
+    "1st dart: 113 − T19 = 56  ·  2nd dart: 56 − 16 = 40  ·  3rd dart: D20",
+    "113 is odd: the odd T19 leaves an even number (56).",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10.",
+    "Alternative, also correct: T20 · 13 · D20"
+   ]
+  },
+  "114": {
+   "alts": [
+    "T18 · 20 · D20"
+   ],
+   "miss": [
+    "1|T20|20|94|T18 · D20",
+    "2|14|-|40|D20"
+   ],
+   "route": "T20 · 14 · D20",
+   "why": [
+    "1st dart: 114 − T20 = 54  ·  2nd dart: 54 − 14 = 40  ·  3rd dart: D20",
+    "Start on T20: you stay on your scoring target, then 54 is left.",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10.",
+    "Alternative, also correct: T18 · 20 · D20"
+   ]
+  },
+  "115": {
+   "alts": [
+    "T19 · 18 · D20"
+   ],
+   "miss": [
+    "1|T20|20|95|T19 · D19",
+    "2|15|-|40|D20"
+   ],
+   "route": "T20 · 15 · D20",
+   "why": [
+    "1st dart: 115 − T20 = 55  ·  2nd dart: 55 − 15 = 40  ·  3rd dart: D20",
+    "Start on T20: you stay on your scoring target, then 55 is left.",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10.",
+    "Alternative, also correct: T19 · 18 · D20"
+   ]
+  },
+  "116": {
+   "alts": [
+    "T19 · 19 · D20"
+   ],
+   "miss": [
+    "1|T20|20|96|T20 · D18",
+    "2|16|-|40|D20"
+   ],
+   "route": "T20 · 16 · D20",
+   "why": [
+    "1st dart: 116 − T20 = 56  ·  2nd dart: 56 − 16 = 40  ·  3rd dart: D20",
+    "Start on T20: you stay on your scoring target, then 56 is left.",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10.",
+    "Alternative, also correct: T19 · 19 · D20"
+   ]
+  },
+  "117": {
+   "alts": [
+    "T19 · 20 · D20"
+   ],
+   "miss": [
+    "1|T20|20|97|T19 · D20",
+    "2|17|-|40|D20"
+   ],
+   "route": "T20 · 17 · D20",
+   "why": [
+    "1st dart: 117 − T20 = 57  ·  2nd dart: 57 − 17 = 40  ·  3rd dart: D20",
+    "Start on T20: you stay on your scoring target, then 57 is left.",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10.",
+    "Alternative, also correct: T19 · 20 · D20"
+   ]
+  },
+  "118": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|98|T20 · D19",
+    "2|18|-|40|D20"
+   ],
+   "route": "T20 · 18 · D20",
+   "why": [
+    "1st dart: 118 − T20 = 58  ·  2nd dart: 58 − 18 = 40  ·  3rd dart: D20",
+    "Start on T20: you stay on your scoring target, then 58 is left.",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10."
+   ]
+  },
+  "119": {
+   "alts": [
+    "T19 · 12 · Bull",
+    "T19 · T10 · D16"
+   ],
+   "miss": [
+    "1|T19|19|100|T20 · D20",
+    "2|T12|12|50|Bull"
+   ],
+   "route": "T19 · T12 · D13",
+   "why": [
+    "1st dart: 119 − T19 = 62  ·  2nd dart: 62 − T12 = 26  ·  3rd dart: D13",
+    "119 is odd: the odd T19 leaves an even number (62).",
+    "If the dart at D13 hits only single 13, 13 is left: odd, so you need two darts.",
+    "Alternative, also correct: T19 · 12 · Bull"
+   ]
+  },
+  "12": {
+   "alts": [],
+   "miss": [
+    "1|D6|6|6|D3"
+   ],
+   "route": "D6",
+   "why": [
+    "Even number up to 40: go straight for D6.",
+    "If the dart at D6 hits only single 6, 6 is left = D3."
+   ]
+  },
+  "120": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|100|T20 · D20",
+    "2|20|-|40|D20"
+   ],
+   "route": "T20 · 20 · D20",
+   "why": [
+    "1st dart: 120 − T20 = 60  ·  2nd dart: 60 − 20 = 40  ·  3rd dart: D20",
+    "Start on T20: you stay on your scoring target, then 60 is left.",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10."
+   ]
+  },
+  "121": {
+   "alts": [
+    "T20 · 11 · Bull",
+    "T17 · T10 · D20"
+   ],
+   "miss": [
+    "1|T20|20|101|T17 · Bull",
+    "2|T11|11|50|Bull"
+   ],
+   "route": "T20 · T11 · D14",
+   "why": [
+    "1st dart: 121 − T20 = 61  ·  2nd dart: 61 − T11 = 28  ·  3rd dart: D14",
+    "Start on T20: you stay on your scoring target, then 61 is left.",
+    "If the dart at D14 hits only single 14, 14 is left = D7.",
+    "Alternative, also correct: T20 · 11 · Bull"
+   ]
+  },
+  "122": {
+   "alts": [
+    "T18 · 18 · Bull",
+    "T18 · T20 · D4"
+   ],
+   "miss": [
+    "1|T18|18|104|T18 · Bull",
+    "2|T18|18|50|Bull"
+   ],
+   "route": "T18 · T18 · D7",
+   "why": [
+    "1st dart: 122 − T18 = 68  ·  2nd dart: 68 − T18 = 14  ·  3rd dart: D7",
+    "If the dart at D7 hits only single 7, 7 is left: odd, so you need two darts.",
+    "Alternative, also correct: T18 · 18 · Bull"
+   ]
+  },
+  "123": {
+   "alts": [
+    "T19 · 16 · Bull"
+   ],
+   "miss": [
+    "1|T19|19|104|T18 · Bull",
+    "2|T16|16|50|Bull"
+   ],
+   "route": "T19 · T16 · D9",
+   "why": [
+    "1st dart: 123 − T19 = 66  ·  2nd dart: 66 − T16 = 18  ·  3rd dart: D9",
+    "123 is odd: the odd T19 leaves an even number (66).",
+    "If the dart at D9 hits only single 9, 9 is left: odd, so you need two darts.",
+    "Alternative, also correct: T19 · 16 · Bull"
+   ]
+  },
+  "124": {
+   "alts": [
+    "T20 · 14 · Bull",
+    "T20 · T16 · D8"
+   ],
+   "miss": [
+    "1|T20|20|104|T18 · Bull",
+    "2|T14|14|50|Bull"
+   ],
+   "route": "T20 · T14 · D11",
+   "why": [
+    "1st dart: 124 − T20 = 64  ·  2nd dart: 64 − T14 = 22  ·  3rd dart: D11",
+    "Start on T20: you stay on your scoring target, then 64 is left.",
+    "If the dart at D11 hits only single 11, 11 is left: odd, so you need two darts.",
+    "Alternative, also correct: T20 · 14 · Bull"
+   ]
+  },
+  "125": {
+   "alts": [
+    "Bull · T17 · D12",
+    "T18 · T13 · D16"
+   ],
+   "miss": [
+    "1|25|-|100|T20 · D20",
+    "2|T20|20|80|-"
+   ],
+   "route": "25 · T20 · D20",
+   "why": [
+    "1st dart: 125 − 25 = 100  ·  2nd dart: 100 − T20 = 40  ·  3rd dart: D20",
+    "The 25 leaves exactly 100: T20 · D20.",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10.",
+    "Alternative, also correct: Bull · T17 · D12"
+   ]
+  },
+  "126": {
+   "alts": [
+    "T19 · 19 · Bull"
+   ],
+   "miss": [
+    "1|T19|19|107|T19 · Bull",
+    "2|T19|19|50|Bull"
+   ],
+   "route": "T19 · T19 · D6",
+   "why": [
+    "1st dart: 126 − T19 = 69  ·  2nd dart: 69 − T19 = 12  ·  3rd dart: D6",
+    "If the dart at D6 hits only single 6, 6 is left = D3.",
+    "Alternative, also correct: T19 · 19 · Bull"
+   ]
+  },
+  "127": {
+   "alts": [
+    "T20 · 17 · Bull"
+   ],
+   "miss": [
+    "1|T20|20|107|T19 · Bull",
+    "2|T17|17|50|Bull"
+   ],
+   "route": "T20 · T17 · D8",
+   "why": [
+    "1st dart: 127 − T20 = 67  ·  2nd dart: 67 − T17 = 16  ·  3rd dart: D8",
+    "Start on T20: you stay on your scoring target, then 67 is left.",
+    "D8 halves nicely: 8 → 4 → 2 → 1. If the dart at D8 hits only single 8, 8 is left = D4.",
+    "Alternative, also correct: T20 · 17 · Bull"
+   ]
+  },
+  "128": {
+   "alts": [
+    "18 · T20 · Bull",
+    "T18 · T18 · D10"
+   ],
+   "miss": [
+    "1|T18|18|110|T20 · Bull",
+    "2|T14|14|60|-"
+   ],
+   "route": "T18 · T14 · D16",
+   "why": [
+    "1st dart: 128 − T18 = 74  ·  2nd dart: 74 − T14 = 32  ·  3rd dart: D16",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8.",
+    "Alternative, also correct: 18 · T20 · Bull"
+   ]
+  },
+  "129": {
+   "alts": [
+    "19 · T20 · Bull",
+    "T20 · T19 · D6"
+   ],
+   "miss": [
+    "1|T19|19|110|T20 · Bull",
+    "2|T16|16|56|-"
+   ],
+   "route": "T19 · T16 · D12",
+   "why": [
+    "1st dart: 129 − T19 = 72  ·  2nd dart: 72 − T16 = 24  ·  3rd dart: D12",
+    "129 is odd: the odd T19 leaves an even number (72).",
+    "If the dart at D12 hits only single 12, 12 is left = D6.",
+    "Alternative, also correct: 19 · T20 · Bull"
+   ]
+  },
+  "13": {
+   "alts": [],
+   "miss": [
+    "1|5|-|8|D4",
+    "2|D4|4|4|D2"
+   ],
+   "route": "5 · D4",
+   "why": [
+    "1st dart: 13 − 5 = 8  ·  2nd dart: D4",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "If the dart at D4 hits only single 4, 4 is left = D2."
+   ]
+  },
+  "130": {
+   "alts": [
+    "T20 · 20 · Bull",
+    "T20 · T18 · D8"
+   ],
+   "miss": [
+    "1|T20|20|110|T20 · Bull",
+    "2|T20|20|50|Bull"
+   ],
+   "route": "T20 · T20 · D5",
+   "why": [
+    "1st dart: 130 − T20 = 70  ·  2nd dart: 70 − T20 = 10  ·  3rd dart: D5",
+    "Start on T20: you stay on your scoring target, then 70 is left.",
+    "If the dart at D5 hits only single 5, 5 is left: odd, so you need two darts.",
+    "Alternative, also correct: T20 · 20 · Bull"
+   ]
+  },
+  "131": {
+   "alts": [
+    "T19 · T14 · D16"
+   ],
+   "miss": [
+    "1|T20|20|111|-",
+    "2|T13|13|58|-"
+   ],
+   "route": "T20 · T13 · D16",
+   "why": [
+    "1st dart: 131 − T20 = 71  ·  2nd dart: 71 − T13 = 32  ·  3rd dart: D16",
+    "Start on T20: you stay on your scoring target, then 71 is left.",
+    "Single 20 leaves 111, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8.",
+    "Alternative, also correct: T19 · T14 · D16"
+   ]
+  },
+  "132": {
+   "alts": [
+    "25 · T19 · Bull",
+    "Bull · Bull · D16",
+    "Bull · T14 · D20"
+   ],
+   "miss": [
+    "1|T20|20|112|-",
+    "2|T16|16|56|-"
+   ],
+   "route": "T20 · T16 · D12",
+   "why": [
+    "1st dart: 132 − T20 = 72  ·  2nd dart: 72 − T16 = 24  ·  3rd dart: D12",
+    "Start on T20: you stay on your scoring target, then 72 is left.",
+    "Single 20 leaves 112, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "If the dart at D12 hits only single 12, 12 is left = D6.",
+    "Alternative, also correct: 25 · T19 · Bull"
+   ]
+  },
+  "133": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|113|-",
+    "2|T19|19|54|-"
+   ],
+   "route": "T20 · T19 · D8",
+   "why": [
+    "1st dart: 133 − T20 = 73  ·  2nd dart: 73 − T19 = 16  ·  3rd dart: D8",
+    "Start on T20: you stay on your scoring target, then 73 is left.",
+    "Single 20 leaves 113, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "D8 halves nicely: 8 → 4 → 2 → 1. If the dart at D8 hits only single 8, 8 is left = D4."
+   ]
+  },
+  "134": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|114|-",
+    "2|T14|14|60|-"
+   ],
+   "route": "T20 · T14 · D16",
+   "why": [
+    "1st dart: 134 − T20 = 74  ·  2nd dart: 74 − T14 = 32  ·  3rd dart: D16",
+    "Start on T20: you stay on your scoring target, then 74 is left.",
+    "Single 20 leaves 114, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8."
+   ]
+  },
+  "135": {
+   "alts": [
+    "25 · T20 · Bull",
+    "Bull · T15 · D20"
+   ],
+   "miss": [
+    "1|T20|20|115|-",
+    "2|T17|17|58|-"
+   ],
+   "route": "T20 · T17 · D12",
+   "why": [
+    "1st dart: 135 − T20 = 75  ·  2nd dart: 75 − T17 = 24  ·  3rd dart: D12",
+    "Start on T20: you stay on your scoring target, then 75 is left.",
+    "Single 20 leaves 115, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "If the dart at D12 hits only single 12, 12 is left = D6.",
+    "Alternative, also correct: 25 · T20 · Bull"
+   ]
+  },
+  "136": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|116|-",
+    "2|T20|20|56|-"
+   ],
+   "route": "T20 · T20 · D8",
+   "why": [
+    "1st dart: 136 − T20 = 76  ·  2nd dart: 76 − T20 = 16  ·  3rd dart: D8",
+    "Start on T20: you stay on your scoring target, then 76 is left.",
+    "Single 20 leaves 116, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "D8 halves nicely: 8 → 4 → 2 → 1. If the dart at D8 hits only single 8, 8 is left = D4."
+   ]
+  },
+  "137": {
+   "alts": [
+    "T19 · T16 · D16"
+   ],
+   "miss": [
+    "1|T20|20|117|-",
+    "2|T19|19|58|-"
+   ],
+   "route": "T20 · T19 · D10",
+   "why": [
+    "1st dart: 137 − T20 = 77  ·  2nd dart: 77 − T19 = 20  ·  3rd dart: D10",
+    "Start on T20: you stay on your scoring target, then 77 is left.",
+    "Single 20 leaves 117, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "If the dart at D10 hits only single 10, 10 is left = D5.",
+    "Alternative, also correct: T19 · T16 · D16"
+   ]
+  },
+  "138": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|118|-",
+    "2|T18|18|60|-"
+   ],
+   "route": "T20 · T18 · D12",
+   "why": [
+    "1st dart: 138 − T20 = 78  ·  2nd dart: 78 − T18 = 24  ·  3rd dart: D12",
+    "Start on T20: you stay on your scoring target, then 78 is left.",
+    "Single 20 leaves 118, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "If the dart at D12 hits only single 12, 12 is left = D6."
+   ]
+  },
+  "139": {
+   "alts": [
+    "T20 · T19 · D11",
+    "T20 · T13 · D20"
+   ],
+   "miss": [
+    "1|T19|19|120|-",
+    "2|T14|14|68|-"
+   ],
+   "route": "T19 · T14 · D20",
+   "why": [
+    "1st dart: 139 − T19 = 82  ·  2nd dart: 82 − T14 = 40  ·  3rd dart: D20",
+    "139 is odd: the odd T19 leaves an even number (82).",
+    "Single 19 leaves 120, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10.",
+    "Alternative, also correct: T20 · T19 · D11"
+   ]
+  },
+  "14": {
+   "alts": [],
+   "miss": [
+    "1|D7|7|7|3 · D2"
+   ],
+   "route": "D7",
+   "why": [
+    "Even number up to 40: go straight for D7.",
+    "If the dart at D7 hits only single 7, 7 is left: odd, so you need two darts."
+   ]
+  },
+  "140": {
+   "alts": [
+    "T20 · T16 · D16"
+   ],
+   "miss": [
+    "1|T20|20|120|-",
+    "2|T20|20|60|-"
+   ],
+   "route": "T20 · T20 · D10",
+   "why": [
+    "1st dart: 140 − T20 = 80  ·  2nd dart: 80 − T20 = 20  ·  3rd dart: D10",
+    "Start on T20: you stay on your scoring target, then 80 is left.",
+    "Single 20 leaves 120, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "If the dart at D10 hits only single 10, 10 is left = D5.",
+    "Alternative, also correct: T20 · T16 · D16"
+   ]
+  },
+  "141": {
+   "alts": [
+    "T17 · T18 · D18"
+   ],
+   "miss": [
+    "1|T20|20|121|-",
+    "2|T19|19|62|-"
+   ],
+   "route": "T20 · T19 · D12",
+   "why": [
+    "1st dart: 141 − T20 = 81  ·  2nd dart: 81 − T19 = 24  ·  3rd dart: D12",
+    "Start on T20: you stay on your scoring target, then 81 is left.",
+    "Single 20 leaves 121, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "If the dart at D12 hits only single 12, 12 is left = D6.",
+    "Alternative, also correct: T17 · T18 · D18"
+   ]
+  },
+  "142": {
+   "alts": [
+    "T20 · T18 · D14"
+   ],
+   "miss": [
+    "1|T20|20|122|-",
+    "2|T14|14|68|-"
+   ],
+   "route": "T20 · T14 · D20",
+   "why": [
+    "1st dart: 142 − T20 = 82  ·  2nd dart: 82 − T14 = 40  ·  3rd dart: D20",
+    "Start on T20: you stay on your scoring target, then 82 is left.",
+    "Single 20 leaves 122, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10.",
+    "Alternative, also correct: T20 · T18 · D14"
+   ]
+  },
+  "143": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|123|-",
+    "2|T17|17|66|-"
+   ],
+   "route": "T20 · T17 · D16",
+   "why": [
+    "1st dart: 143 − T20 = 83  ·  2nd dart: 83 − T17 = 32  ·  3rd dart: D16",
+    "Start on T20: you stay on your scoring target, then 83 is left.",
+    "Single 20 leaves 123, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8."
+   ]
+  },
+  "144": {
+   "alts": [
+    "T18 · T18 · D18"
+   ],
+   "miss": [
+    "1|T20|20|124|-",
+    "2|T20|20|64|-"
+   ],
+   "route": "T20 · T20 · D12",
+   "why": [
+    "1st dart: 144 − T20 = 84  ·  2nd dart: 84 − T20 = 24  ·  3rd dart: D12",
+    "Start on T20: you stay on your scoring target, then 84 is left.",
+    "Single 20 leaves 124, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "If the dart at D12 hits only single 12, 12 is left = D6.",
+    "Alternative, also correct: T18 · T18 · D18"
+   ]
+  },
+  "145": {
+   "alts": [
+    "T20 · T19 · D14"
+   ],
+   "miss": [
+    "1|T20|20|125|-",
+    "2|T15|15|70|-"
+   ],
+   "route": "T20 · T15 · D20",
+   "why": [
+    "1st dart: 145 − T20 = 85  ·  2nd dart: 85 − T15 = 40  ·  3rd dart: D20",
+    "Start on T20: you stay on your scoring target, then 85 is left.",
+    "Single 20 leaves 125, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10.",
+    "Alternative, also correct: T20 · T19 · D14"
+   ]
+  },
+  "146": {
+   "alts": [
+    "T19 · T19 · D16"
+   ],
+   "miss": [
+    "1|T20|20|126|-",
+    "2|T18|18|68|-"
+   ],
+   "route": "T20 · T18 · D16",
+   "why": [
+    "1st dart: 146 − T20 = 86  ·  2nd dart: 86 − T18 = 32  ·  3rd dart: D16",
+    "Start on T20: you stay on your scoring target, then 86 is left.",
+    "Single 20 leaves 126, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8.",
+    "Alternative, also correct: T19 · T19 · D16"
+   ]
+  },
+  "147": {
+   "alts": [
+    "T19 · T18 · D18"
+   ],
+   "miss": [
+    "1|T20|20|127|-",
+    "2|T17|17|70|-"
+   ],
+   "route": "T20 · T17 · D18",
+   "why": [
+    "1st dart: 147 − T20 = 87  ·  2nd dart: 87 − T17 = 36  ·  3rd dart: D18",
+    "Start on T20: you stay on your scoring target, then 87 is left.",
+    "Single 20 leaves 127, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "If the dart at D18 hits only single 18, 18 is left = D9.",
+    "Alternative, also correct: T19 · T18 · D18"
+   ]
+  },
+  "148": {
+   "alts": [
+    "T20 · T20 · D14"
+   ],
+   "miss": [
+    "1|T20|20|128|-",
+    "2|T16|16|72|-"
+   ],
+   "route": "T20 · T16 · D20",
+   "why": [
+    "1st dart: 148 − T20 = 88  ·  2nd dart: 88 − T16 = 40  ·  3rd dart: D20",
+    "Start on T20: you stay on your scoring target, then 88 is left.",
+    "Single 20 leaves 128, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10.",
+    "Alternative, also correct: T20 · T20 · D14"
+   ]
+  },
+  "149": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|129|-",
+    "2|T19|19|70|-"
+   ],
+   "route": "T20 · T19 · D16",
+   "why": [
+    "1st dart: 149 − T20 = 89  ·  2nd dart: 89 − T19 = 32  ·  3rd dart: D16",
+    "Start on T20: you stay on your scoring target, then 89 is left.",
+    "Single 20 leaves 129, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8."
+   ]
+  },
+  "15": {
+   "alts": [],
+   "miss": [
+    "1|7|-|8|D4",
+    "2|D4|4|4|D2"
+   ],
+   "route": "7 · D4",
+   "why": [
+    "1st dart: 15 − 7 = 8  ·  2nd dart: D4",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "If the dart at D4 hits only single 4, 4 is left = D2."
+   ]
+  },
+  "150": {
+   "alts": [
+    "T19 · T19 · D18"
+   ],
+   "miss": [
+    "1|T20|20|130|-",
+    "2|T18|18|72|-"
+   ],
+   "route": "T20 · T18 · D18",
+   "why": [
+    "1st dart: 150 − T20 = 90  ·  2nd dart: 90 − T18 = 36  ·  3rd dart: D18",
+    "Start on T20: you stay on your scoring target, then 90 is left.",
+    "Single 20 leaves 130, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "If the dart at D18 hits only single 18, 18 is left = D9.",
+    "Alternative, also correct: T19 · T19 · D18"
+   ]
+  },
+  "151": {
+   "alts": [
+    "T19 · T18 · D20"
+   ],
+   "miss": [
+    "1|T20|20|131|-",
+    "2|T17|17|74|-"
+   ],
+   "route": "T20 · T17 · D20",
+   "why": [
+    "1st dart: 151 − T20 = 91  ·  2nd dart: 91 − T17 = 40  ·  3rd dart: D20",
+    "Start on T20: you stay on your scoring target, then 91 is left.",
+    "Single 20 leaves 131, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10.",
+    "Alternative, also correct: T19 · T18 · D20"
+   ]
+  },
+  "152": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|132|-",
+    "2|T20|20|72|-"
+   ],
+   "route": "T20 · T20 · D16",
+   "why": [
+    "1st dart: 152 − T20 = 92  ·  2nd dart: 92 − T20 = 32  ·  3rd dart: D16",
+    "Start on T20: you stay on your scoring target, then 92 is left.",
+    "Single 20 leaves 132, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8."
+   ]
+  },
+  "153": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|133|-",
+    "2|T19|19|74|-"
+   ],
+   "route": "T20 · T19 · D18",
+   "why": [
+    "1st dart: 153 − T20 = 93  ·  2nd dart: 93 − T19 = 36  ·  3rd dart: D18",
+    "Start on T20: you stay on your scoring target, then 93 is left.",
+    "Single 20 leaves 133, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "If the dart at D18 hits only single 18, 18 is left = D9."
+   ]
+  },
+  "154": {
+   "alts": [
+    "T19 · T19 · D20"
+   ],
+   "miss": [
+    "1|T20|20|134|-",
+    "2|T18|18|76|-"
+   ],
+   "route": "T20 · T18 · D20",
+   "why": [
+    "1st dart: 154 − T20 = 94  ·  2nd dart: 94 − T18 = 40  ·  3rd dart: D20",
+    "Start on T20: you stay on your scoring target, then 94 is left.",
+    "Single 20 leaves 134, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10.",
+    "Alternative, also correct: T19 · T19 · D20"
+   ]
+  },
+  "155": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|135|-",
+    "2|T19|19|76|-"
+   ],
+   "route": "T20 · T19 · D19",
+   "why": [
+    "1st dart: 155 − T20 = 95  ·  2nd dart: 95 − T19 = 38  ·  3rd dart: D19",
+    "Start on T20: you stay on your scoring target, then 95 is left.",
+    "Single 20 leaves 135, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "If the dart at D19 hits only single 19, 19 is left: odd, so you need two darts."
+   ]
+  },
+  "156": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|136|-",
+    "2|T20|20|76|-"
+   ],
+   "route": "T20 · T20 · D18",
+   "why": [
+    "1st dart: 156 − T20 = 96  ·  2nd dart: 96 − T20 = 36  ·  3rd dart: D18",
+    "Start on T20: you stay on your scoring target, then 96 is left.",
+    "Single 20 leaves 136, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "If the dart at D18 hits only single 18, 18 is left = D9."
+   ]
+  },
+  "157": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|137|-",
+    "2|T19|19|78|-"
+   ],
+   "route": "T20 · T19 · D20",
+   "why": [
+    "1st dart: 157 − T20 = 97  ·  2nd dart: 97 − T19 = 40  ·  3rd dart: D20",
+    "Start on T20: you stay on your scoring target, then 97 is left.",
+    "Single 20 leaves 137, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10."
+   ]
+  },
+  "158": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|138|-",
+    "2|T20|20|78|-"
+   ],
+   "route": "T20 · T20 · D19",
+   "why": [
+    "1st dart: 158 − T20 = 98  ·  2nd dart: 98 − T20 = 38  ·  3rd dart: D19",
+    "Start on T20: you stay on your scoring target, then 98 is left.",
+    "Single 20 leaves 138, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "If the dart at D19 hits only single 19, 19 is left: odd, so you need two darts."
+   ]
+  },
+  "159": {
+   "bogey": {
+    "leave": "1-dart finish: D16",
+    "left": 32,
+    "plan": "T20 · T19 · 10",
+    "then": "D16"
+   },
+   "why": [
+    "159 is a bogey: it can’t be checked out with three darts."
+   ]
+  },
+  "16": {
+   "alts": [],
+   "miss": [
+    "1|D8|8|8|D4"
+   ],
+   "route": "D8",
+   "why": [
+    "Even number up to 40: go straight for D8.",
+    "D8 halves nicely: 8 → 4 → 2 → 1. If the dart at D8 hits only single 8, 8 is left = D4."
+   ]
+  },
+  "160": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|140|-",
+    "2|T20|20|80|-"
+   ],
+   "route": "T20 · T20 · D20",
+   "why": [
+    "1st dart: 160 − T20 = 100  ·  2nd dart: 100 − T20 = 40  ·  3rd dart: D20",
+    "Start on T20: you stay on your scoring target, then 100 is left.",
+    "Single 20 leaves 140, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10."
+   ]
+  },
+  "161": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|141|-",
+    "2|T17|17|84|-"
+   ],
+   "route": "T20 · T17 · Bull",
+   "why": [
+    "1st dart: 161 − T20 = 101  ·  2nd dart: 101 − T17 = 50  ·  3rd dart: Bull",
+    "Start on T20: you stay on your scoring target, then 101 is left.",
+    "Single 20 leaves 141, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "The bull is small. Only play it when needed or when it saves darts."
+   ]
+  },
+  "162": {
+   "bogey": {
+    "leave": "1-dart finish: D16",
+    "left": 32,
+    "plan": "T20 · T20 · 10",
+    "then": "D16"
+   },
+   "why": [
+    "162 is a bogey: it can’t be checked out with three darts."
+   ]
+  },
+  "163": {
+   "bogey": {
+    "leave": "1-dart finish: D16",
+    "left": 32,
+    "plan": "T20 · T20 · 11",
+    "then": "D16"
+   },
+   "why": [
+    "163 is a bogey: it can’t be checked out with three darts."
+   ]
+  },
+  "164": {
+   "alts": [
+    "T19 · T19 · Bull"
+   ],
+   "miss": [
+    "1|T20|20|144|-",
+    "2|T18|18|86|-"
+   ],
+   "route": "T20 · T18 · Bull",
+   "why": [
+    "1st dart: 164 − T20 = 104  ·  2nd dart: 104 − T18 = 50  ·  3rd dart: Bull",
+    "Start on T20: you stay on your scoring target, then 104 is left.",
+    "Single 20 leaves 144, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "The bull is small. Only play it when needed or when it saves darts.",
+    "Alternative, also correct: T19 · T19 · Bull"
+   ]
+  },
+  "165": {
+   "bogey": {
+    "leave": "1-dart finish: D16",
+    "left": 32,
+    "plan": "T20 · T20 · 13",
+    "then": "D16"
+   },
+   "why": [
+    "165 is a bogey: it can’t be checked out with three darts."
+   ]
+  },
+  "166": {
+   "bogey": {
+    "leave": "1-dart finish: D16",
+    "left": 32,
+    "plan": "T20 · T20 · 14",
+    "then": "D16"
+   },
+   "why": [
+    "166 is a bogey: it can’t be checked out with three darts."
+   ]
+  },
+  "167": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|147|-",
+    "2|T19|19|88|-"
+   ],
+   "route": "T20 · T19 · Bull",
+   "why": [
+    "1st dart: 167 − T20 = 107  ·  2nd dart: 107 − T19 = 50  ·  3rd dart: Bull",
+    "Start on T20: you stay on your scoring target, then 107 is left.",
+    "Single 20 leaves 147, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "The bull is small. Only play it when needed or when it saves darts."
+   ]
+  },
+  "168": {
+   "bogey": {
+    "leave": "1-dart finish: D16",
+    "left": 32,
+    "plan": "T20 · T19 · 19",
+    "then": "D16"
+   },
+   "why": [
+    "168 is a bogey: it can’t be checked out with three darts."
+   ]
+  },
+  "169": {
+   "bogey": {
+    "leave": "1-dart finish: D16",
+    "left": 32,
+    "plan": "T20 · T20 · 17",
+    "then": "D16"
+   },
+   "why": [
+    "169 is a bogey: it can’t be checked out with three darts."
+   ]
+  },
+  "17": {
+   "alts": [],
+   "miss": [
+    "1|1|-|16|D8",
+    "2|D8|8|8|D4"
+   ],
+   "route": "1 · D8",
+   "why": [
+    "1st dart: 17 − 1 = 16  ·  2nd dart: D8",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D8 halves nicely: 8 → 4 → 2 → 1. If the dart at D8 hits only single 8, 8 is left = D4."
+   ]
+  },
+  "170": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|150|-",
+    "2|T20|20|90|-"
+   ],
+   "route": "T20 · T20 · Bull",
+   "why": [
+    "1st dart: 170 − T20 = 110  ·  2nd dart: 110 − T20 = 50  ·  3rd dart: Bull",
+    "Start on T20: you stay on your scoring target, then 110 is left.",
+    "Single 20 leaves 150, no two-dart finish. So score with the 2nd dart and set up with the last one.",
+    "The bull is small. Only play it when needed or when it saves darts."
+   ]
+  },
+  "18": {
+   "alts": [],
+   "miss": [
+    "1|D9|9|9|1 · D4"
+   ],
+   "route": "D9",
+   "why": [
+    "Even number up to 40: go straight for D9.",
+    "If the dart at D9 hits only single 9, 9 is left: odd, so you need two darts."
+   ]
+  },
+  "19": {
+   "alts": [],
+   "miss": [
+    "1|3|-|16|D8",
+    "2|D8|8|8|D4"
+   ],
+   "route": "3 · D8",
+   "why": [
+    "1st dart: 19 − 3 = 16  ·  2nd dart: D8",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D8 halves nicely: 8 → 4 → 2 → 1. If the dart at D8 hits only single 8, 8 is left = D4."
+   ]
+  },
+  "2": {
+   "alts": [],
+   "miss": [],
+   "route": "D1",
+   "why": [
+    "Even number up to 40: go straight for D1.",
+    "D1 is the last double: hit single 1 and 1 is left, which is a bust."
+   ]
+  },
+  "20": {
+   "alts": [],
+   "miss": [
+    "1|D10|10|10|D5"
+   ],
+   "route": "D10",
+   "why": [
+    "Even number up to 40: go straight for D10.",
+    "If the dart at D10 hits only single 10, 10 is left = D5."
+   ]
+  },
+  "21": {
+   "alts": [],
+   "miss": [
+    "1|5|-|16|D8",
+    "2|D8|8|8|D4"
+   ],
+   "route": "5 · D8",
+   "why": [
+    "1st dart: 21 − 5 = 16  ·  2nd dart: D8",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D8 halves nicely: 8 → 4 → 2 → 1. If the dart at D8 hits only single 8, 8 is left = D4."
+   ]
+  },
+  "22": {
+   "alts": [],
+   "miss": [
+    "1|D11|11|11|3 · D4"
+   ],
+   "route": "D11",
+   "why": [
+    "Even number up to 40: go straight for D11.",
+    "If the dart at D11 hits only single 11, 11 is left: odd, so you need two darts."
+   ]
+  },
+  "23": {
+   "alts": [],
+   "miss": [
+    "1|7|-|16|D8",
+    "2|D8|8|8|D4"
+   ],
+   "route": "7 · D8",
+   "why": [
+    "1st dart: 23 − 7 = 16  ·  2nd dart: D8",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D8 halves nicely: 8 → 4 → 2 → 1. If the dart at D8 hits only single 8, 8 is left = D4."
+   ]
+  },
+  "24": {
+   "alts": [],
+   "miss": [
+    "1|D12|12|12|D6"
+   ],
+   "route": "D12",
+   "why": [
+    "Even number up to 40: go straight for D12.",
+    "If the dart at D12 hits only single 12, 12 is left = D6."
+   ]
+  },
+  "25": {
+   "alts": [],
+   "miss": [
+    "1|9|-|16|D8",
+    "2|D8|8|8|D4"
+   ],
+   "route": "9 · D8",
+   "why": [
+    "1st dart: 25 − 9 = 16  ·  2nd dart: D8",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D8 halves nicely: 8 → 4 → 2 → 1. If the dart at D8 hits only single 8, 8 is left = D4."
+   ]
+  },
+  "26": {
+   "alts": [],
+   "miss": [
+    "1|D13|13|13|5 · D4"
+   ],
+   "route": "D13",
+   "why": [
+    "Even number up to 40: go straight for D13.",
+    "If the dart at D13 hits only single 13, 13 is left: odd, so you need two darts."
+   ]
+  },
+  "27": {
+   "alts": [],
+   "miss": [
+    "1|11|-|16|D8",
+    "2|D8|8|8|D4"
+   ],
+   "route": "11 · D8",
+   "why": [
+    "1st dart: 27 − 11 = 16  ·  2nd dart: D8",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D8 halves nicely: 8 → 4 → 2 → 1. If the dart at D8 hits only single 8, 8 is left = D4."
+   ]
+  },
+  "28": {
+   "alts": [],
+   "miss": [
+    "1|D14|14|14|D7"
+   ],
+   "route": "D14",
+   "why": [
+    "Even number up to 40: go straight for D14.",
+    "If the dart at D14 hits only single 14, 14 is left = D7."
+   ]
+  },
+  "29": {
+   "alts": [],
+   "miss": [
+    "1|13|-|16|D8",
+    "2|D8|8|8|D4"
+   ],
+   "route": "13 · D8",
+   "why": [
+    "1st dart: 29 − 13 = 16  ·  2nd dart: D8",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D8 halves nicely: 8 → 4 → 2 → 1. If the dart at D8 hits only single 8, 8 is left = D4."
+   ]
+  },
+  "3": {
+   "alts": [],
+   "miss": [
+    "1|1|-|2|D1"
+   ],
+   "route": "1 · D1",
+   "why": [
+    "1st dart: 3 − 1 = 2  ·  2nd dart: D1",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D1 is the last double: hit single 1 and 1 is left, which is a bust."
+   ]
+  },
+  "30": {
+   "alts": [],
+   "miss": [
+    "1|D15|15|15|7 · D4"
+   ],
+   "route": "D15",
+   "why": [
+    "Even number up to 40: go straight for D15.",
+    "If the dart at D15 hits only single 15, 15 is left: odd, so you need two darts."
+   ]
+  },
+  "31": {
+   "alts": [],
+   "miss": [
+    "1|15|-|16|D8",
+    "2|D8|8|8|D4"
+   ],
+   "route": "15 · D8",
+   "why": [
+    "1st dart: 31 − 15 = 16  ·  2nd dart: D8",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D8 halves nicely: 8 → 4 → 2 → 1. If the dart at D8 hits only single 8, 8 is left = D4."
+   ]
+  },
+  "32": {
+   "alts": [],
+   "miss": [
+    "1|D16|16|16|D8"
+   ],
+   "route": "D16",
+   "why": [
+    "Even number up to 40: go straight for D16.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8."
+   ]
+  },
+  "33": {
+   "alts": [],
+   "miss": [
+    "1|1|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "1 · D16",
+   "why": [
+    "1st dart: 33 − 1 = 32  ·  2nd dart: D16",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8."
+   ]
+  },
+  "34": {
+   "alts": [],
+   "miss": [
+    "1|D17|17|17|1 · D8"
+   ],
+   "route": "D17",
+   "why": [
+    "Even number up to 40: go straight for D17.",
+    "If the dart at D17 hits only single 17, 17 is left: odd, so you need two darts."
+   ]
+  },
+  "35": {
+   "alts": [],
+   "miss": [
+    "1|3|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "3 · D16",
+   "why": [
+    "1st dart: 35 − 3 = 32  ·  2nd dart: D16",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8."
+   ]
+  },
+  "36": {
+   "alts": [],
+   "miss": [
+    "1|D18|18|18|D9"
+   ],
+   "route": "D18",
+   "why": [
+    "Even number up to 40: go straight for D18.",
+    "If the dart at D18 hits only single 18, 18 is left = D9."
+   ]
+  },
+  "37": {
+   "alts": [],
+   "miss": [
+    "1|5|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "5 · D16",
+   "why": [
+    "1st dart: 37 − 5 = 32  ·  2nd dart: D16",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8."
+   ]
+  },
+  "38": {
+   "alts": [],
+   "miss": [
+    "1|D19|19|19|3 · D8"
+   ],
+   "route": "D19",
+   "why": [
+    "Even number up to 40: go straight for D19.",
+    "If the dart at D19 hits only single 19, 19 is left: odd, so you need two darts."
+   ]
+  },
+  "39": {
+   "alts": [],
+   "miss": [
+    "1|7|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "7 · D16",
+   "why": [
+    "1st dart: 39 − 7 = 32  ·  2nd dart: D16",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8."
+   ]
+  },
+  "4": {
+   "alts": [],
+   "miss": [
+    "1|D2|2|2|D1"
+   ],
+   "route": "D2",
+   "why": [
+    "Even number up to 40: go straight for D2.",
+    "If the dart at D2 hits only single 2, 2 is left = D1."
+   ]
+  },
+  "40": {
+   "alts": [],
+   "miss": [
+    "1|D20|20|20|D10"
+   ],
+   "route": "D20",
+   "why": [
+    "Even number up to 40: go straight for D20.",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10."
+   ]
+  },
+  "41": {
+   "alts": [
+    "1 · D20"
+   ],
+   "miss": [
+    "1|9|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "9 · D16",
+   "why": [
+    "1st dart: 41 − 9 = 32  ·  2nd dart: D16",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8.",
+    "Alternative, also correct: 1 · D20"
+   ]
+  },
+  "42": {
+   "alts": [
+    "2 · D20"
+   ],
+   "miss": [
+    "1|10|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "10 · D16",
+   "why": [
+    "1st dart: 42 − 10 = 32  ·  2nd dart: D16",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8.",
+    "Alternative, also correct: 2 · D20"
+   ]
+  },
+  "43": {
+   "alts": [
+    "3 · D20"
+   ],
+   "miss": [
+    "1|11|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "11 · D16",
+   "why": [
+    "1st dart: 43 − 11 = 32  ·  2nd dart: D16",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8.",
+    "Alternative, also correct: 3 · D20"
+   ]
+  },
+  "44": {
+   "alts": [
+    "4 · D20"
+   ],
+   "miss": [
+    "1|12|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "12 · D16",
+   "why": [
+    "1st dart: 44 − 12 = 32  ·  2nd dart: D16",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8.",
+    "Alternative, also correct: 4 · D20"
+   ]
+  },
+  "45": {
+   "alts": [
+    "5 · D20"
+   ],
+   "miss": [
+    "1|13|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "13 · D16",
+   "why": [
+    "1st dart: 45 − 13 = 32  ·  2nd dart: D16",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8.",
+    "Alternative, also correct: 5 · D20"
+   ]
+  },
+  "46": {
+   "alts": [
+    "6 · D20"
+   ],
+   "miss": [
+    "1|14|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "14 · D16",
+   "why": [
+    "1st dart: 46 − 14 = 32  ·  2nd dart: D16",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8.",
+    "Alternative, also correct: 6 · D20"
+   ]
+  },
+  "47": {
+   "alts": [],
+   "miss": [
+    "1|15|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "15 · D16",
+   "why": [
+    "1st dart: 47 − 15 = 32  ·  2nd dart: D16",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8."
+   ]
+  },
+  "48": {
+   "alts": [],
+   "miss": [
+    "1|16|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "16 · D16",
+   "why": [
+    "1st dart: 48 − 16 = 32  ·  2nd dart: D16",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8."
+   ]
+  },
+  "49": {
+   "alts": [],
+   "miss": [
+    "1|17|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "17 · D16",
+   "why": [
+    "1st dart: 49 − 17 = 32  ·  2nd dart: D16",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8."
+   ]
+  },
+  "5": {
+   "alts": [],
+   "miss": [
+    "1|1|-|4|D2",
+    "2|D2|2|2|D1"
+   ],
+   "route": "1 · D2",
+   "why": [
+    "1st dart: 5 − 1 = 4  ·  2nd dart: D2",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "If the dart at D2 hits only single 2, 2 is left = D1."
+   ]
+  },
+  "50": {
+   "alts": [
+    "Bull"
+   ],
+   "miss": [
+    "1|18|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "18 · D16",
+   "why": [
+    "1st dart: 50 − 18 = 32  ·  2nd dart: D16",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8.",
+    "One-dart alternative (smaller target): Bull."
+   ]
+  },
+  "51": {
+   "alts": [],
+   "miss": [
+    "1|19|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "19 · D16",
+   "why": [
+    "1st dart: 51 − 19 = 32  ·  2nd dart: D16",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8."
+   ]
+  },
+  "52": {
+   "alts": [],
+   "miss": [
+    "1|20|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "20 · D16",
+   "why": [
+    "1st dart: 52 − 20 = 32  ·  2nd dart: D16",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8."
+   ]
+  },
+  "53": {
+   "alts": [],
+   "miss": [
+    "1|13|-|40|D20",
+    "2|D20|20|20|D10"
+   ],
+   "route": "13 · D20",
+   "why": [
+    "1st dart: 53 − 13 = 40  ·  2nd dart: D20",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10."
+   ]
+  },
+  "54": {
+   "alts": [],
+   "miss": [
+    "1|14|-|40|D20",
+    "2|D20|20|20|D10"
+   ],
+   "route": "14 · D20",
+   "why": [
+    "1st dart: 54 − 14 = 40  ·  2nd dart: D20",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10."
+   ]
+  },
+  "55": {
+   "alts": [],
+   "miss": [
+    "1|15|-|40|D20",
+    "2|D20|20|20|D10"
+   ],
+   "route": "15 · D20",
+   "why": [
+    "1st dart: 55 − 15 = 40  ·  2nd dart: D20",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10."
+   ]
+  },
+  "56": {
+   "alts": [],
+   "miss": [
+    "1|16|-|40|D20",
+    "2|D20|20|20|D10"
+   ],
+   "route": "16 · D20",
+   "why": [
+    "1st dart: 56 − 16 = 40  ·  2nd dart: D20",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10."
+   ]
+  },
+  "57": {
+   "alts": [],
+   "miss": [
+    "1|17|-|40|D20",
+    "2|D20|20|20|D10"
+   ],
+   "route": "17 · D20",
+   "why": [
+    "1st dart: 57 − 17 = 40  ·  2nd dart: D20",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10."
+   ]
+  },
+  "58": {
+   "alts": [],
+   "miss": [
+    "1|18|-|40|D20",
+    "2|D20|20|20|D10"
+   ],
+   "route": "18 · D20",
+   "why": [
+    "1st dart: 58 − 18 = 40  ·  2nd dart: D20",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10."
+   ]
+  },
+  "59": {
+   "alts": [],
+   "miss": [
+    "1|19|-|40|D20",
+    "2|D20|20|20|D10"
+   ],
+   "route": "19 · D20",
+   "why": [
+    "1st dart: 59 − 19 = 40  ·  2nd dart: D20",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10."
+   ]
+  },
+  "6": {
+   "alts": [],
+   "miss": [
+    "1|D3|3|3|1 · D1"
+   ],
+   "route": "D3",
+   "why": [
+    "Even number up to 40: go straight for D3.",
+    "If the dart at D3 hits only single 3, 3 is left: odd, so you need two darts."
+   ]
+  },
+  "60": {
+   "alts": [],
+   "miss": [
+    "1|20|-|40|D20",
+    "2|D20|20|20|D10"
+   ],
+   "route": "20 · D20",
+   "why": [
+    "1st dart: 60 − 20 = 40  ·  2nd dart: D20",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10."
+   ]
+  },
+  "61": {
+   "alts": [
+    "T7 · D20",
+    "25 · D18"
+   ],
+   "miss": [
+    "1|T15|15|46|14 · D16",
+    "2|D8|8|8|D4"
+   ],
+   "route": "T15 · D8",
+   "why": [
+    "1st dart: 61 − T15 = 16  ·  2nd dart: D8",
+    "61 is odd: the odd T15 leaves an even number (16). T20 would leave 1, no finish possible.",
+    "D8 halves nicely: 8 → 4 → 2 → 1. If the dart at D8 hits only single 8, 8 is left = D4.",
+    "Alternative, also correct: T7 · D20",
+    "With only 2 darts: T11 · D14. Why T11? Hit only the single 11 and 50 is left for the bull."
+   ]
+  },
+  "62": {
+   "alts": [],
+   "miss": [
+    "1|T10|10|52|20 · D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "T10 · D16",
+   "why": [
+    "1st dart: 62 − T10 = 32  ·  2nd dart: D16",
+    "T20 would leave 2 = D1, while T10 leaves the better double, D16.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8.",
+    "With only 2 darts: T12 · D13. Why T12? Hit only the single 12 and 50 is left for the bull."
+   ]
+  },
+  "63": {
+   "alts": [
+    "T17 · D6"
+   ],
+   "miss": [
+    "1|T13|13|50|18 · D16",
+    "2|D12|12|12|D6"
+   ],
+   "route": "T13 · D12",
+   "why": [
+    "1st dart: 63 − T13 = 24  ·  2nd dart: D12",
+    "63 is odd: the odd T13 leaves an even number (24). T20 would leave an odd number (3).",
+    "If the dart at D12 hits only single 12, 12 is left = D6.",
+    "Alternative, also correct: T17 · D6"
+   ]
+  },
+  "64": {
+   "alts": [],
+   "miss": [
+    "1|T16|16|48|16 · D16",
+    "2|D8|8|8|D4"
+   ],
+   "route": "T16 · D8",
+   "why": [
+    "1st dart: 64 − T16 = 16  ·  2nd dart: D8",
+    "T20 would leave 4 = D2, while T16 leaves the better double, D8.",
+    "D8 halves nicely: 8 → 4 → 2 → 1. If the dart at D8 hits only single 8, 8 is left = D4.",
+    "With only 2 darts: T14 · D11. Why T14? Hit only the single 14 and 50 is left for the bull."
+   ]
+  },
+  "65": {
+   "alts": [
+    "T19 · D4",
+    "T11 · D16"
+   ],
+   "miss": [
+    "1|25|-|40|D20",
+    "2|D20|20|20|D10"
+   ],
+   "route": "25 · D20",
+   "why": [
+    "1st dart: 65 − 25 = 40  ·  2nd dart: D20",
+    "The 25 leaves exactly 40 = D20.",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10.",
+    "Alternative, also correct: T19 · D4"
+   ]
+  },
+  "66": {
+   "alts": [
+    "T10 · D18",
+    "T18 · D6"
+   ],
+   "miss": [
+    "1|T14|14|52|20 · D16",
+    "2|D12|12|12|D6"
+   ],
+   "route": "T14 · D12",
+   "why": [
+    "1st dart: 66 − T14 = 24  ·  2nd dart: D12",
+    "T20 would leave 6 = D3, while T14 leaves the better double, D12.",
+    "If the dart at D12 hits only single 12, 12 is left = D6.",
+    "Alternative, also correct: T10 · D18",
+    "With only 2 darts: T16 · D9. Why T16? Hit only the single 16 and 50 is left for the bull."
+   ]
+  },
+  "67": {
+   "alts": [],
+   "miss": [
+    "1|T17|17|50|18 · D16",
+    "2|D8|8|8|D4"
+   ],
+   "route": "T17 · D8",
+   "why": [
+    "1st dart: 67 − T17 = 16  ·  2nd dart: D8",
+    "67 is odd: the odd T17 leaves an even number (16). T20 would leave an odd number (7).",
+    "D8 halves nicely: 8 → 4 → 2 → 1. If the dart at D8 hits only single 8, 8 is left = D4."
+   ]
+  },
+  "68": {
+   "alts": [
+    "T12 · D16"
+   ],
+   "miss": [
+    "1|T20|20|48|16 · D16",
+    "2|D4|4|4|D2"
+   ],
+   "route": "T20 · D4",
+   "why": [
+    "1st dart: 68 − T20 = 8  ·  2nd dart: D4",
+    "Start on T20: you stay on your scoring target, then 8 is left.",
+    "If the dart at D4 hits only single 4, 4 is left = D2.",
+    "Alternative, also correct: T12 · D16",
+    "With only 2 darts: T18 · D7. Why T18? Hit only the single 18 and 50 is left for the bull."
+   ]
+  },
+  "69": {
+   "alts": [
+    "T19 · D6"
+   ],
+   "miss": [
+    "1|T15|15|54|14 · D20",
+    "2|D12|12|12|D6"
+   ],
+   "route": "T15 · D12",
+   "why": [
+    "1st dart: 69 − T15 = 24  ·  2nd dart: D12",
+    "69 is odd: the odd T15 leaves an even number (24). T20 would leave an odd number (9).",
+    "If the dart at D12 hits only single 12, 12 is left = D6.",
+    "Alternative, also correct: T19 · D6",
+    "With only 2 darts: T19 · D6. Why T19? Hit only the single 19 and 50 is left for the bull."
+   ]
+  },
+  "7": {
+   "alts": [],
+   "miss": [
+    "1|3|-|4|D2",
+    "2|D2|2|2|D1"
+   ],
+   "route": "3 · D2",
+   "why": [
+    "1st dart: 7 − 3 = 4  ·  2nd dart: D2",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "If the dart at D2 hits only single 2, 2 is left = D1."
+   ]
+  },
+  "70": {
+   "alts": [
+    "T10 · D20"
+   ],
+   "miss": [
+    "1|T18|18|52|20 · D16",
+    "2|D8|8|8|D4"
+   ],
+   "route": "T18 · D8",
+   "why": [
+    "1st dart: 70 − T18 = 16  ·  2nd dart: D8",
+    "T20 would leave 10 = D5, while T18 leaves the better double, D8.",
+    "D8 halves nicely: 8 → 4 → 2 → 1. If the dart at D8 hits only single 8, 8 is left = D4.",
+    "Alternative, also correct: T10 · D20",
+    "With only 2 darts: T20 · D5. Why T20? Hit only the single 20 and 50 is left for the bull."
+   ]
+  },
+  "71": {
+   "alts": [
+    "T17 · D10"
+   ],
+   "miss": [
+    "1|T13|13|58|18 · D20",
+    "2|D16|16|16|D8"
+   ],
+   "route": "T13 · D16",
+   "why": [
+    "1st dart: 71 − T13 = 32  ·  2nd dart: D16",
+    "71 is odd: the odd T13 leaves an even number (32). T20 would leave an odd number (11).",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8.",
+    "Alternative, also correct: T17 · D10"
+   ]
+  },
+  "72": {
+   "alts": [
+    "T12 · D18",
+    "T20 · D6"
+   ],
+   "miss": [
+    "1|T16|16|56|16 · D20",
+    "2|D12|12|12|D6"
+   ],
+   "route": "T16 · D12",
+   "why": [
+    "1st dart: 72 − T16 = 24  ·  2nd dart: D12",
+    "T20 would leave 12 = D6, while T16 leaves the better double, D12.",
+    "If the dart at D12 hits only single 12, 12 is left = D6.",
+    "Alternative, also correct: T12 · D18"
+   ]
+  },
+  "73": {
+   "alts": [
+    "T11 · D20"
+   ],
+   "miss": [
+    "1|T19|19|54|14 · D20",
+    "2|D8|8|8|D4"
+   ],
+   "route": "T19 · D8",
+   "why": [
+    "1st dart: 73 − T19 = 16  ·  2nd dart: D8",
+    "73 is odd: the odd T19 leaves an even number (16). T20 would leave an odd number (13).",
+    "D8 halves nicely: 8 → 4 → 2 → 1. If the dart at D8 hits only single 8, 8 is left = D4.",
+    "Alternative, also correct: T11 · D20"
+   ]
+  },
+  "74": {
+   "alts": [
+    "T18 · D10"
+   ],
+   "miss": [
+    "1|T14|14|60|20 · D20",
+    "2|D16|16|16|D8"
+   ],
+   "route": "T14 · D16",
+   "why": [
+    "1st dart: 74 − T14 = 32  ·  2nd dart: D16",
+    "T20 would leave 14 = D7, while T14 leaves the better double, D16.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8.",
+    "Alternative, also correct: T18 · D10"
+   ]
+  },
+  "75": {
+   "alts": [
+    "25 · Bull"
+   ],
+   "miss": [
+    "1|T17|17|58|18 · D20",
+    "2|D12|12|12|D6"
+   ],
+   "route": "T17 · D12",
+   "why": [
+    "1st dart: 75 − T17 = 24  ·  2nd dart: D12",
+    "75 is odd: the odd T17 leaves an even number (24). T20 would leave an odd number (15).",
+    "If the dart at D12 hits only single 12, 12 is left = D6.",
+    "Alternative, also correct: 25 · Bull"
+   ]
+  },
+  "76": {
+   "alts": [
+    "T16 · D14"
+   ],
+   "miss": [
+    "1|T20|20|56|16 · D20",
+    "2|D8|8|8|D4"
+   ],
+   "route": "T20 · D8",
+   "why": [
+    "1st dart: 76 − T20 = 16  ·  2nd dart: D8",
+    "Start on T20: you stay on your scoring target, then 16 is left.",
+    "D8 halves nicely: 8 → 4 → 2 → 1. If the dart at D8 hits only single 8, 8 is left = D4.",
+    "Alternative, also correct: T16 · D14"
+   ]
+  },
+  "77": {
+   "alts": [
+    "T15 · D16"
+   ],
+   "miss": [
+    "1|T19|19|58|18 · D20",
+    "2|D10|10|10|D5"
+   ],
+   "route": "T19 · D10",
+   "why": [
+    "1st dart: 77 − T19 = 20  ·  2nd dart: D10",
+    "77 is odd: the odd T19 leaves an even number (20). T20 would leave an odd number (17).",
+    "If the dart at D10 hits only single 10, 10 is left = D5.",
+    "Alternative, also correct: T15 · D16"
+   ]
+  },
+  "78": {
+   "alts": [],
+   "miss": [
+    "1|T18|18|60|20 · D20",
+    "2|D12|12|12|D6"
+   ],
+   "route": "T18 · D12",
+   "why": [
+    "1st dart: 78 − T18 = 24  ·  2nd dart: D12",
+    "T20 would leave 18 = D9, while T18 leaves the better double, D12.",
+    "If the dart at D12 hits only single 12, 12 is left = D6."
+   ]
+  },
+  "79": {
+   "alts": [
+    "T13 · D20"
+   ],
+   "miss": [
+    "1|T19|19|60|20 · D20"
+   ],
+   "route": "T19 · D11",
+   "why": [
+    "1st dart: 79 − T19 = 22  ·  2nd dart: D11",
+    "79 is odd: the odd T19 leaves an even number (22). T20 would leave an odd number (19).",
+    "If the dart at D11 hits only single 11, 11 is left: odd, so you need two darts.",
+    "Alternative, also correct: T13 · D20"
+   ]
+  },
+  "8": {
+   "alts": [],
+   "miss": [
+    "1|D4|4|4|D2"
+   ],
+   "route": "D4",
+   "why": [
+    "Even number up to 40: go straight for D4.",
+    "If the dart at D4 hits only single 4, 4 is left = D2."
+   ]
+  },
+  "80": {
+   "alts": [
+    "T16 · D16"
+   ],
+   "miss": [
+    "1|T20|20|60|20 · D20",
+    "2|D10|10|10|D5"
+   ],
+   "route": "T20 · D10",
+   "why": [
+    "1st dart: 80 − T20 = 20  ·  2nd dart: D10",
+    "Start on T20: you stay on your scoring target, then 20 is left.",
+    "If the dart at D10 hits only single 10, 10 is left = D5.",
+    "Alternative, also correct: T16 · D16"
+   ]
+  },
+  "81": {
+   "alts": [
+    "T15 · D18"
+   ],
+   "miss": [
+    "1|T19|19|62|T12 · D13",
+    "2|D12|12|12|D6"
+   ],
+   "route": "T19 · D12",
+   "why": [
+    "1st dart: 81 − T19 = 24  ·  2nd dart: D12",
+    "81 is odd: the odd T19 leaves an even number (24). T20 would leave an odd number (21).",
+    "If the dart at D12 hits only single 12, 12 is left = D6.",
+    "Alternative, also correct: T15 · D18"
+   ]
+  },
+  "82": {
+   "alts": [
+    "T14 · D20",
+    "25 · 17 · D20"
+   ],
+   "miss": [
+    "1|Bull|25|57|17 · D20",
+    "2|D16|16|16|D8"
+   ],
+   "route": "Bull · D16",
+   "why": [
+    "1st dart: 82 − Bull = 32  ·  2nd dart: D16",
+    "The bull (50) leaves exactly 32 = D16.",
+    "Only hit the 25? 57 left, still a finish: 17 · D20.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8.",
+    "Alternative, also correct: T14 · D20"
+   ]
+  },
+  "83": {
+   "alts": [],
+   "miss": [
+    "1|T17|17|66|T16 · D9",
+    "2|D16|16|16|D8"
+   ],
+   "route": "T17 · D16",
+   "why": [
+    "1st dart: 83 − T17 = 32  ·  2nd dart: D16",
+    "83 is odd: the odd T17 leaves an even number (32). T20 would leave an odd number (23).",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8."
+   ]
+  },
+  "84": {
+   "alts": [
+    "T16 · D18"
+   ],
+   "miss": [
+    "1|T20|20|64|T14 · D11",
+    "2|D12|12|12|D6"
+   ],
+   "route": "T20 · D12",
+   "why": [
+    "1st dart: 84 − T20 = 24  ·  2nd dart: D12",
+    "Start on T20: you stay on your scoring target, then 24 is left.",
+    "If the dart at D12 hits only single 12, 12 is left = D6.",
+    "Alternative, also correct: T16 · D18"
+   ]
+  },
+  "85": {
+   "alts": [
+    "T19 · D14"
+   ],
+   "miss": [
+    "1|T15|15|70|T20 · D5",
+    "2|D20|20|20|D10"
+   ],
+   "route": "T15 · D20",
+   "why": [
+    "1st dart: 85 − T15 = 40  ·  2nd dart: D20",
+    "85 is odd: the odd T15 leaves an even number (40). T20 would leave an odd number (25).",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10.",
+    "Alternative, also correct: T19 · D14"
+   ]
+  },
+  "86": {
+   "alts": [],
+   "miss": [
+    "1|T18|18|68|T18 · D7",
+    "2|D16|16|16|D8"
+   ],
+   "route": "T18 · D16",
+   "why": [
+    "1st dart: 86 − T18 = 32  ·  2nd dart: D16",
+    "T20 would leave 26 = D13, while T18 leaves the better double, D16.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8."
+   ]
+  },
+  "87": {
+   "alts": [],
+   "miss": [
+    "1|T17|17|70|T20 · D5",
+    "2|D18|18|18|D9"
+   ],
+   "route": "T17 · D18",
+   "why": [
+    "1st dart: 87 − T17 = 36  ·  2nd dart: D18",
+    "87 is odd: the odd T17 leaves an even number (36). T20 would leave an odd number (27).",
+    "If the dart at D18 hits only single 18, 18 is left = D9."
+   ]
+  },
+  "88": {
+   "alts": [
+    "T16 · D20"
+   ],
+   "miss": [
+    "1|T20|20|68|T18 · D7",
+    "2|D14|14|14|D7"
+   ],
+   "route": "T20 · D14",
+   "why": [
+    "1st dart: 88 − T20 = 28  ·  2nd dart: D14",
+    "Start on T20: you stay on your scoring target, then 28 is left.",
+    "If the dart at D14 hits only single 14, 14 is left = D7.",
+    "Alternative, also correct: T16 · D20"
+   ]
+  },
+  "89": {
+   "alts": [],
+   "miss": [
+    "1|T19|19|70|T20 · D5",
+    "2|D16|16|16|D8"
+   ],
+   "route": "T19 · D16",
+   "why": [
+    "1st dart: 89 − T19 = 32  ·  2nd dart: D16",
+    "89 is odd: the odd T19 leaves an even number (32). T20 would leave an odd number (29).",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8."
+   ]
+  },
+  "9": {
+   "alts": [],
+   "miss": [
+    "1|1|-|8|D4",
+    "2|D4|4|4|D2"
+   ],
+   "route": "1 · D4",
+   "why": [
+    "1st dart: 9 − 1 = 8  ·  2nd dart: D4",
+    "Start with a single to leave a double. The single is the biggest, safest target.",
+    "If the dart at D4 hits only single 4, 4 is left = D2."
+   ]
+  },
+  "90": {
+   "alts": [
+    "T18 · D18"
+   ],
+   "miss": [
+    "1|T20|20|70|T20 · D5"
+   ],
+   "route": "T20 · D15",
+   "why": [
+    "1st dart: 90 − T20 = 30  ·  2nd dart: D15",
+    "Start on T20: you stay on your scoring target, then 30 is left.",
+    "If the dart at D15 hits only single 15, 15 is left: odd, so you need two darts.",
+    "Alternative, also correct: T18 · D18"
+   ]
+  },
+  "91": {
+   "alts": [],
+   "miss": [
+    "1|T17|17|74|T14 · D16",
+    "2|D20|20|20|D10"
+   ],
+   "route": "T17 · D20",
+   "why": [
+    "1st dart: 91 − T17 = 40  ·  2nd dart: D20",
+    "91 is odd: the odd T17 leaves an even number (40). T20 would leave an odd number (31).",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10."
+   ]
+  },
+  "92": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|72|T16 · D12",
+    "2|D16|16|16|D8"
+   ],
+   "route": "T20 · D16",
+   "why": [
+    "1st dart: 92 − T20 = 32  ·  2nd dart: D16",
+    "Start on T20: you stay on your scoring target, then 32 is left.",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8."
+   ]
+  },
+  "93": {
+   "alts": [],
+   "miss": [
+    "1|T19|19|74|T14 · D16",
+    "2|D18|18|18|D9"
+   ],
+   "route": "T19 · D18",
+   "why": [
+    "1st dart: 93 − T19 = 36  ·  2nd dart: D18",
+    "93 is odd: the odd T19 leaves an even number (36). T20 would leave an odd number (33).",
+    "If the dart at D18 hits only single 18, 18 is left = D9."
+   ]
+  },
+  "94": {
+   "alts": [],
+   "miss": [
+    "1|T18|18|76|T20 · D8",
+    "2|D20|20|20|D10"
+   ],
+   "route": "T18 · D20",
+   "why": [
+    "1st dart: 94 − T18 = 40  ·  2nd dart: D20",
+    "T20 would leave 34 = D17, while T18 leaves the better double, D20.",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10."
+   ]
+  },
+  "95": {
+   "alts": [],
+   "miss": [
+    "1|T19|19|76|T20 · D8"
+   ],
+   "route": "T19 · D19",
+   "why": [
+    "1st dart: 95 − T19 = 38  ·  2nd dart: D19",
+    "95 is odd: the odd T19 leaves an even number (38). T20 would leave an odd number (35).",
+    "If the dart at D19 hits only single 19, 19 is left: odd, so you need two darts."
+   ]
+  },
+  "96": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|76|T20 · D8",
+    "2|D18|18|18|D9"
+   ],
+   "route": "T20 · D18",
+   "why": [
+    "1st dart: 96 − T20 = 36  ·  2nd dart: D18",
+    "Start on T20: you stay on your scoring target, then 36 is left.",
+    "If the dart at D18 hits only single 18, 18 is left = D9."
+   ]
+  },
+  "97": {
+   "alts": [],
+   "miss": [
+    "1|T19|19|78|T18 · D12",
+    "2|D20|20|20|D10"
+   ],
+   "route": "T19 · D20",
+   "why": [
+    "1st dart: 97 − T19 = 40  ·  2nd dart: D20",
+    "97 is odd: the odd T19 leaves an even number (40). T20 would leave an odd number (37).",
+    "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10."
+   ]
+  },
+  "98": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|78|T18 · D12"
+   ],
+   "route": "T20 · D19",
+   "why": [
+    "1st dart: 98 − T20 = 38  ·  2nd dart: D19",
+    "Start on T20: you stay on your scoring target, then 38 is left.",
+    "If the dart at D19 hits only single 19, 19 is left: odd, so you need two darts."
+   ]
+  },
+  "99": {
+   "alts": [
+    "T19 · 6 · D18"
+   ],
+   "miss": [
+    "1|T19|19|80|T20 · D10",
+    "2|10|-|32|D16"
+   ],
+   "route": "T19 · 10 · D16",
+   "why": [
+    "1st dart: 99 − T19 = 42  ·  2nd dart: 42 − 10 = 32  ·  3rd dart: D16",
+    "99 is odd: the odd T19 leaves an even number (42).",
+    "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8.",
+    "Alternative, also correct: T19 · 6 · D18"
+   ]
+  }
+ },
+ "quelle": "DartsTrainer/LogicTests (CheckoutEngine) @ cb5a2f2"
+}

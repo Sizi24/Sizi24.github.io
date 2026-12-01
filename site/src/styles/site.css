@@ -330,3 +330,23 @@ button.row:hover { border-color: rgba(201,163,91,.45); }
   .print-foot { margin: 1.6mm 0 0; font-size: 7pt; color: var(--p-mute); }
 }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+
+/* Checkout-Seiten /checkout/N/ und /en/checkout/N/ (eine je Rest). */
+.co h2 { font-size: 22px; margin: 26px 0 8px; }
+.co-route { font-size: 18px; display: flex; flex-wrap: wrap; gap: 6px 0; align-items: center; }
+.co-steps, .co-text { color: var(--t72); margin: 12px 0 0; font-size: 15.5px; }
+.co-why { margin: 0; padding-left: 20px; color: var(--t72); }
+.co-why li { margin-bottom: 6px; }
+.co-list { grid-template-columns: 1fr; }
+.rows.co-list > li.row { display: block; }
+.co-left { margin-top: 6px; color: var(--t72); }
+.co-bogeys { font-size: 18px; font-variant-numeric: tabular-nums; margin: 8px 0 0; }
+.co-nav { display: flex; justify-content: space-between; margin: 22px 0 4px; font-size: 16px; }
+.co-nav a { padding-block: 10px; }
+/* Checkout-Tabelle: jede Zeile führt zur Seite ihres Rests (ganze Zeile tippbar). */
+.row.lnk { position: relative; }
+.row.lnk .n a { color: inherit; text-decoration: none; }
+.row.lnk .n a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+@media (hover: hover) { .row.lnk:hover .n { color: var(--brass); } }
+.row.lnk:focus-within { outline: 3px solid var(--brass); outline-offset: 2px; }
+.row.lnk .n a:focus-visible { outline: none; }

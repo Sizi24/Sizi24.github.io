@@ -1,0 +1,8 @@
+---
+// Deutsche Checkout-Seiten /checkout/2/ bis /checkout/170/ (Englisch: src/pages/en/checkout/[n].astro).
+import CheckoutPage from '../../components/CheckoutPage.astro';
+export function getStaticPaths() {
+  return Array.from({ length: 169 }, (_, i) => ({ params: { n: String(i + 2) } }));
+}
+---
+<CheckoutPage lang="de" n={Number(Astro.params.n)} />

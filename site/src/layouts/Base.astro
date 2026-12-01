@@ -12,11 +12,13 @@ interface Props {
   page: keyof typeof PAIRS | 'other';
   jsonld?: object[];
   noindex?: boolean;
+  /** Seitenpaar DE/EN für Seiten ohne Eintrag in PAIRS (z. B. die Checkout-Seiten /checkout/121/ und /en/checkout/121/). */
+  pair?: { de: string; en: string };
 }
 const { lang, title, description, page, jsonld = [], noindex = false } = Astro.props;
 const path = Astro.url.pathname;
 const canonical = SITE + path;
-const pair = page !== 'other' ? PAIRS[page] : null;
+const pair = Astro.props.pair ?? (page !== 'other' ? PAIRS[page] : null);
 const twoLang = pair && !pair.en.includes('#');
 const alternates = twoLang ? [
   { hrefLang: 'de', href: SITE + pair.de },
