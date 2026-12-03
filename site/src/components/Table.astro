@@ -3,16 +3,16 @@ import Quick from './Quick.astro';
 import Base from '../layouts/Base.astro';
 import Route from './Route.astro';
 import PrintHead from './PrintHead.astro';
-import { t, type Lang } from '../i18n';
+import { t, PAIRS, coPath, type Lang } from '../i18n';
 import { SITE, SUPPORT_MAIL } from '../config';
 import data from '../data/checkouts.json';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
-const L = (de: string, en: string) => t(lang, de, en);
+const L = (de: string, en: string, nl?: string) => t(lang, de, en, nl);
 const first = data.first as Record<string, string[]>;
 const rows = Object.keys(first).map(Number).sort((a, b) => b - a);
-const home = lang === 'de' ? '/' : '/en/';
-const self = lang === 'de' ? '/checkout-tabelle/' : '/en/checkout-chart/';
+const home = PAIRS.home[lang];
+const self = PAIRS.table[lang];
 const title = L('Darts Checkout-Tabelle: alle Checkout-Wege von 2 bis 170', 'Darts checkout chart: every checkout route from 2 to 170');
 const JUMP = [170, 130, 100, 80, 60, 40, 20];
 // Abschnitte der Druckvorlage: 170 bis 131, 130 bis 101, ...
@@ -55,18 +55,18 @@ const jsonld = [{
       {rows.map((r) => (<>
         {groupAt.has(r) && <li class="grp" aria-hidden="true">{groupAt.get(r)}</li>}
         <li class="row lnk" data-n={r} id={'r' + r}>
-          <span class="n"><a href={(lang === 'de' ? '/checkout/' : '/en/checkout/') + r + '/'} aria-label={L(`${r}: Weg und Warum`, `${r}: route and why`)}>{r}</a></span>
+          <span class="n"><a href={coPath(lang, r)} aria-label={L(`${r}: Weg und Warum`, `${r}: route and why`, `${r}: route en waarom`)}>{r}</a></span>
           <span class="rt"><Route codes={first[r]} value /></span>
         </li>
       </>))}
     </ul>
-    <div class="card bogey"><b>{L('Kein Finish mit drei Darts (Bogeys):', 'No three-dart finish (bogeys):')}</b> <span style="color:var(--t72)">{data.bogeys.map((b, i) => <>{i > 0 && ', '}<a href={(lang === 'de' ? '/checkout/' : '/en/checkout/') + b + '/'}>{b}</a></>)}.</span></div>
+    <div class="card bogey"><b>{L('Kein Finish mit drei Darts (Bogeys):', 'No three-dart finish (bogeys):')}</b> <span style="color:var(--t72)">{data.bogeys.map((b, i) => <>{i > 0 && ', '}<a href={coPath(lang, b)}>{b}</a></>)}.</span></div>
     <div class="card route-mail noprint"><p>{L('Siehst du einen Weg anders? Schreib uns an ', 'See a route differently? Email us at ')}<a href={routeMail}>{SUPPORT_MAIL}</a>{L('. Jede Nachricht wird gelesen.', '. We read every message.')}</p></div>
     <p class="print-foot print-only">{L('Nicht nachschlagen, sondern können: Die App Dardo übt jeden Rest mit dir. dardoapp.com', 'Don’t look it up, know it: the Dardo app practises every score with you. dardoapp.com')}</p>
     <div class="card app-card noprint">
       <b>{L('Deine eigene Liste zum Ausdrucken', 'Your own list to print')}</b>
       <p>{L('Mit deinem Lieblings-Doppel und nur den Zahlen, die du brauchst.', 'With your favourite double and only the scores you need.')}</p>
-      <a class="btn ghost" href={lang === 'de' ? '/checkout-liste/' : '/en/checkout-list/'}>{L('Liste erstellen', 'Make a list')}</a>
+      <a class="btn ghost" href={PAIRS.list[lang]}>{L('Liste erstellen', 'Make a list')}</a>
     </div>
     <div class="card app-card noprint">
       <b>{L('Checkout-Wege lernen statt nachschlagen.', 'Learn checkout routes instead of looking them up.')}</b>

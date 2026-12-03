@@ -1,11 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
 import StoreButtons from './StoreButtons.astro';
-import { t, type Lang } from '../i18n';
+import { t, PAIRS, type Lang } from '../i18n';
 import { SITE, IOS_LIVE, ANDROID_LIVE, APP_STORE, GOOGLE_PLAY } from '../config';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
-const L = (de: string, en: string) => t(lang, de, en);
+const L = (de: string, en: string, nl?: string) => t(lang, de, en, nl);
 
 // Symbole wie in der App (immer Messing).
 const ICON: Record<string, string> = {
@@ -38,9 +38,11 @@ const shots = [
   ['4-game', L('Spielcoach: 501 gegen einen Gegner', 'Match coach: 501 against an opponent')],
   ['5-caller', L('Caller: Würfe ansagen und den Rest anschreiben', 'Caller: call the throws and write down what is left')],
 ];
+// App-Bilder wie im Store: Niederländisch vorerst mit den englischen Bildern (wie App Store und Play).
+const imgLang = lang === 'nl' ? 'en' : lang;
 const img = (n: string) => ({
-  src: `/bilder/${lang}-${n}-420.webp`,
-  srcset: `/bilder/${lang}-${n}-420.webp 420w, /bilder/${lang}-${n}-840.webp 840w`,
+  src: `/bilder/${imgLang}-${n}-420.webp`,
+  srcset: `/bilder/${imgLang}-${n}-420.webp 420w, /bilder/${imgLang}-${n}-840.webp 840w`,
 });
 const faq = [
   [L('Kann ich mit Dardo Darts-Rechnen lernen?', 'Can I learn darts maths with Dardo?'),
@@ -63,10 +65,10 @@ const jsonld = [
   {
     '@context': 'https://schema.org', '@type': 'MobileApplication',
     name: 'Dardo: Darts Checkout Trainer', alternateName: 'Dardo',
-    url: SITE + (lang === 'de' ? '/' : '/en/'),
+    url: SITE + PAIRS.home[lang],
     description: L('Darts-Training für den Kopf: Checkout-Wege lernen, Rechnen und Spielentscheidungen üben.', 'Darts training for your head: learn checkout routes, practise scoring maths and match decisions.'),
     operatingSystem: 'iOS, Android', applicationCategory: 'EducationalApplication',
-    inLanguage: ['de', 'en'], image: SITE + '/icon-512.png',
+    inLanguage: ['de', 'en', 'nl'], image: SITE + '/icon-512.png',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
     ...(sameAs.length ? { sameAs } : {}),
   },
@@ -128,8 +130,8 @@ const jsonld = [
       <div><h2 class="h2" style="margin:0 0 6px">{L('Wie checkst du 121?', 'How do you check out 121?')}</h2>
         <p style="margin:0">{L('Alle Checkout-Wege von 2 bis 170, so wie Profis sie spielen. Gratis, auch ohne App.', 'Every checkout route from 2 to 170, the way pros play it. Free, no app needed.')}</p></div>
       <div class="teaser-btns">
-        <a class="btn" href={lang === 'de' ? '/checkout-tabelle/' : '/en/checkout-chart/'}>{L('Zur Checkout-Tabelle', 'Open the checkout chart')}</a>
-        <a class="btn ghost" href={lang === 'de' ? '/checkout-liste/' : '/en/checkout-list/'}>{L('Eigene Liste erstellen', 'Make your own list')}</a>
+        <a class="btn" href={PAIRS.table[lang]}>{L('Zur Checkout-Tabelle', 'Open the checkout chart')}</a>
+        <a class="btn ghost" href={PAIRS.list[lang]}>{L('Eigene Liste erstellen', 'Make your own list')}</a>
       </div>
     </div>
   </div></section>
@@ -151,6 +153,6 @@ const jsonld = [
   <section class="blk gut faq"><div class="inner">
     <h2>{L('Häufige Fragen', 'Common questions')}</h2>
     {faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
-    <p class="sub" style="margin-top:14px"><a href={lang === 'de' ? '/hilfe/' : '/hilfe/#en'}>{L('Mehr Fragen und Kontakt', 'More questions and contact')}</a></p>
+    <p class="sub" style="margin-top:14px"><a href={PAIRS.help[lang]}>{L('Mehr Fragen und Kontakt', 'More questions and contact')}</a></p>
   </div></section>
 </Base>

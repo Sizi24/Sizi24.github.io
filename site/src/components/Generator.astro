@@ -10,10 +10,10 @@ import { t, PAIRS, type Lang } from '../i18n';
 import { SITE } from '../config';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
-const L = (de: string, en: string) => t(lang, de, en);
-const home = lang === 'de' ? '/' : '/en/';
-const self = lang === 'de' ? PAIRS.list.de : PAIRS.list.en;
-const table = lang === 'de' ? PAIRS.table.de : PAIRS.table.en;
+const L = (de: string, en: string, nl?: string) => t(lang, de, en, nl);
+const home = PAIRS.home[lang];
+const self = PAIRS.list[lang];
+const table = PAIRS.table[lang];
 const DOUBLES = [20, 16, 18, 10, 12, 8];
 const RANGES = [[2, 170], [2, 40], [41, 100], [101, 170]];
 const title = L('Checkout-Liste erstellen: deine eigenen Checkout-Wege', 'Make your own darts checkout list with your checkout routes');

@@ -1,41 +1,43 @@
 ---
 // Eine Seite je Rest (2 bis 170), Deutsch unter /checkout/N/, Englisch unter /en/checkout/N/.
-// Inhalt aus der App (src/data/why.json, erzeugt mit scripts/WarumDump.swift): Profi-Weg, das Warum
+// Niederländisch unter /nl/checkout/N/. Inhalt aus der App (src/data/why.json, erzeugt mit scripts/WarumDump.swift): Profi-Weg, das Warum
 // (CheckoutEngine.explanation), was nach einer Einfachen bleibt (missRows), weitere Wege und bei Bogeys der Plan
 // des Spielcoachs. Profi-Wege gleich wie in der Checkout-Tabelle (src/data/checkouts.json).
 import Base from '../layouts/Base.astro';
 import FieldMark from './FieldMark.astro';
 import Route from './Route.astro';
-import { t, type Lang } from '../i18n';
+import { t, PAIRS, coPath, coTrio, type Lang } from '../i18n';
 import { SITE } from '../config';
 import why from '../data/why.json';
 import table from '../data/checkouts.json';
 interface Props { lang: Lang; n: number }
 const { lang, n } = Astro.props;
-const L = (de: string, en: string) => t(lang, de, en);
+const L = (de: string, en: string, nl?: string) => t(lang, de, en, nl);
 const d: any = (why as any)[lang][String(n)];
 // "T20 · 11 · Bull" -> Feldcodes wie in checkouts.json ("T20", "S11", "BULL").
 const code = (l: string) => (l === 'Bull' ? 'BULL' : l === '25' ? '25' : /^[TD]/.test(l) ? l : 'S' + l);
 const codes = (label: string) => label.split(' · ').map(code);
 const route = d.route ? codes(d.route) : null;
 // „Alternative, auch richtig: …“ steht schon unter „Geht auch“; Sätze wie „Alternative mit zwei Darts …“ bleiben.
-const lines: string[] = d.why.filter((x: string) => !/^Alternative, (auch richtig|also correct)/.test(x));
-// Geschützte Leerzeichen, damit „3. Dart“ bzw. „3rd dart“ nicht umbricht.
-const steps = route && route.length > 1 && /^1/.test(lines[0]) ? lines[0].replace(/(\d(?:\.|st|nd|rd)) ([Dd]art)/g, '$1\u00a0$2') : null;
+const lines: string[] = d.why.filter((x: string) => !/^(Alternative, (auch richtig|also correct)|Alternatief, ook goed)/.test(x));
+// Geschützte Leerzeichen, damit „3. Dart“, „3rd dart“ bzw. „3e pijl“ nicht umbricht.
+const steps = route && route.length > 1 && /^1/.test(lines[0]) ? lines[0].replace(/(\d(?:\.|st|nd|rd|e)) ([Dd]art|pijl)/g, '$1\u00a0$2') : null;
 const reasons = steps ? lines.slice(1) : route ? lines : lines.slice(1);
-const pageOf = (l: Lang, k: number) => (l === 'de' ? '/checkout/' : '/en/checkout/') + k + '/';
-const chart = lang === 'de' ? '/checkout-tabelle/' : '/en/checkout-chart/';
-const home = lang === 'de' ? '/' : '/en/';
+const pageOf = (l: Lang, k: number) => coPath(l, k);
+const chart = PAIRS.table[lang];
+const home = PAIRS.home[lang];
 const routeText = d.route ? d.route.replaceAll(' · ', ' ') : '';
 const title = route
-  ? L(`${n} Checkout: bester Weg ${routeText} | Dardo`, `${n} checkout: best route ${routeText} | Dardo`)
-  : L(`${n} Checkout: Bogey, kein Finish | Dardo`, `${n} checkout: a bogey, no finish | Dardo`);
+  ? L(`${n} Checkout: bester Weg ${routeText} | Dardo`, `${n} checkout: best route ${routeText} | Dardo`, `${n} uitgooien: beste route ${routeText} | Dardo`)
+  : L(`${n} Checkout: Bogey, kein Finish | Dardo`, `${n} checkout: a bogey, no finish | Dardo`, `${n} uitgooien: bogey, geen finish | Dardo`);
 const desc = route
   ? L(`Der Profi-Weg für ${n} im Darts: ${d.route}. Mit Erklärung, was nach einer Einfachen bleibt, und weiteren Wegen.`,
-      `The pro route for ${n} in darts: ${d.route}. Explained, with what is left after a single and other routes.`)
+      `The pro route for ${n} in darts: ${d.route}. Explained, with what is left after a single and other routes.`,
+      `De profroute om ${n} uit te gooien: ${d.route}. Met uitleg, wat er na een single overblijft en andere routes.`)
   : L(`${n} ist ein Bogey: Mit drei Darts gibt es kein Finish. So machst du Punkte und stellst dir die nächste Aufnahme.`,
-      `${n} is a bogey: there is no three-dart finish. How to score and set up your next visit instead.`);
-const ord = (k: number) => L(k + '. Dart', ['1st', '2nd', '3rd'][k - 1] + ' dart');
+      `${n} is a bogey: there is no three-dart finish. How to score and set up your next visit instead.`,
+      `${n} is een bogey: met drie pijlen is er geen finish. Zo gooi je punten en zet je de volgende beurt klaar.`);
+const ord = (k: number) => L(k + '. Dart', ['1st', '2nd', '3rd'][k - 1] + ' dart', k + 'e pijl');
 // Zeilen "Nummer|Ziel|Treffer|Rest|Finish"; geplante Einfachen (Treffer "-") wiederholen nur den Weg und fehlen hier.
 const miss = (d.miss ?? []).map((r: string) => r.split('|')).filter((r: string[]) => r[2] !== '-');
 const bogey = d.bogey ?? null;
@@ -46,12 +48,12 @@ const jsonld = [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', i
   { '@type': 'ListItem', position: 3, name: String(n), item: SITE + pageOf(lang, n) } ] }];
 const restLink = (k: string) => (Number(k) >= 2 && Number(k) <= 170 ? pageOf(lang, Number(k)) : null);
 ---
-<Base lang={lang} page="other" pair={{ de: pageOf('de', n), en: pageOf('en', n) }} jsonld={jsonld} title={title} description={desc}>
+<Base lang={lang} page="other" pair={coTrio(n)} jsonld={jsonld} title={title} description={desc}>
   <div class="gut"><div class="inner narrow co" style="padding-block:18px 30px">
     <nav class="crumb" aria-label={L('Brotkrumen', 'Breadcrumb')}><a href={home}>Dardo</a> › <a href={chart}>{L('Checkout-Tabelle', 'Checkout chart')}</a> › {n}</nav>
     <div class="page-head">
-      <h1>{route ? L(`${n} Checkout: der beste Weg`, `${n} checkout: the best route`) : L(`${n}: Bogey, kein Finish`, `${n}: a bogey, no finish`)}</h1>
-      <p>{route ? L(`So spielen Profis die ${n} mit Double Out:`, `How pros play ${n} with double out:`) : lines[0]}</p>
+      <h1>{route ? L(`${n} Checkout: der beste Weg`, `${n} checkout: the best route`, `${n} uitgooien: de beste route`) : L(`${n}: Bogey, kein Finish`, `${n}: a bogey, no finish`, `${n}: bogey, geen finish`)}</h1>
+      <p>{route ? L(`So spielen Profis die ${n} mit Double Out:`, `How pros play ${n} with double out:`, `Zo gooien de profs ${n} uit met double out:`) : lines[0]}</p>
     </div>
     {route && <div class="card co-route"><Route codes={route} value /></div>}
     {steps && <p class="co-steps">{steps}</p>}
@@ -65,7 +67,7 @@ const restLink = (k: string) => (Number(k) >= 2 && Number(k) <= 170 ? pageOf(lan
       <h2>{L('Was du stattdessen spielst', 'What to play instead')}</h2>
       <p class="co-text">{L('Kein Finish versuchen. Mach Punkte und stell dir die nächste Aufnahme. Wenn alle drei treffen:', 'Don’t go for a finish. Score and set up your next visit. If all three darts hit:')}</p>
       <div class="card co-route"><Route codes={codes(bogey.plan)} value /></div>
-      <p class="co-text">{L(`Dann bleiben `, `That leaves `)}<a href={pageOf(lang, bogey.left)}>{bogey.left}</a>{L(' für ', ' for ')}<Route codes={codes(bogey.then)} />{L('. So spielt auch der Spielcoach in Dardo.', '. The same plan as the match coach in Dardo.')}</p>
+      <p class="co-text">{L(`Dann bleiben `, `That leaves `, 'Dan blijft ')}<a href={pageOf(lang, bogey.left)}>{bogey.left}</a>{L(' für ', ' for ', ' over voor ')}<Route codes={codes(bogey.then)} />{L('. So spielt auch der Spielcoach in Dardo.', '. The same plan as the match coach in Dardo.')}</p>
       <h2>{L('Bogey vermeiden', 'Avoid the bogey')}</h2>
       <p class="co-text">{L('Plane schon die Aufnahme davor so, dass du nicht auf einer dieser Zahlen landest:', 'Plan the visit before so you don’t land on one of these scores:')}</p>
       <p class="co-bogeys">{bogeys.map((b, i) => <>{i > 0 && ' · '}{b === n ? <b>{b}</b> : <a href={pageOf(lang, b)}>{b}</a>}</>)}</p>
@@ -77,8 +79,8 @@ const restLink = (k: string) => (Number(k) >= 2 && Number(k) <= 170 ? pageOf(lan
         <li class="row">
           <div><span class="k">{ord(Number(k))}</span> {L('nur', 'only')} <FieldMark code={code(hit)} /> {L('statt', 'instead of')} <FieldMark code={code(target)} /></div>
           <div class="co-left">{fin === '-'
-            ? <>{L('Rest ', '')}{restLink(left) ? <a href={restLink(left)}>{left}</a> : left}{L(': in dieser Aufnahme kein Finish mehr.', ' left: no finish this visit.')}</>
-            : <>{L('Rest ', '')}{restLink(left) ? <a href={restLink(left)}>{left}</a> : left}{L(', dann ', ' left, then ')}<Route codes={codes(fin)} /></>}</div>
+            ? <>{L('Rest ', '', 'Rest ')}{restLink(left) ? <a href={restLink(left)}>{left}</a> : left}{L(': in dieser Aufnahme kein Finish mehr.', ' left: no finish this visit.', ': in deze beurt geen finish meer.')}</>
+            : <>{L('Rest ', '', 'Rest ')}{restLink(left) ? <a href={restLink(left)}>{left}</a> : left}{L(', dann ', ' left, then ', ', dan ')}<Route codes={codes(fin)} /></>}</div>
         </li>)}</ul></>}
 
     {d.alts?.length > 0 && <>
@@ -92,7 +94,7 @@ const restLink = (k: string) => (Number(k) >= 2 && Number(k) <= 170 ? pageOf(lan
     </nav>
     <div class="card app-card">
       {route ? <>
-        <b>{L(`Die ${n} sicher können, nicht nachschlagen.`, `Know ${n} by heart, don’t look it up.`)}</b>
+        <b>{L(`Die ${n} sicher können, nicht nachschlagen.`, `Know ${n} by heart, don’t look it up.`, `${n} zeker kunnen, niet opzoeken.`)}</b>
         <p>{L('Dardo übt jeden Rest mit dir, bis er sitzt. Mit denselben Wegen und demselben Warum.', 'Dardo practises every score with you until it sticks. Same routes, same why.')}</p>
       </> : <>
         <b>{L('Bogeys erkennen, bevor du darauf landest.', 'Spot bogeys before you land on them.')}</b>

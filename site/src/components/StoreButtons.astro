@@ -3,15 +3,15 @@
 // darunter die große Kachel „Checkout-Wege lernen“ mit App Store und Google Play (Salva 10.11.).
 // Am Starttag IOS_LIVE/ANDROID_LIVE.
 import { IOS_LIVE, ANDROID_LIVE, APP_STORE, GOOGLE_PLAY } from '../config';
-import { t, type Lang } from '../i18n';
+import { t, PAIRS, type Lang } from '../i18n';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const live = IOS_LIVE || ANDROID_LIVE;
 // Offizielle Abzeichen (Apple Marketing Tools, Google Play Badges), unverändert; Google ohne durchsichtigen Rand.
 // Breite bei 40 px Höhe. Regeln: App Store zuerst, gleiche Höhe, Freiraum ein Viertel der Höhe, mindestens 40 px.
-const APPLE_W = { de: 120, en: 120 } as const;
-const GP_W = { de: 135, en: 134 } as const;
-const table = lang === 'de' ? '/checkout-tabelle/' : '/en/checkout-chart/';
+const APPLE_W = { de: 120, en: 120, nl: 120 } as const;
+const GP_W = { de: 135, en: 134, nl: 135 } as const;
+const table = PAIRS.table[lang];
 ---
 <div class="stores">
   <a class={'cta' + (live ? ' ghost' : '')} href={table}>

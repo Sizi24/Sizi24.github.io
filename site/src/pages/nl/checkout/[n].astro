@@ -1,0 +1,8 @@
+---
+// Niederländische Checkout-Seiten /nl/checkout/2/ bis /nl/checkout/170/ (wie Deutsch und Englisch).
+import CheckoutPage from '../../../components/CheckoutPage.astro';
+export function getStaticPaths() {
+  return Array.from({ length: 169 }, (_, i) => ({ params: { n: String(i + 2) } }));
+}
+---
+<CheckoutPage lang="nl" n={Number(Astro.params.n)} />

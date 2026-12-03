@@ -4843,5 +4843,2427 @@
    ]
   }
  },
- "quelle": "DartsTrainer/LogicTests (CheckoutEngine) @ cb5a2f2"
+ "nl": {
+  "10": {
+   "alts": [],
+   "miss": [
+    "1|D5|5|5|1 · D2"
+   ],
+   "route": "D5",
+   "why": [
+    "Even getal tot 40: meteen op D5.",
+    "Raakt de pijl op D5 alleen single 5, dan blijft 5 over, en dat is oneven: daarvoor heb je twee pijlen nodig."
+   ]
+  },
+  "100": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|80|T20 · D10",
+    "2|D20|20|20|D10"
+   ],
+   "route": "T20 · D20",
+   "why": [
+    "1e pijl: 100 − T20 = 40  ·  2e pijl: D20",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 40 over.",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over."
+   ]
+  },
+  "101": {
+   "alts": [
+    "T17 · Bull"
+   ],
+   "miss": [
+    "1|T20|20|81|T19 · D12",
+    "2|9|-|32|D16"
+   ],
+   "route": "T20 · 9 · D16",
+   "why": [
+    "1e pijl: 101 − T20 = 41  ·  2e pijl: 41 − 9 = 32  ·  3e pijl: D16",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 41 over.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over.",
+    "Alternatief met twee pijlen: T17 · Bull. Dat scheelt een pijl, maar de bull is een klein doel."
+   ]
+  },
+  "102": {
+   "alts": [
+    "T20 · 6 · D18"
+   ],
+   "miss": [
+    "1|T20|20|82|Bull · D16",
+    "2|10|-|32|D16"
+   ],
+   "route": "T20 · 10 · D16",
+   "why": [
+    "1e pijl: 102 − T20 = 42  ·  2e pijl: 42 − 10 = 32  ·  3e pijl: D16",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 42 over.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over.",
+    "Alternatief, ook goed: T20 · 6 · D18"
+   ]
+  },
+  "103": {
+   "alts": [
+    "T19 · 6 · D20",
+    "T20 · 11 · D16"
+   ],
+   "miss": [
+    "1|T20|20|83|T17 · D16",
+    "2|3|-|40|D20"
+   ],
+   "route": "T20 · 3 · D20",
+   "why": [
+    "1e pijl: 103 − T20 = 43  ·  2e pijl: 43 − 3 = 40  ·  3e pijl: D20",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 43 over.",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over.",
+    "Alternatief, ook goed: T19 · 6 · D20"
+   ]
+  },
+  "104": {
+   "alts": [
+    "T18 · Bull",
+    "T16 · 16 · D20"
+   ],
+   "miss": [
+    "1|T18|18|86|T18 · D16",
+    "2|18|-|32|D16"
+   ],
+   "route": "T18 · 18 · D16",
+   "why": [
+    "1e pijl: 104 − T18 = 50  ·  2e pijl: 50 − 18 = 32  ·  3e pijl: D16",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over.",
+    "Alternatief met twee pijlen: T18 · Bull. Dat scheelt een pijl, maar de bull is een klein doel."
+   ]
+  },
+  "105": {
+   "alts": [
+    "T19 · 16 · D16"
+   ],
+   "miss": [
+    "1|T20|20|85|T15 · D20",
+    "2|13|-|32|D16"
+   ],
+   "route": "T20 · 13 · D16",
+   "why": [
+    "1e pijl: 105 − T20 = 45  ·  2e pijl: 45 − 13 = 32  ·  3e pijl: D16",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 45 over.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over.",
+    "Alternatief, ook goed: T19 · 16 · D16"
+   ]
+  },
+  "106": {
+   "alts": [
+    "T20 · 14 · D16",
+    "T20 · 10 · D18"
+   ],
+   "miss": [
+    "1|T20|20|86|T18 · D16",
+    "2|6|-|40|D20"
+   ],
+   "route": "T20 · 6 · D20",
+   "why": [
+    "1e pijl: 106 − T20 = 46  ·  2e pijl: 46 − 6 = 40  ·  3e pijl: D20",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 46 over.",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over.",
+    "Alternatief, ook goed: T20 · 14 · D16"
+   ]
+  },
+  "107": {
+   "alts": [
+    "T19 · Bull"
+   ],
+   "miss": [
+    "1|T19|19|88|T20 · D14",
+    "2|18|-|32|D16"
+   ],
+   "route": "T19 · 18 · D16",
+   "why": [
+    "1e pijl: 107 − T19 = 50  ·  2e pijl: 50 − 18 = 32  ·  3e pijl: D16",
+    "107 is oneven: de oneven T19 maakt de rest even (50).",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over.",
+    "Alternatief met twee pijlen: T19 · Bull. Dat scheelt een pijl, maar de bull is een klein doel."
+   ]
+  },
+  "108": {
+   "alts": [
+    "T19 · 19 · D16"
+   ],
+   "miss": [
+    "1|T20|20|88|T20 · D14",
+    "2|16|-|32|D16"
+   ],
+   "route": "T20 · 16 · D16",
+   "why": [
+    "1e pijl: 108 − T20 = 48  ·  2e pijl: 48 − 16 = 32  ·  3e pijl: D16",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 48 over.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over.",
+    "Alternatief, ook goed: T19 · 19 · D16"
+   ]
+  },
+  "109": {
+   "alts": [
+    "T20 · 9 · D20",
+    "T19 · 12 · D20"
+   ],
+   "miss": [
+    "1|T20|20|89|T19 · D16",
+    "2|17|-|32|D16"
+   ],
+   "route": "T20 · 17 · D16",
+   "why": [
+    "1e pijl: 109 − T20 = 49  ·  2e pijl: 49 − 17 = 32  ·  3e pijl: D16",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 49 over.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over.",
+    "Alternatief, ook goed: T20 · 9 · D20"
+   ]
+  },
+  "11": {
+   "alts": [],
+   "miss": [
+    "1|3|-|8|D4",
+    "2|D4|4|4|D2"
+   ],
+   "route": "3 · D4",
+   "why": [
+    "1e pijl: 11 − 3 = 8  ·  2e pijl: D4",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "Raakt de pijl op D4 alleen single 4, dan blijft 4 = D2 over."
+   ]
+  },
+  "110": {
+   "alts": [
+    "T20 · Bull",
+    "T20 · 18 · D16"
+   ],
+   "miss": [
+    "1|T20|20|90|T20 · D15",
+    "2|10|-|40|D20"
+   ],
+   "route": "T20 · 10 · D20",
+   "why": [
+    "1e pijl: 110 − T20 = 50  ·  2e pijl: 50 − 10 = 40  ·  3e pijl: D20",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 50 over.",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over.",
+    "Alternatief met twee pijlen: T20 · Bull. Dat scheelt een pijl, maar de bull is een klein doel."
+   ]
+  },
+  "111": {
+   "alts": [
+    "T19 · 14 · D20"
+   ],
+   "miss": [
+    "1|T20|20|91|T17 · D20",
+    "2|11|-|40|D20"
+   ],
+   "route": "T20 · 11 · D20",
+   "why": [
+    "1e pijl: 111 − T20 = 51  ·  2e pijl: 51 − 11 = 40  ·  3e pijl: D20",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 51 over.",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over.",
+    "Alternatief, ook goed: T19 · 14 · D20"
+   ]
+  },
+  "112": {
+   "alts": [
+    "T20 · 20 · D16"
+   ],
+   "miss": [
+    "1|T20|20|92|T20 · D16",
+    "2|12|-|40|D20"
+   ],
+   "route": "T20 · 12 · D20",
+   "why": [
+    "1e pijl: 112 − T20 = 52  ·  2e pijl: 52 − 12 = 40  ·  3e pijl: D20",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 52 over.",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over.",
+    "Alternatief, ook goed: T20 · 20 · D16"
+   ]
+  },
+  "113": {
+   "alts": [
+    "T20 · 13 · D20"
+   ],
+   "miss": [
+    "1|T19|19|94|T18 · D20",
+    "2|16|-|40|D20"
+   ],
+   "route": "T19 · 16 · D20",
+   "why": [
+    "1e pijl: 113 − T19 = 56  ·  2e pijl: 56 − 16 = 40  ·  3e pijl: D20",
+    "113 is oneven: de oneven T19 maakt de rest even (56).",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over.",
+    "Alternatief, ook goed: T20 · 13 · D20"
+   ]
+  },
+  "114": {
+   "alts": [
+    "T18 · 20 · D20"
+   ],
+   "miss": [
+    "1|T20|20|94|T18 · D20",
+    "2|14|-|40|D20"
+   ],
+   "route": "T20 · 14 · D20",
+   "why": [
+    "1e pijl: 114 − T20 = 54  ·  2e pijl: 54 − 14 = 40  ·  3e pijl: D20",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 54 over.",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over.",
+    "Alternatief, ook goed: T18 · 20 · D20"
+   ]
+  },
+  "115": {
+   "alts": [
+    "T19 · 18 · D20"
+   ],
+   "miss": [
+    "1|T20|20|95|T19 · D19",
+    "2|15|-|40|D20"
+   ],
+   "route": "T20 · 15 · D20",
+   "why": [
+    "1e pijl: 115 − T20 = 55  ·  2e pijl: 55 − 15 = 40  ·  3e pijl: D20",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 55 over.",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over.",
+    "Alternatief, ook goed: T19 · 18 · D20"
+   ]
+  },
+  "116": {
+   "alts": [
+    "T19 · 19 · D20"
+   ],
+   "miss": [
+    "1|T20|20|96|T20 · D18",
+    "2|16|-|40|D20"
+   ],
+   "route": "T20 · 16 · D20",
+   "why": [
+    "1e pijl: 116 − T20 = 56  ·  2e pijl: 56 − 16 = 40  ·  3e pijl: D20",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 56 over.",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over.",
+    "Alternatief, ook goed: T19 · 19 · D20"
+   ]
+  },
+  "117": {
+   "alts": [
+    "T19 · 20 · D20"
+   ],
+   "miss": [
+    "1|T20|20|97|T19 · D20",
+    "2|17|-|40|D20"
+   ],
+   "route": "T20 · 17 · D20",
+   "why": [
+    "1e pijl: 117 − T20 = 57  ·  2e pijl: 57 − 17 = 40  ·  3e pijl: D20",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 57 over.",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over.",
+    "Alternatief, ook goed: T19 · 20 · D20"
+   ]
+  },
+  "118": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|98|T20 · D19",
+    "2|18|-|40|D20"
+   ],
+   "route": "T20 · 18 · D20",
+   "why": [
+    "1e pijl: 118 − T20 = 58  ·  2e pijl: 58 − 18 = 40  ·  3e pijl: D20",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 58 over.",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over."
+   ]
+  },
+  "119": {
+   "alts": [
+    "T19 · 12 · Bull",
+    "T19 · T10 · D16"
+   ],
+   "miss": [
+    "1|T19|19|100|T20 · D20",
+    "2|T12|12|50|Bull"
+   ],
+   "route": "T19 · T12 · D13",
+   "why": [
+    "1e pijl: 119 − T19 = 62  ·  2e pijl: 62 − T12 = 26  ·  3e pijl: D13",
+    "119 is oneven: de oneven T19 maakt de rest even (62).",
+    "Raakt de pijl op D13 alleen single 13, dan blijft 13 over, en dat is oneven: daarvoor heb je twee pijlen nodig.",
+    "Alternatief, ook goed: T19 · 12 · Bull"
+   ]
+  },
+  "12": {
+   "alts": [],
+   "miss": [
+    "1|D6|6|6|D3"
+   ],
+   "route": "D6",
+   "why": [
+    "Even getal tot 40: meteen op D6.",
+    "Raakt de pijl op D6 alleen single 6, dan blijft 6 = D3 over."
+   ]
+  },
+  "120": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|100|T20 · D20",
+    "2|20|-|40|D20"
+   ],
+   "route": "T20 · 20 · D20",
+   "why": [
+    "1e pijl: 120 − T20 = 60  ·  2e pijl: 60 − 20 = 40  ·  3e pijl: D20",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 60 over.",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over."
+   ]
+  },
+  "121": {
+   "alts": [
+    "T20 · 11 · Bull",
+    "T17 · T10 · D20"
+   ],
+   "miss": [
+    "1|T20|20|101|T17 · Bull",
+    "2|T11|11|50|Bull"
+   ],
+   "route": "T20 · T11 · D14",
+   "why": [
+    "1e pijl: 121 − T20 = 61  ·  2e pijl: 61 − T11 = 28  ·  3e pijl: D14",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 61 over.",
+    "Raakt de pijl op D14 alleen single 14, dan blijft 14 = D7 over.",
+    "Alternatief, ook goed: T20 · 11 · Bull"
+   ]
+  },
+  "122": {
+   "alts": [
+    "T18 · 18 · Bull",
+    "T18 · T20 · D4"
+   ],
+   "miss": [
+    "1|T18|18|104|T18 · Bull",
+    "2|T18|18|50|Bull"
+   ],
+   "route": "T18 · T18 · D7",
+   "why": [
+    "1e pijl: 122 − T18 = 68  ·  2e pijl: 68 − T18 = 14  ·  3e pijl: D7",
+    "Raakt de pijl op D7 alleen single 7, dan blijft 7 over, en dat is oneven: daarvoor heb je twee pijlen nodig.",
+    "Alternatief, ook goed: T18 · 18 · Bull"
+   ]
+  },
+  "123": {
+   "alts": [
+    "T19 · 16 · Bull"
+   ],
+   "miss": [
+    "1|T19|19|104|T18 · Bull",
+    "2|T16|16|50|Bull"
+   ],
+   "route": "T19 · T16 · D9",
+   "why": [
+    "1e pijl: 123 − T19 = 66  ·  2e pijl: 66 − T16 = 18  ·  3e pijl: D9",
+    "123 is oneven: de oneven T19 maakt de rest even (66).",
+    "Raakt de pijl op D9 alleen single 9, dan blijft 9 over, en dat is oneven: daarvoor heb je twee pijlen nodig.",
+    "Alternatief, ook goed: T19 · 16 · Bull"
+   ]
+  },
+  "124": {
+   "alts": [
+    "T20 · 14 · Bull",
+    "T20 · T16 · D8"
+   ],
+   "miss": [
+    "1|T20|20|104|T18 · Bull",
+    "2|T14|14|50|Bull"
+   ],
+   "route": "T20 · T14 · D11",
+   "why": [
+    "1e pijl: 124 − T20 = 64  ·  2e pijl: 64 − T14 = 22  ·  3e pijl: D11",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 64 over.",
+    "Raakt de pijl op D11 alleen single 11, dan blijft 11 over, en dat is oneven: daarvoor heb je twee pijlen nodig.",
+    "Alternatief, ook goed: T20 · 14 · Bull"
+   ]
+  },
+  "125": {
+   "alts": [
+    "Bull · T17 · D12",
+    "T18 · T13 · D16"
+   ],
+   "miss": [
+    "1|25|-|100|T20 · D20",
+    "2|T20|20|80|-"
+   ],
+   "route": "25 · T20 · D20",
+   "why": [
+    "1e pijl: 125 − 25 = 100  ·  2e pijl: 100 − T20 = 40  ·  3e pijl: D20",
+    "De 25 laat precies 100: T20 · D20 over.",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over.",
+    "Alternatief, ook goed: Bull · T17 · D12"
+   ]
+  },
+  "126": {
+   "alts": [
+    "T19 · 19 · Bull"
+   ],
+   "miss": [
+    "1|T19|19|107|T19 · Bull",
+    "2|T19|19|50|Bull"
+   ],
+   "route": "T19 · T19 · D6",
+   "why": [
+    "1e pijl: 126 − T19 = 69  ·  2e pijl: 69 − T19 = 12  ·  3e pijl: D6",
+    "Raakt de pijl op D6 alleen single 6, dan blijft 6 = D3 over.",
+    "Alternatief, ook goed: T19 · 19 · Bull"
+   ]
+  },
+  "127": {
+   "alts": [
+    "T20 · 17 · Bull"
+   ],
+   "miss": [
+    "1|T20|20|107|T19 · Bull",
+    "2|T17|17|50|Bull"
+   ],
+   "route": "T20 · T17 · D8",
+   "why": [
+    "1e pijl: 127 − T20 = 67  ·  2e pijl: 67 − T17 = 16  ·  3e pijl: D8",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 67 over.",
+    "D8 is goed te halveren: 8 → 4 → 2 → 1. Raakt de pijl op D8 alleen single 8, dan blijft 8 = D4 over.",
+    "Alternatief, ook goed: T20 · 17 · Bull"
+   ]
+  },
+  "128": {
+   "alts": [
+    "18 · T20 · Bull",
+    "T18 · T18 · D10"
+   ],
+   "miss": [
+    "1|T18|18|110|T20 · Bull",
+    "2|T14|14|60|-"
+   ],
+   "route": "T18 · T14 · D16",
+   "why": [
+    "1e pijl: 128 − T18 = 74  ·  2e pijl: 74 − T14 = 32  ·  3e pijl: D16",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over.",
+    "Alternatief, ook goed: 18 · T20 · Bull"
+   ]
+  },
+  "129": {
+   "alts": [
+    "19 · T20 · Bull",
+    "T20 · T19 · D6"
+   ],
+   "miss": [
+    "1|T19|19|110|T20 · Bull",
+    "2|T16|16|56|-"
+   ],
+   "route": "T19 · T16 · D12",
+   "why": [
+    "1e pijl: 129 − T19 = 72  ·  2e pijl: 72 − T16 = 24  ·  3e pijl: D12",
+    "129 is oneven: de oneven T19 maakt de rest even (72).",
+    "Raakt de pijl op D12 alleen single 12, dan blijft 12 = D6 over.",
+    "Alternatief, ook goed: 19 · T20 · Bull"
+   ]
+  },
+  "13": {
+   "alts": [],
+   "miss": [
+    "1|5|-|8|D4",
+    "2|D4|4|4|D2"
+   ],
+   "route": "5 · D4",
+   "why": [
+    "1e pijl: 13 − 5 = 8  ·  2e pijl: D4",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "Raakt de pijl op D4 alleen single 4, dan blijft 4 = D2 over."
+   ]
+  },
+  "130": {
+   "alts": [
+    "T20 · 20 · Bull",
+    "T20 · T18 · D8"
+   ],
+   "miss": [
+    "1|T20|20|110|T20 · Bull",
+    "2|T20|20|50|Bull"
+   ],
+   "route": "T20 · T20 · D5",
+   "why": [
+    "1e pijl: 130 − T20 = 70  ·  2e pijl: 70 − T20 = 10  ·  3e pijl: D5",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 70 over.",
+    "Raakt de pijl op D5 alleen single 5, dan blijft 5 over, en dat is oneven: daarvoor heb je twee pijlen nodig.",
+    "Alternatief, ook goed: T20 · 20 · Bull"
+   ]
+  },
+  "131": {
+   "alts": [
+    "T19 · T14 · D16"
+   ],
+   "miss": [
+    "1|T20|20|111|-",
+    "2|T13|13|58|-"
+   ],
+   "route": "T20 · T13 · D16",
+   "why": [
+    "1e pijl: 131 − T20 = 71  ·  2e pijl: 71 − T13 = 32  ·  3e pijl: D16",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 71 over.",
+    "Alleen single 20 laat 111 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over.",
+    "Alternatief, ook goed: T19 · T14 · D16"
+   ]
+  },
+  "132": {
+   "alts": [
+    "25 · T19 · Bull",
+    "Bull · Bull · D16",
+    "Bull · T14 · D20"
+   ],
+   "miss": [
+    "1|T20|20|112|-",
+    "2|T16|16|56|-"
+   ],
+   "route": "T20 · T16 · D12",
+   "why": [
+    "1e pijl: 132 − T20 = 72  ·  2e pijl: 72 − T16 = 24  ·  3e pijl: D12",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 72 over.",
+    "Alleen single 20 laat 112 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "Raakt de pijl op D12 alleen single 12, dan blijft 12 = D6 over.",
+    "Alternatief, ook goed: 25 · T19 · Bull"
+   ]
+  },
+  "133": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|113|-",
+    "2|T19|19|54|-"
+   ],
+   "route": "T20 · T19 · D8",
+   "why": [
+    "1e pijl: 133 − T20 = 73  ·  2e pijl: 73 − T19 = 16  ·  3e pijl: D8",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 73 over.",
+    "Alleen single 20 laat 113 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "D8 is goed te halveren: 8 → 4 → 2 → 1. Raakt de pijl op D8 alleen single 8, dan blijft 8 = D4 over."
+   ]
+  },
+  "134": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|114|-",
+    "2|T14|14|60|-"
+   ],
+   "route": "T20 · T14 · D16",
+   "why": [
+    "1e pijl: 134 − T20 = 74  ·  2e pijl: 74 − T14 = 32  ·  3e pijl: D16",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 74 over.",
+    "Alleen single 20 laat 114 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over."
+   ]
+  },
+  "135": {
+   "alts": [
+    "25 · T20 · Bull",
+    "Bull · T15 · D20"
+   ],
+   "miss": [
+    "1|T20|20|115|-",
+    "2|T17|17|58|-"
+   ],
+   "route": "T20 · T17 · D12",
+   "why": [
+    "1e pijl: 135 − T20 = 75  ·  2e pijl: 75 − T17 = 24  ·  3e pijl: D12",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 75 over.",
+    "Alleen single 20 laat 115 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "Raakt de pijl op D12 alleen single 12, dan blijft 12 = D6 over.",
+    "Alternatief, ook goed: 25 · T20 · Bull"
+   ]
+  },
+  "136": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|116|-",
+    "2|T20|20|56|-"
+   ],
+   "route": "T20 · T20 · D8",
+   "why": [
+    "1e pijl: 136 − T20 = 76  ·  2e pijl: 76 − T20 = 16  ·  3e pijl: D8",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 76 over.",
+    "Alleen single 20 laat 116 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "D8 is goed te halveren: 8 → 4 → 2 → 1. Raakt de pijl op D8 alleen single 8, dan blijft 8 = D4 over."
+   ]
+  },
+  "137": {
+   "alts": [
+    "T19 · T16 · D16"
+   ],
+   "miss": [
+    "1|T20|20|117|-",
+    "2|T19|19|58|-"
+   ],
+   "route": "T20 · T19 · D10",
+   "why": [
+    "1e pijl: 137 − T20 = 77  ·  2e pijl: 77 − T19 = 20  ·  3e pijl: D10",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 77 over.",
+    "Alleen single 20 laat 117 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "Raakt de pijl op D10 alleen single 10, dan blijft 10 = D5 over.",
+    "Alternatief, ook goed: T19 · T16 · D16"
+   ]
+  },
+  "138": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|118|-",
+    "2|T18|18|60|-"
+   ],
+   "route": "T20 · T18 · D12",
+   "why": [
+    "1e pijl: 138 − T20 = 78  ·  2e pijl: 78 − T18 = 24  ·  3e pijl: D12",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 78 over.",
+    "Alleen single 20 laat 118 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "Raakt de pijl op D12 alleen single 12, dan blijft 12 = D6 over."
+   ]
+  },
+  "139": {
+   "alts": [
+    "T20 · T19 · D11",
+    "T20 · T13 · D20"
+   ],
+   "miss": [
+    "1|T19|19|120|-",
+    "2|T14|14|68|-"
+   ],
+   "route": "T19 · T14 · D20",
+   "why": [
+    "1e pijl: 139 − T19 = 82  ·  2e pijl: 82 − T14 = 40  ·  3e pijl: D20",
+    "139 is oneven: de oneven T19 maakt de rest even (82).",
+    "Alleen single 19 laat 120 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over.",
+    "Alternatief, ook goed: T20 · T19 · D11"
+   ]
+  },
+  "14": {
+   "alts": [],
+   "miss": [
+    "1|D7|7|7|3 · D2"
+   ],
+   "route": "D7",
+   "why": [
+    "Even getal tot 40: meteen op D7.",
+    "Raakt de pijl op D7 alleen single 7, dan blijft 7 over, en dat is oneven: daarvoor heb je twee pijlen nodig."
+   ]
+  },
+  "140": {
+   "alts": [
+    "T20 · T16 · D16"
+   ],
+   "miss": [
+    "1|T20|20|120|-",
+    "2|T20|20|60|-"
+   ],
+   "route": "T20 · T20 · D10",
+   "why": [
+    "1e pijl: 140 − T20 = 80  ·  2e pijl: 80 − T20 = 20  ·  3e pijl: D10",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 80 over.",
+    "Alleen single 20 laat 120 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "Raakt de pijl op D10 alleen single 10, dan blijft 10 = D5 over.",
+    "Alternatief, ook goed: T20 · T16 · D16"
+   ]
+  },
+  "141": {
+   "alts": [
+    "T17 · T18 · D18"
+   ],
+   "miss": [
+    "1|T20|20|121|-",
+    "2|T19|19|62|-"
+   ],
+   "route": "T20 · T19 · D12",
+   "why": [
+    "1e pijl: 141 − T20 = 81  ·  2e pijl: 81 − T19 = 24  ·  3e pijl: D12",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 81 over.",
+    "Alleen single 20 laat 121 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "Raakt de pijl op D12 alleen single 12, dan blijft 12 = D6 over.",
+    "Alternatief, ook goed: T17 · T18 · D18"
+   ]
+  },
+  "142": {
+   "alts": [
+    "T20 · T18 · D14"
+   ],
+   "miss": [
+    "1|T20|20|122|-",
+    "2|T14|14|68|-"
+   ],
+   "route": "T20 · T14 · D20",
+   "why": [
+    "1e pijl: 142 − T20 = 82  ·  2e pijl: 82 − T14 = 40  ·  3e pijl: D20",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 82 over.",
+    "Alleen single 20 laat 122 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over.",
+    "Alternatief, ook goed: T20 · T18 · D14"
+   ]
+  },
+  "143": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|123|-",
+    "2|T17|17|66|-"
+   ],
+   "route": "T20 · T17 · D16",
+   "why": [
+    "1e pijl: 143 − T20 = 83  ·  2e pijl: 83 − T17 = 32  ·  3e pijl: D16",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 83 over.",
+    "Alleen single 20 laat 123 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over."
+   ]
+  },
+  "144": {
+   "alts": [
+    "T18 · T18 · D18"
+   ],
+   "miss": [
+    "1|T20|20|124|-",
+    "2|T20|20|64|-"
+   ],
+   "route": "T20 · T20 · D12",
+   "why": [
+    "1e pijl: 144 − T20 = 84  ·  2e pijl: 84 − T20 = 24  ·  3e pijl: D12",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 84 over.",
+    "Alleen single 20 laat 124 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "Raakt de pijl op D12 alleen single 12, dan blijft 12 = D6 over.",
+    "Alternatief, ook goed: T18 · T18 · D18"
+   ]
+  },
+  "145": {
+   "alts": [
+    "T20 · T19 · D14"
+   ],
+   "miss": [
+    "1|T20|20|125|-",
+    "2|T15|15|70|-"
+   ],
+   "route": "T20 · T15 · D20",
+   "why": [
+    "1e pijl: 145 − T20 = 85  ·  2e pijl: 85 − T15 = 40  ·  3e pijl: D20",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 85 over.",
+    "Alleen single 20 laat 125 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over.",
+    "Alternatief, ook goed: T20 · T19 · D14"
+   ]
+  },
+  "146": {
+   "alts": [
+    "T19 · T19 · D16"
+   ],
+   "miss": [
+    "1|T20|20|126|-",
+    "2|T18|18|68|-"
+   ],
+   "route": "T20 · T18 · D16",
+   "why": [
+    "1e pijl: 146 − T20 = 86  ·  2e pijl: 86 − T18 = 32  ·  3e pijl: D16",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 86 over.",
+    "Alleen single 20 laat 126 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over.",
+    "Alternatief, ook goed: T19 · T19 · D16"
+   ]
+  },
+  "147": {
+   "alts": [
+    "T19 · T18 · D18"
+   ],
+   "miss": [
+    "1|T20|20|127|-",
+    "2|T17|17|70|-"
+   ],
+   "route": "T20 · T17 · D18",
+   "why": [
+    "1e pijl: 147 − T20 = 87  ·  2e pijl: 87 − T17 = 36  ·  3e pijl: D18",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 87 over.",
+    "Alleen single 20 laat 127 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "Raakt de pijl op D18 alleen single 18, dan blijft 18 = D9 over.",
+    "Alternatief, ook goed: T19 · T18 · D18"
+   ]
+  },
+  "148": {
+   "alts": [
+    "T20 · T20 · D14"
+   ],
+   "miss": [
+    "1|T20|20|128|-",
+    "2|T16|16|72|-"
+   ],
+   "route": "T20 · T16 · D20",
+   "why": [
+    "1e pijl: 148 − T20 = 88  ·  2e pijl: 88 − T16 = 40  ·  3e pijl: D20",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 88 over.",
+    "Alleen single 20 laat 128 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over.",
+    "Alternatief, ook goed: T20 · T20 · D14"
+   ]
+  },
+  "149": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|129|-",
+    "2|T19|19|70|-"
+   ],
+   "route": "T20 · T19 · D16",
+   "why": [
+    "1e pijl: 149 − T20 = 89  ·  2e pijl: 89 − T19 = 32  ·  3e pijl: D16",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 89 over.",
+    "Alleen single 20 laat 129 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over."
+   ]
+  },
+  "15": {
+   "alts": [],
+   "miss": [
+    "1|7|-|8|D4",
+    "2|D4|4|4|D2"
+   ],
+   "route": "7 · D4",
+   "why": [
+    "1e pijl: 15 − 7 = 8  ·  2e pijl: D4",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "Raakt de pijl op D4 alleen single 4, dan blijft 4 = D2 over."
+   ]
+  },
+  "150": {
+   "alts": [
+    "T19 · T19 · D18"
+   ],
+   "miss": [
+    "1|T20|20|130|-",
+    "2|T18|18|72|-"
+   ],
+   "route": "T20 · T18 · D18",
+   "why": [
+    "1e pijl: 150 − T20 = 90  ·  2e pijl: 90 − T18 = 36  ·  3e pijl: D18",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 90 over.",
+    "Alleen single 20 laat 130 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "Raakt de pijl op D18 alleen single 18, dan blijft 18 = D9 over.",
+    "Alternatief, ook goed: T19 · T19 · D18"
+   ]
+  },
+  "151": {
+   "alts": [
+    "T19 · T18 · D20"
+   ],
+   "miss": [
+    "1|T20|20|131|-",
+    "2|T17|17|74|-"
+   ],
+   "route": "T20 · T17 · D20",
+   "why": [
+    "1e pijl: 151 − T20 = 91  ·  2e pijl: 91 − T17 = 40  ·  3e pijl: D20",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 91 over.",
+    "Alleen single 20 laat 131 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over.",
+    "Alternatief, ook goed: T19 · T18 · D20"
+   ]
+  },
+  "152": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|132|-",
+    "2|T20|20|72|-"
+   ],
+   "route": "T20 · T20 · D16",
+   "why": [
+    "1e pijl: 152 − T20 = 92  ·  2e pijl: 92 − T20 = 32  ·  3e pijl: D16",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 92 over.",
+    "Alleen single 20 laat 132 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over."
+   ]
+  },
+  "153": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|133|-",
+    "2|T19|19|74|-"
+   ],
+   "route": "T20 · T19 · D18",
+   "why": [
+    "1e pijl: 153 − T20 = 93  ·  2e pijl: 93 − T19 = 36  ·  3e pijl: D18",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 93 over.",
+    "Alleen single 20 laat 133 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "Raakt de pijl op D18 alleen single 18, dan blijft 18 = D9 over."
+   ]
+  },
+  "154": {
+   "alts": [
+    "T19 · T19 · D20"
+   ],
+   "miss": [
+    "1|T20|20|134|-",
+    "2|T18|18|76|-"
+   ],
+   "route": "T20 · T18 · D20",
+   "why": [
+    "1e pijl: 154 − T20 = 94  ·  2e pijl: 94 − T18 = 40  ·  3e pijl: D20",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 94 over.",
+    "Alleen single 20 laat 134 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over.",
+    "Alternatief, ook goed: T19 · T19 · D20"
+   ]
+  },
+  "155": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|135|-",
+    "2|T19|19|76|-"
+   ],
+   "route": "T20 · T19 · D19",
+   "why": [
+    "1e pijl: 155 − T20 = 95  ·  2e pijl: 95 − T19 = 38  ·  3e pijl: D19",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 95 over.",
+    "Alleen single 20 laat 135 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "Raakt de pijl op D19 alleen single 19, dan blijft 19 over, en dat is oneven: daarvoor heb je twee pijlen nodig."
+   ]
+  },
+  "156": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|136|-",
+    "2|T20|20|76|-"
+   ],
+   "route": "T20 · T20 · D18",
+   "why": [
+    "1e pijl: 156 − T20 = 96  ·  2e pijl: 96 − T20 = 36  ·  3e pijl: D18",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 96 over.",
+    "Alleen single 20 laat 136 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "Raakt de pijl op D18 alleen single 18, dan blijft 18 = D9 over."
+   ]
+  },
+  "157": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|137|-",
+    "2|T19|19|78|-"
+   ],
+   "route": "T20 · T19 · D20",
+   "why": [
+    "1e pijl: 157 − T20 = 97  ·  2e pijl: 97 − T19 = 40  ·  3e pijl: D20",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 97 over.",
+    "Alleen single 20 laat 137 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over."
+   ]
+  },
+  "158": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|138|-",
+    "2|T20|20|78|-"
+   ],
+   "route": "T20 · T20 · D19",
+   "why": [
+    "1e pijl: 158 − T20 = 98  ·  2e pijl: 98 − T20 = 38  ·  3e pijl: D19",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 98 over.",
+    "Alleen single 20 laat 138 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "Raakt de pijl op D19 alleen single 19, dan blijft 19 over, en dat is oneven: daarvoor heb je twee pijlen nodig."
+   ]
+  },
+  "159": {
+   "bogey": {
+    "leave": "Finish met 1 pijlen: D16",
+    "left": 32,
+    "plan": "T20 · T19 · 10",
+    "then": "D16"
+   },
+   "why": [
+    "159 is een bogey: met drie pijlen niet uit te gooien."
+   ]
+  },
+  "16": {
+   "alts": [],
+   "miss": [
+    "1|D8|8|8|D4"
+   ],
+   "route": "D8",
+   "why": [
+    "Even getal tot 40: meteen op D8.",
+    "D8 is goed te halveren: 8 → 4 → 2 → 1. Raakt de pijl op D8 alleen single 8, dan blijft 8 = D4 over."
+   ]
+  },
+  "160": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|140|-",
+    "2|T20|20|80|-"
+   ],
+   "route": "T20 · T20 · D20",
+   "why": [
+    "1e pijl: 160 − T20 = 100  ·  2e pijl: 100 − T20 = 40  ·  3e pijl: D20",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 100 over.",
+    "Alleen single 20 laat 140 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over."
+   ]
+  },
+  "161": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|141|-",
+    "2|T17|17|84|-"
+   ],
+   "route": "T20 · T17 · Bull",
+   "why": [
+    "1e pijl: 161 − T20 = 101  ·  2e pijl: 101 − T17 = 50  ·  3e pijl: Bull",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 101 over.",
+    "Alleen single 20 laat 141 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "De bull is klein. Gooi er alleen op als het moet of als het pijlen scheelt."
+   ]
+  },
+  "162": {
+   "bogey": {
+    "leave": "Finish met 1 pijlen: D16",
+    "left": 32,
+    "plan": "T20 · T20 · 10",
+    "then": "D16"
+   },
+   "why": [
+    "162 is een bogey: met drie pijlen niet uit te gooien."
+   ]
+  },
+  "163": {
+   "bogey": {
+    "leave": "Finish met 1 pijlen: D16",
+    "left": 32,
+    "plan": "T20 · T20 · 11",
+    "then": "D16"
+   },
+   "why": [
+    "163 is een bogey: met drie pijlen niet uit te gooien."
+   ]
+  },
+  "164": {
+   "alts": [
+    "T19 · T19 · Bull"
+   ],
+   "miss": [
+    "1|T20|20|144|-",
+    "2|T18|18|86|-"
+   ],
+   "route": "T20 · T18 · Bull",
+   "why": [
+    "1e pijl: 164 − T20 = 104  ·  2e pijl: 104 − T18 = 50  ·  3e pijl: Bull",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 104 over.",
+    "Alleen single 20 laat 144 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "De bull is klein. Gooi er alleen op als het moet of als het pijlen scheelt.",
+    "Alternatief, ook goed: T19 · T19 · Bull"
+   ]
+  },
+  "165": {
+   "bogey": {
+    "leave": "Finish met 1 pijlen: D16",
+    "left": 32,
+    "plan": "T20 · T20 · 13",
+    "then": "D16"
+   },
+   "why": [
+    "165 is een bogey: met drie pijlen niet uit te gooien."
+   ]
+  },
+  "166": {
+   "bogey": {
+    "leave": "Finish met 1 pijlen: D16",
+    "left": 32,
+    "plan": "T20 · T20 · 14",
+    "then": "D16"
+   },
+   "why": [
+    "166 is een bogey: met drie pijlen niet uit te gooien."
+   ]
+  },
+  "167": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|147|-",
+    "2|T19|19|88|-"
+   ],
+   "route": "T20 · T19 · Bull",
+   "why": [
+    "1e pijl: 167 − T20 = 107  ·  2e pijl: 107 − T19 = 50  ·  3e pijl: Bull",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 107 over.",
+    "Alleen single 20 laat 147 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "De bull is klein. Gooi er alleen op als het moet of als het pijlen scheelt."
+   ]
+  },
+  "168": {
+   "bogey": {
+    "leave": "Finish met 1 pijlen: D16",
+    "left": 32,
+    "plan": "T20 · T19 · 19",
+    "then": "D16"
+   },
+   "why": [
+    "168 is een bogey: met drie pijlen niet uit te gooien."
+   ]
+  },
+  "169": {
+   "bogey": {
+    "leave": "Finish met 1 pijlen: D16",
+    "left": 32,
+    "plan": "T20 · T20 · 17",
+    "then": "D16"
+   },
+   "why": [
+    "169 is een bogey: met drie pijlen niet uit te gooien."
+   ]
+  },
+  "17": {
+   "alts": [],
+   "miss": [
+    "1|1|-|16|D8",
+    "2|D8|8|8|D4"
+   ],
+   "route": "1 · D8",
+   "why": [
+    "1e pijl: 17 − 1 = 16  ·  2e pijl: D8",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D8 is goed te halveren: 8 → 4 → 2 → 1. Raakt de pijl op D8 alleen single 8, dan blijft 8 = D4 over."
+   ]
+  },
+  "170": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|150|-",
+    "2|T20|20|90|-"
+   ],
+   "route": "T20 · T20 · Bull",
+   "why": [
+    "1e pijl: 170 − T20 = 110  ·  2e pijl: 110 − T20 = 50  ·  3e pijl: Bull",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 110 over.",
+    "Alleen single 20 laat 150 over, met twee pijlen geen finish meer. Gebruik de 2e pijl dus om te scoren en zet jezelf met de laatste pijl goed klaar.",
+    "De bull is klein. Gooi er alleen op als het moet of als het pijlen scheelt."
+   ]
+  },
+  "18": {
+   "alts": [],
+   "miss": [
+    "1|D9|9|9|1 · D4"
+   ],
+   "route": "D9",
+   "why": [
+    "Even getal tot 40: meteen op D9.",
+    "Raakt de pijl op D9 alleen single 9, dan blijft 9 over, en dat is oneven: daarvoor heb je twee pijlen nodig."
+   ]
+  },
+  "19": {
+   "alts": [],
+   "miss": [
+    "1|3|-|16|D8",
+    "2|D8|8|8|D4"
+   ],
+   "route": "3 · D8",
+   "why": [
+    "1e pijl: 19 − 3 = 16  ·  2e pijl: D8",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D8 is goed te halveren: 8 → 4 → 2 → 1. Raakt de pijl op D8 alleen single 8, dan blijft 8 = D4 over."
+   ]
+  },
+  "2": {
+   "alts": [],
+   "miss": [],
+   "route": "D1",
+   "why": [
+    "Even getal tot 40: meteen op D1.",
+    "D1 is de laatste dubbel: raak je single 1, dan blijft 1 over, en dat is bust."
+   ]
+  },
+  "20": {
+   "alts": [],
+   "miss": [
+    "1|D10|10|10|D5"
+   ],
+   "route": "D10",
+   "why": [
+    "Even getal tot 40: meteen op D10.",
+    "Raakt de pijl op D10 alleen single 10, dan blijft 10 = D5 over."
+   ]
+  },
+  "21": {
+   "alts": [],
+   "miss": [
+    "1|5|-|16|D8",
+    "2|D8|8|8|D4"
+   ],
+   "route": "5 · D8",
+   "why": [
+    "1e pijl: 21 − 5 = 16  ·  2e pijl: D8",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D8 is goed te halveren: 8 → 4 → 2 → 1. Raakt de pijl op D8 alleen single 8, dan blijft 8 = D4 over."
+   ]
+  },
+  "22": {
+   "alts": [],
+   "miss": [
+    "1|D11|11|11|3 · D4"
+   ],
+   "route": "D11",
+   "why": [
+    "Even getal tot 40: meteen op D11.",
+    "Raakt de pijl op D11 alleen single 11, dan blijft 11 over, en dat is oneven: daarvoor heb je twee pijlen nodig."
+   ]
+  },
+  "23": {
+   "alts": [],
+   "miss": [
+    "1|7|-|16|D8",
+    "2|D8|8|8|D4"
+   ],
+   "route": "7 · D8",
+   "why": [
+    "1e pijl: 23 − 7 = 16  ·  2e pijl: D8",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D8 is goed te halveren: 8 → 4 → 2 → 1. Raakt de pijl op D8 alleen single 8, dan blijft 8 = D4 over."
+   ]
+  },
+  "24": {
+   "alts": [],
+   "miss": [
+    "1|D12|12|12|D6"
+   ],
+   "route": "D12",
+   "why": [
+    "Even getal tot 40: meteen op D12.",
+    "Raakt de pijl op D12 alleen single 12, dan blijft 12 = D6 over."
+   ]
+  },
+  "25": {
+   "alts": [],
+   "miss": [
+    "1|9|-|16|D8",
+    "2|D8|8|8|D4"
+   ],
+   "route": "9 · D8",
+   "why": [
+    "1e pijl: 25 − 9 = 16  ·  2e pijl: D8",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D8 is goed te halveren: 8 → 4 → 2 → 1. Raakt de pijl op D8 alleen single 8, dan blijft 8 = D4 over."
+   ]
+  },
+  "26": {
+   "alts": [],
+   "miss": [
+    "1|D13|13|13|5 · D4"
+   ],
+   "route": "D13",
+   "why": [
+    "Even getal tot 40: meteen op D13.",
+    "Raakt de pijl op D13 alleen single 13, dan blijft 13 over, en dat is oneven: daarvoor heb je twee pijlen nodig."
+   ]
+  },
+  "27": {
+   "alts": [],
+   "miss": [
+    "1|11|-|16|D8",
+    "2|D8|8|8|D4"
+   ],
+   "route": "11 · D8",
+   "why": [
+    "1e pijl: 27 − 11 = 16  ·  2e pijl: D8",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D8 is goed te halveren: 8 → 4 → 2 → 1. Raakt de pijl op D8 alleen single 8, dan blijft 8 = D4 over."
+   ]
+  },
+  "28": {
+   "alts": [],
+   "miss": [
+    "1|D14|14|14|D7"
+   ],
+   "route": "D14",
+   "why": [
+    "Even getal tot 40: meteen op D14.",
+    "Raakt de pijl op D14 alleen single 14, dan blijft 14 = D7 over."
+   ]
+  },
+  "29": {
+   "alts": [],
+   "miss": [
+    "1|13|-|16|D8",
+    "2|D8|8|8|D4"
+   ],
+   "route": "13 · D8",
+   "why": [
+    "1e pijl: 29 − 13 = 16  ·  2e pijl: D8",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D8 is goed te halveren: 8 → 4 → 2 → 1. Raakt de pijl op D8 alleen single 8, dan blijft 8 = D4 over."
+   ]
+  },
+  "3": {
+   "alts": [],
+   "miss": [
+    "1|1|-|2|D1"
+   ],
+   "route": "1 · D1",
+   "why": [
+    "1e pijl: 3 − 1 = 2  ·  2e pijl: D1",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D1 is de laatste dubbel: raak je single 1, dan blijft 1 over, en dat is bust."
+   ]
+  },
+  "30": {
+   "alts": [],
+   "miss": [
+    "1|D15|15|15|7 · D4"
+   ],
+   "route": "D15",
+   "why": [
+    "Even getal tot 40: meteen op D15.",
+    "Raakt de pijl op D15 alleen single 15, dan blijft 15 over, en dat is oneven: daarvoor heb je twee pijlen nodig."
+   ]
+  },
+  "31": {
+   "alts": [],
+   "miss": [
+    "1|15|-|16|D8",
+    "2|D8|8|8|D4"
+   ],
+   "route": "15 · D8",
+   "why": [
+    "1e pijl: 31 − 15 = 16  ·  2e pijl: D8",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D8 is goed te halveren: 8 → 4 → 2 → 1. Raakt de pijl op D8 alleen single 8, dan blijft 8 = D4 over."
+   ]
+  },
+  "32": {
+   "alts": [],
+   "miss": [
+    "1|D16|16|16|D8"
+   ],
+   "route": "D16",
+   "why": [
+    "Even getal tot 40: meteen op D16.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over."
+   ]
+  },
+  "33": {
+   "alts": [],
+   "miss": [
+    "1|1|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "1 · D16",
+   "why": [
+    "1e pijl: 33 − 1 = 32  ·  2e pijl: D16",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over."
+   ]
+  },
+  "34": {
+   "alts": [],
+   "miss": [
+    "1|D17|17|17|1 · D8"
+   ],
+   "route": "D17",
+   "why": [
+    "Even getal tot 40: meteen op D17.",
+    "Raakt de pijl op D17 alleen single 17, dan blijft 17 over, en dat is oneven: daarvoor heb je twee pijlen nodig."
+   ]
+  },
+  "35": {
+   "alts": [],
+   "miss": [
+    "1|3|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "3 · D16",
+   "why": [
+    "1e pijl: 35 − 3 = 32  ·  2e pijl: D16",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over."
+   ]
+  },
+  "36": {
+   "alts": [],
+   "miss": [
+    "1|D18|18|18|D9"
+   ],
+   "route": "D18",
+   "why": [
+    "Even getal tot 40: meteen op D18.",
+    "Raakt de pijl op D18 alleen single 18, dan blijft 18 = D9 over."
+   ]
+  },
+  "37": {
+   "alts": [],
+   "miss": [
+    "1|5|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "5 · D16",
+   "why": [
+    "1e pijl: 37 − 5 = 32  ·  2e pijl: D16",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over."
+   ]
+  },
+  "38": {
+   "alts": [],
+   "miss": [
+    "1|D19|19|19|3 · D8"
+   ],
+   "route": "D19",
+   "why": [
+    "Even getal tot 40: meteen op D19.",
+    "Raakt de pijl op D19 alleen single 19, dan blijft 19 over, en dat is oneven: daarvoor heb je twee pijlen nodig."
+   ]
+  },
+  "39": {
+   "alts": [],
+   "miss": [
+    "1|7|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "7 · D16",
+   "why": [
+    "1e pijl: 39 − 7 = 32  ·  2e pijl: D16",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over."
+   ]
+  },
+  "4": {
+   "alts": [],
+   "miss": [
+    "1|D2|2|2|D1"
+   ],
+   "route": "D2",
+   "why": [
+    "Even getal tot 40: meteen op D2.",
+    "Raakt de pijl op D2 alleen single 2, dan blijft 2 = D1 over."
+   ]
+  },
+  "40": {
+   "alts": [],
+   "miss": [
+    "1|D20|20|20|D10"
+   ],
+   "route": "D20",
+   "why": [
+    "Even getal tot 40: meteen op D20.",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over."
+   ]
+  },
+  "41": {
+   "alts": [
+    "1 · D20"
+   ],
+   "miss": [
+    "1|9|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "9 · D16",
+   "why": [
+    "1e pijl: 41 − 9 = 32  ·  2e pijl: D16",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over.",
+    "Alternatief, ook goed: 1 · D20"
+   ]
+  },
+  "42": {
+   "alts": [
+    "2 · D20"
+   ],
+   "miss": [
+    "1|10|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "10 · D16",
+   "why": [
+    "1e pijl: 42 − 10 = 32  ·  2e pijl: D16",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over.",
+    "Alternatief, ook goed: 2 · D20"
+   ]
+  },
+  "43": {
+   "alts": [
+    "3 · D20"
+   ],
+   "miss": [
+    "1|11|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "11 · D16",
+   "why": [
+    "1e pijl: 43 − 11 = 32  ·  2e pijl: D16",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over.",
+    "Alternatief, ook goed: 3 · D20"
+   ]
+  },
+  "44": {
+   "alts": [
+    "4 · D20"
+   ],
+   "miss": [
+    "1|12|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "12 · D16",
+   "why": [
+    "1e pijl: 44 − 12 = 32  ·  2e pijl: D16",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over.",
+    "Alternatief, ook goed: 4 · D20"
+   ]
+  },
+  "45": {
+   "alts": [
+    "5 · D20"
+   ],
+   "miss": [
+    "1|13|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "13 · D16",
+   "why": [
+    "1e pijl: 45 − 13 = 32  ·  2e pijl: D16",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over.",
+    "Alternatief, ook goed: 5 · D20"
+   ]
+  },
+  "46": {
+   "alts": [
+    "6 · D20"
+   ],
+   "miss": [
+    "1|14|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "14 · D16",
+   "why": [
+    "1e pijl: 46 − 14 = 32  ·  2e pijl: D16",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over.",
+    "Alternatief, ook goed: 6 · D20"
+   ]
+  },
+  "47": {
+   "alts": [],
+   "miss": [
+    "1|15|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "15 · D16",
+   "why": [
+    "1e pijl: 47 − 15 = 32  ·  2e pijl: D16",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over."
+   ]
+  },
+  "48": {
+   "alts": [],
+   "miss": [
+    "1|16|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "16 · D16",
+   "why": [
+    "1e pijl: 48 − 16 = 32  ·  2e pijl: D16",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over."
+   ]
+  },
+  "49": {
+   "alts": [],
+   "miss": [
+    "1|17|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "17 · D16",
+   "why": [
+    "1e pijl: 49 − 17 = 32  ·  2e pijl: D16",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over."
+   ]
+  },
+  "5": {
+   "alts": [],
+   "miss": [
+    "1|1|-|4|D2",
+    "2|D2|2|2|D1"
+   ],
+   "route": "1 · D2",
+   "why": [
+    "1e pijl: 5 − 1 = 4  ·  2e pijl: D2",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "Raakt de pijl op D2 alleen single 2, dan blijft 2 = D1 over."
+   ]
+  },
+  "50": {
+   "alts": [
+    "Bull"
+   ],
+   "miss": [
+    "1|18|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "18 · D16",
+   "why": [
+    "1e pijl: 50 − 18 = 32  ·  2e pijl: D16",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over.",
+    "Alternatief met één pijl (kleiner doel): Bull."
+   ]
+  },
+  "51": {
+   "alts": [],
+   "miss": [
+    "1|19|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "19 · D16",
+   "why": [
+    "1e pijl: 51 − 19 = 32  ·  2e pijl: D16",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over."
+   ]
+  },
+  "52": {
+   "alts": [],
+   "miss": [
+    "1|20|-|32|D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "20 · D16",
+   "why": [
+    "1e pijl: 52 − 20 = 32  ·  2e pijl: D16",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over."
+   ]
+  },
+  "53": {
+   "alts": [],
+   "miss": [
+    "1|13|-|40|D20",
+    "2|D20|20|20|D10"
+   ],
+   "route": "13 · D20",
+   "why": [
+    "1e pijl: 53 − 13 = 40  ·  2e pijl: D20",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over."
+   ]
+  },
+  "54": {
+   "alts": [],
+   "miss": [
+    "1|14|-|40|D20",
+    "2|D20|20|20|D10"
+   ],
+   "route": "14 · D20",
+   "why": [
+    "1e pijl: 54 − 14 = 40  ·  2e pijl: D20",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over."
+   ]
+  },
+  "55": {
+   "alts": [],
+   "miss": [
+    "1|15|-|40|D20",
+    "2|D20|20|20|D10"
+   ],
+   "route": "15 · D20",
+   "why": [
+    "1e pijl: 55 − 15 = 40  ·  2e pijl: D20",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over."
+   ]
+  },
+  "56": {
+   "alts": [],
+   "miss": [
+    "1|16|-|40|D20",
+    "2|D20|20|20|D10"
+   ],
+   "route": "16 · D20",
+   "why": [
+    "1e pijl: 56 − 16 = 40  ·  2e pijl: D20",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over."
+   ]
+  },
+  "57": {
+   "alts": [],
+   "miss": [
+    "1|17|-|40|D20",
+    "2|D20|20|20|D10"
+   ],
+   "route": "17 · D20",
+   "why": [
+    "1e pijl: 57 − 17 = 40  ·  2e pijl: D20",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over."
+   ]
+  },
+  "58": {
+   "alts": [],
+   "miss": [
+    "1|18|-|40|D20",
+    "2|D20|20|20|D10"
+   ],
+   "route": "18 · D20",
+   "why": [
+    "1e pijl: 58 − 18 = 40  ·  2e pijl: D20",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over."
+   ]
+  },
+  "59": {
+   "alts": [],
+   "miss": [
+    "1|19|-|40|D20",
+    "2|D20|20|20|D10"
+   ],
+   "route": "19 · D20",
+   "why": [
+    "1e pijl: 59 − 19 = 40  ·  2e pijl: D20",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over."
+   ]
+  },
+  "6": {
+   "alts": [],
+   "miss": [
+    "1|D3|3|3|1 · D1"
+   ],
+   "route": "D3",
+   "why": [
+    "Even getal tot 40: meteen op D3.",
+    "Raakt de pijl op D3 alleen single 3, dan blijft 3 over, en dat is oneven: daarvoor heb je twee pijlen nodig."
+   ]
+  },
+  "60": {
+   "alts": [],
+   "miss": [
+    "1|20|-|40|D20",
+    "2|D20|20|20|D10"
+   ],
+   "route": "20 · D20",
+   "why": [
+    "1e pijl: 60 − 20 = 40  ·  2e pijl: D20",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over."
+   ]
+  },
+  "61": {
+   "alts": [
+    "T7 · D20",
+    "25 · D18"
+   ],
+   "miss": [
+    "1|T15|15|46|14 · D16",
+    "2|D8|8|8|D4"
+   ],
+   "route": "T15 · D8",
+   "why": [
+    "1e pijl: 61 − T15 = 16  ·  2e pijl: D8",
+    "61 is oneven: de oneven T15 maakt de rest even (16). T20 zou 1 overlaten, en dan is er geen finish meer.",
+    "D8 is goed te halveren: 8 → 4 → 2 → 1. Raakt de pijl op D8 alleen single 8, dan blijft 8 = D4 over.",
+    "Alternatief, ook goed: T7 · D20",
+    "Met maar 2 pijlen: T11 · D14. Waarom T11? Raak je alleen single 11, dan blijft 50 over voor de bull."
+   ]
+  },
+  "62": {
+   "alts": [],
+   "miss": [
+    "1|T10|10|52|20 · D16",
+    "2|D16|16|16|D8"
+   ],
+   "route": "T10 · D16",
+   "why": [
+    "1e pijl: 62 − T10 = 32  ·  2e pijl: D16",
+    "Met T20 zou 2 = D1 overblijven, met T10 blijft de betere dubbel D16 over.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over.",
+    "Met maar 2 pijlen: T12 · D13. Waarom T12? Raak je alleen single 12, dan blijft 50 over voor de bull."
+   ]
+  },
+  "63": {
+   "alts": [
+    "T17 · D6"
+   ],
+   "miss": [
+    "1|T13|13|50|18 · D16",
+    "2|D12|12|12|D6"
+   ],
+   "route": "T13 · D12",
+   "why": [
+    "1e pijl: 63 − T13 = 24  ·  2e pijl: D12",
+    "63 is oneven: de oneven T13 maakt de rest even (24). T20 zou een oneven getal overlaten (3).",
+    "Raakt de pijl op D12 alleen single 12, dan blijft 12 = D6 over.",
+    "Alternatief, ook goed: T17 · D6"
+   ]
+  },
+  "64": {
+   "alts": [],
+   "miss": [
+    "1|T16|16|48|16 · D16",
+    "2|D8|8|8|D4"
+   ],
+   "route": "T16 · D8",
+   "why": [
+    "1e pijl: 64 − T16 = 16  ·  2e pijl: D8",
+    "Met T20 zou 4 = D2 overblijven, met T16 blijft de betere dubbel D8 over.",
+    "D8 is goed te halveren: 8 → 4 → 2 → 1. Raakt de pijl op D8 alleen single 8, dan blijft 8 = D4 over.",
+    "Met maar 2 pijlen: T14 · D11. Waarom T14? Raak je alleen single 14, dan blijft 50 over voor de bull."
+   ]
+  },
+  "65": {
+   "alts": [
+    "T19 · D4",
+    "T11 · D16"
+   ],
+   "miss": [
+    "1|25|-|40|D20",
+    "2|D20|20|20|D10"
+   ],
+   "route": "25 · D20",
+   "why": [
+    "1e pijl: 65 − 25 = 40  ·  2e pijl: D20",
+    "De 25 laat precies 40 = D20 over.",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over.",
+    "Alternatief, ook goed: T19 · D4"
+   ]
+  },
+  "66": {
+   "alts": [
+    "T10 · D18",
+    "T18 · D6"
+   ],
+   "miss": [
+    "1|T14|14|52|20 · D16",
+    "2|D12|12|12|D6"
+   ],
+   "route": "T14 · D12",
+   "why": [
+    "1e pijl: 66 − T14 = 24  ·  2e pijl: D12",
+    "Met T20 zou 6 = D3 overblijven, met T14 blijft de betere dubbel D12 over.",
+    "Raakt de pijl op D12 alleen single 12, dan blijft 12 = D6 over.",
+    "Alternatief, ook goed: T10 · D18",
+    "Met maar 2 pijlen: T16 · D9. Waarom T16? Raak je alleen single 16, dan blijft 50 over voor de bull."
+   ]
+  },
+  "67": {
+   "alts": [],
+   "miss": [
+    "1|T17|17|50|18 · D16",
+    "2|D8|8|8|D4"
+   ],
+   "route": "T17 · D8",
+   "why": [
+    "1e pijl: 67 − T17 = 16  ·  2e pijl: D8",
+    "67 is oneven: de oneven T17 maakt de rest even (16). T20 zou een oneven getal overlaten (7).",
+    "D8 is goed te halveren: 8 → 4 → 2 → 1. Raakt de pijl op D8 alleen single 8, dan blijft 8 = D4 over."
+   ]
+  },
+  "68": {
+   "alts": [
+    "T12 · D16"
+   ],
+   "miss": [
+    "1|T20|20|48|16 · D16",
+    "2|D4|4|4|D2"
+   ],
+   "route": "T20 · D4",
+   "why": [
+    "1e pijl: 68 − T20 = 8  ·  2e pijl: D4",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 8 over.",
+    "Raakt de pijl op D4 alleen single 4, dan blijft 4 = D2 over.",
+    "Alternatief, ook goed: T12 · D16",
+    "Met maar 2 pijlen: T18 · D7. Waarom T18? Raak je alleen single 18, dan blijft 50 over voor de bull."
+   ]
+  },
+  "69": {
+   "alts": [
+    "T19 · D6"
+   ],
+   "miss": [
+    "1|T15|15|54|14 · D20",
+    "2|D12|12|12|D6"
+   ],
+   "route": "T15 · D12",
+   "why": [
+    "1e pijl: 69 − T15 = 24  ·  2e pijl: D12",
+    "69 is oneven: de oneven T15 maakt de rest even (24). T20 zou een oneven getal overlaten (9).",
+    "Raakt de pijl op D12 alleen single 12, dan blijft 12 = D6 over.",
+    "Alternatief, ook goed: T19 · D6",
+    "Met maar 2 pijlen: T19 · D6. Waarom T19? Raak je alleen single 19, dan blijft 50 over voor de bull."
+   ]
+  },
+  "7": {
+   "alts": [],
+   "miss": [
+    "1|3|-|4|D2",
+    "2|D2|2|2|D1"
+   ],
+   "route": "3 · D2",
+   "why": [
+    "1e pijl: 7 − 3 = 4  ·  2e pijl: D2",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "Raakt de pijl op D2 alleen single 2, dan blijft 2 = D1 over."
+   ]
+  },
+  "70": {
+   "alts": [
+    "T10 · D20"
+   ],
+   "miss": [
+    "1|T18|18|52|20 · D16",
+    "2|D8|8|8|D4"
+   ],
+   "route": "T18 · D8",
+   "why": [
+    "1e pijl: 70 − T18 = 16  ·  2e pijl: D8",
+    "Met T20 zou 10 = D5 overblijven, met T18 blijft de betere dubbel D8 over.",
+    "D8 is goed te halveren: 8 → 4 → 2 → 1. Raakt de pijl op D8 alleen single 8, dan blijft 8 = D4 over.",
+    "Alternatief, ook goed: T10 · D20",
+    "Met maar 2 pijlen: T20 · D5. Waarom T20? Raak je alleen single 20, dan blijft 50 over voor de bull."
+   ]
+  },
+  "71": {
+   "alts": [
+    "T17 · D10"
+   ],
+   "miss": [
+    "1|T13|13|58|18 · D20",
+    "2|D16|16|16|D8"
+   ],
+   "route": "T13 · D16",
+   "why": [
+    "1e pijl: 71 − T13 = 32  ·  2e pijl: D16",
+    "71 is oneven: de oneven T13 maakt de rest even (32). T20 zou een oneven getal overlaten (11).",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over.",
+    "Alternatief, ook goed: T17 · D10"
+   ]
+  },
+  "72": {
+   "alts": [
+    "T12 · D18",
+    "T20 · D6"
+   ],
+   "miss": [
+    "1|T16|16|56|16 · D20",
+    "2|D12|12|12|D6"
+   ],
+   "route": "T16 · D12",
+   "why": [
+    "1e pijl: 72 − T16 = 24  ·  2e pijl: D12",
+    "Met T20 zou 12 = D6 overblijven, met T16 blijft de betere dubbel D12 over.",
+    "Raakt de pijl op D12 alleen single 12, dan blijft 12 = D6 over.",
+    "Alternatief, ook goed: T12 · D18"
+   ]
+  },
+  "73": {
+   "alts": [
+    "T11 · D20"
+   ],
+   "miss": [
+    "1|T19|19|54|14 · D20",
+    "2|D8|8|8|D4"
+   ],
+   "route": "T19 · D8",
+   "why": [
+    "1e pijl: 73 − T19 = 16  ·  2e pijl: D8",
+    "73 is oneven: de oneven T19 maakt de rest even (16). T20 zou een oneven getal overlaten (13).",
+    "D8 is goed te halveren: 8 → 4 → 2 → 1. Raakt de pijl op D8 alleen single 8, dan blijft 8 = D4 over.",
+    "Alternatief, ook goed: T11 · D20"
+   ]
+  },
+  "74": {
+   "alts": [
+    "T18 · D10"
+   ],
+   "miss": [
+    "1|T14|14|60|20 · D20",
+    "2|D16|16|16|D8"
+   ],
+   "route": "T14 · D16",
+   "why": [
+    "1e pijl: 74 − T14 = 32  ·  2e pijl: D16",
+    "Met T20 zou 14 = D7 overblijven, met T14 blijft de betere dubbel D16 over.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over.",
+    "Alternatief, ook goed: T18 · D10"
+   ]
+  },
+  "75": {
+   "alts": [
+    "25 · Bull"
+   ],
+   "miss": [
+    "1|T17|17|58|18 · D20",
+    "2|D12|12|12|D6"
+   ],
+   "route": "T17 · D12",
+   "why": [
+    "1e pijl: 75 − T17 = 24  ·  2e pijl: D12",
+    "75 is oneven: de oneven T17 maakt de rest even (24). T20 zou een oneven getal overlaten (15).",
+    "Raakt de pijl op D12 alleen single 12, dan blijft 12 = D6 over.",
+    "Alternatief, ook goed: 25 · Bull"
+   ]
+  },
+  "76": {
+   "alts": [
+    "T16 · D14"
+   ],
+   "miss": [
+    "1|T20|20|56|16 · D20",
+    "2|D8|8|8|D4"
+   ],
+   "route": "T20 · D8",
+   "why": [
+    "1e pijl: 76 − T20 = 16  ·  2e pijl: D8",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 16 over.",
+    "D8 is goed te halveren: 8 → 4 → 2 → 1. Raakt de pijl op D8 alleen single 8, dan blijft 8 = D4 over.",
+    "Alternatief, ook goed: T16 · D14"
+   ]
+  },
+  "77": {
+   "alts": [
+    "T15 · D16"
+   ],
+   "miss": [
+    "1|T19|19|58|18 · D20",
+    "2|D10|10|10|D5"
+   ],
+   "route": "T19 · D10",
+   "why": [
+    "1e pijl: 77 − T19 = 20  ·  2e pijl: D10",
+    "77 is oneven: de oneven T19 maakt de rest even (20). T20 zou een oneven getal overlaten (17).",
+    "Raakt de pijl op D10 alleen single 10, dan blijft 10 = D5 over.",
+    "Alternatief, ook goed: T15 · D16"
+   ]
+  },
+  "78": {
+   "alts": [],
+   "miss": [
+    "1|T18|18|60|20 · D20",
+    "2|D12|12|12|D6"
+   ],
+   "route": "T18 · D12",
+   "why": [
+    "1e pijl: 78 − T18 = 24  ·  2e pijl: D12",
+    "Met T20 zou 18 = D9 overblijven, met T18 blijft de betere dubbel D12 over.",
+    "Raakt de pijl op D12 alleen single 12, dan blijft 12 = D6 over."
+   ]
+  },
+  "79": {
+   "alts": [
+    "T13 · D20"
+   ],
+   "miss": [
+    "1|T19|19|60|20 · D20"
+   ],
+   "route": "T19 · D11",
+   "why": [
+    "1e pijl: 79 − T19 = 22  ·  2e pijl: D11",
+    "79 is oneven: de oneven T19 maakt de rest even (22). T20 zou een oneven getal overlaten (19).",
+    "Raakt de pijl op D11 alleen single 11, dan blijft 11 over, en dat is oneven: daarvoor heb je twee pijlen nodig.",
+    "Alternatief, ook goed: T13 · D20"
+   ]
+  },
+  "8": {
+   "alts": [],
+   "miss": [
+    "1|D4|4|4|D2"
+   ],
+   "route": "D4",
+   "why": [
+    "Even getal tot 40: meteen op D4.",
+    "Raakt de pijl op D4 alleen single 4, dan blijft 4 = D2 over."
+   ]
+  },
+  "80": {
+   "alts": [
+    "T16 · D16"
+   ],
+   "miss": [
+    "1|T20|20|60|20 · D20",
+    "2|D10|10|10|D5"
+   ],
+   "route": "T20 · D10",
+   "why": [
+    "1e pijl: 80 − T20 = 20  ·  2e pijl: D10",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 20 over.",
+    "Raakt de pijl op D10 alleen single 10, dan blijft 10 = D5 over.",
+    "Alternatief, ook goed: T16 · D16"
+   ]
+  },
+  "81": {
+   "alts": [
+    "T15 · D18"
+   ],
+   "miss": [
+    "1|T19|19|62|T12 · D13",
+    "2|D12|12|12|D6"
+   ],
+   "route": "T19 · D12",
+   "why": [
+    "1e pijl: 81 − T19 = 24  ·  2e pijl: D12",
+    "81 is oneven: de oneven T19 maakt de rest even (24). T20 zou een oneven getal overlaten (21).",
+    "Raakt de pijl op D12 alleen single 12, dan blijft 12 = D6 over.",
+    "Alternatief, ook goed: T15 · D18"
+   ]
+  },
+  "82": {
+   "alts": [
+    "T14 · D20",
+    "25 · 17 · D20"
+   ],
+   "miss": [
+    "1|Bull|25|57|17 · D20",
+    "2|D16|16|16|D8"
+   ],
+   "route": "Bull · D16",
+   "why": [
+    "1e pijl: 82 − Bull = 32  ·  2e pijl: D16",
+    "De bull (50) laat precies 32 = D16 over.",
+    "Alleen de 25 geraakt? Dan blijft 57 over, nog uit te gooien: 17 · D20.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over.",
+    "Alternatief, ook goed: T14 · D20"
+   ]
+  },
+  "83": {
+   "alts": [],
+   "miss": [
+    "1|T17|17|66|T16 · D9",
+    "2|D16|16|16|D8"
+   ],
+   "route": "T17 · D16",
+   "why": [
+    "1e pijl: 83 − T17 = 32  ·  2e pijl: D16",
+    "83 is oneven: de oneven T17 maakt de rest even (32). T20 zou een oneven getal overlaten (23).",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over."
+   ]
+  },
+  "84": {
+   "alts": [
+    "T16 · D18"
+   ],
+   "miss": [
+    "1|T20|20|64|T14 · D11",
+    "2|D12|12|12|D6"
+   ],
+   "route": "T20 · D12",
+   "why": [
+    "1e pijl: 84 − T20 = 24  ·  2e pijl: D12",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 24 over.",
+    "Raakt de pijl op D12 alleen single 12, dan blijft 12 = D6 over.",
+    "Alternatief, ook goed: T16 · D18"
+   ]
+  },
+  "85": {
+   "alts": [
+    "T19 · D14"
+   ],
+   "miss": [
+    "1|T15|15|70|T20 · D5",
+    "2|D20|20|20|D10"
+   ],
+   "route": "T15 · D20",
+   "why": [
+    "1e pijl: 85 − T15 = 40  ·  2e pijl: D20",
+    "85 is oneven: de oneven T15 maakt de rest even (40). T20 zou een oneven getal overlaten (25).",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over.",
+    "Alternatief, ook goed: T19 · D14"
+   ]
+  },
+  "86": {
+   "alts": [],
+   "miss": [
+    "1|T18|18|68|T18 · D7",
+    "2|D16|16|16|D8"
+   ],
+   "route": "T18 · D16",
+   "why": [
+    "1e pijl: 86 − T18 = 32  ·  2e pijl: D16",
+    "Met T20 zou 26 = D13 overblijven, met T18 blijft de betere dubbel D16 over.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over."
+   ]
+  },
+  "87": {
+   "alts": [],
+   "miss": [
+    "1|T17|17|70|T20 · D5",
+    "2|D18|18|18|D9"
+   ],
+   "route": "T17 · D18",
+   "why": [
+    "1e pijl: 87 − T17 = 36  ·  2e pijl: D18",
+    "87 is oneven: de oneven T17 maakt de rest even (36). T20 zou een oneven getal overlaten (27).",
+    "Raakt de pijl op D18 alleen single 18, dan blijft 18 = D9 over."
+   ]
+  },
+  "88": {
+   "alts": [
+    "T16 · D20"
+   ],
+   "miss": [
+    "1|T20|20|68|T18 · D7",
+    "2|D14|14|14|D7"
+   ],
+   "route": "T20 · D14",
+   "why": [
+    "1e pijl: 88 − T20 = 28  ·  2e pijl: D14",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 28 over.",
+    "Raakt de pijl op D14 alleen single 14, dan blijft 14 = D7 over.",
+    "Alternatief, ook goed: T16 · D20"
+   ]
+  },
+  "89": {
+   "alts": [],
+   "miss": [
+    "1|T19|19|70|T20 · D5",
+    "2|D16|16|16|D8"
+   ],
+   "route": "T19 · D16",
+   "why": [
+    "1e pijl: 89 − T19 = 32  ·  2e pijl: D16",
+    "89 is oneven: de oneven T19 maakt de rest even (32). T20 zou een oneven getal overlaten (29).",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over."
+   ]
+  },
+  "9": {
+   "alts": [],
+   "miss": [
+    "1|1|-|8|D4",
+    "2|D4|4|4|D2"
+   ],
+   "route": "1 · D4",
+   "why": [
+    "1e pijl: 9 − 1 = 8  ·  2e pijl: D4",
+    "Eerst een single, zodat er een dubbel overblijft. De single is het grootste, veiligste doel.",
+    "Raakt de pijl op D4 alleen single 4, dan blijft 4 = D2 over."
+   ]
+  },
+  "90": {
+   "alts": [
+    "T18 · D18"
+   ],
+   "miss": [
+    "1|T20|20|70|T20 · D5"
+   ],
+   "route": "T20 · D15",
+   "why": [
+    "1e pijl: 90 − T20 = 30  ·  2e pijl: D15",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 30 over.",
+    "Raakt de pijl op D15 alleen single 15, dan blijft 15 over, en dat is oneven: daarvoor heb je twee pijlen nodig.",
+    "Alternatief, ook goed: T18 · D18"
+   ]
+  },
+  "91": {
+   "alts": [],
+   "miss": [
+    "1|T17|17|74|T14 · D16",
+    "2|D20|20|20|D10"
+   ],
+   "route": "T17 · D20",
+   "why": [
+    "1e pijl: 91 − T17 = 40  ·  2e pijl: D20",
+    "91 is oneven: de oneven T17 maakt de rest even (40). T20 zou een oneven getal overlaten (31).",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over."
+   ]
+  },
+  "92": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|72|T16 · D12",
+    "2|D16|16|16|D8"
+   ],
+   "route": "T20 · D16",
+   "why": [
+    "1e pijl: 92 − T20 = 32  ·  2e pijl: D16",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 32 over.",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over."
+   ]
+  },
+  "93": {
+   "alts": [],
+   "miss": [
+    "1|T19|19|74|T14 · D16",
+    "2|D18|18|18|D9"
+   ],
+   "route": "T19 · D18",
+   "why": [
+    "1e pijl: 93 − T19 = 36  ·  2e pijl: D18",
+    "93 is oneven: de oneven T19 maakt de rest even (36). T20 zou een oneven getal overlaten (33).",
+    "Raakt de pijl op D18 alleen single 18, dan blijft 18 = D9 over."
+   ]
+  },
+  "94": {
+   "alts": [],
+   "miss": [
+    "1|T18|18|76|T20 · D8",
+    "2|D20|20|20|D10"
+   ],
+   "route": "T18 · D20",
+   "why": [
+    "1e pijl: 94 − T18 = 40  ·  2e pijl: D20",
+    "Met T20 zou 34 = D17 overblijven, met T18 blijft de betere dubbel D20 over.",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over."
+   ]
+  },
+  "95": {
+   "alts": [],
+   "miss": [
+    "1|T19|19|76|T20 · D8"
+   ],
+   "route": "T19 · D19",
+   "why": [
+    "1e pijl: 95 − T19 = 38  ·  2e pijl: D19",
+    "95 is oneven: de oneven T19 maakt de rest even (38). T20 zou een oneven getal overlaten (35).",
+    "Raakt de pijl op D19 alleen single 19, dan blijft 19 over, en dat is oneven: daarvoor heb je twee pijlen nodig."
+   ]
+  },
+  "96": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|76|T20 · D8",
+    "2|D18|18|18|D9"
+   ],
+   "route": "T20 · D18",
+   "why": [
+    "1e pijl: 96 − T20 = 36  ·  2e pijl: D18",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 36 over.",
+    "Raakt de pijl op D18 alleen single 18, dan blijft 18 = D9 over."
+   ]
+  },
+  "97": {
+   "alts": [],
+   "miss": [
+    "1|T19|19|78|T18 · D12",
+    "2|D20|20|20|D10"
+   ],
+   "route": "T19 · D20",
+   "why": [
+    "1e pijl: 97 − T19 = 40  ·  2e pijl: D20",
+    "97 is oneven: de oneven T19 maakt de rest even (40). T20 zou een oneven getal overlaten (37).",
+    "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over."
+   ]
+  },
+  "98": {
+   "alts": [],
+   "miss": [
+    "1|T20|20|78|T18 · D12"
+   ],
+   "route": "T20 · D19",
+   "why": [
+    "1e pijl: 98 − T20 = 38  ·  2e pijl: D19",
+    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 38 over.",
+    "Raakt de pijl op D19 alleen single 19, dan blijft 19 over, en dat is oneven: daarvoor heb je twee pijlen nodig."
+   ]
+  },
+  "99": {
+   "alts": [
+    "T19 · 6 · D18"
+   ],
+   "miss": [
+    "1|T19|19|80|T20 · D10",
+    "2|10|-|32|D16"
+   ],
+   "route": "T19 · 10 · D16",
+   "why": [
+    "1e pijl: 99 − T19 = 42  ·  2e pijl: 42 − 10 = 32  ·  3e pijl: D16",
+    "99 is oneven: de oneven T19 maakt de rest even (42).",
+    "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over.",
+    "Alternatief, ook goed: T19 · 6 · D18"
+   ]
+  }
+ },
+ "quelle": "DartsTrainer/LogicTests (CheckoutEngine) @ a0ea7df (1.0.1, mit Niederländisch)"
 }

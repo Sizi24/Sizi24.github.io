@@ -3,7 +3,7 @@ import { SEO } from 'astro-seo';
 import '../styles/site.css';
 import Mark from '../components/Mark.astro';
 import { SITE, IOS_LIVE, APP_STORE_ID } from '../config';
-import { PAIRS, t, type Lang } from '../i18n';
+import { PAIRS, LANGS, LANG_NAME, t, type Lang, type Trio } from '../i18n';
 
 interface Props {
   lang: Lang;
@@ -12,27 +12,29 @@ interface Props {
   page: keyof typeof PAIRS | 'other';
   jsonld?: object[];
   noindex?: boolean;
-  /** Seitenpaar DE/EN für Seiten ohne Eintrag in PAIRS (z. B. die Checkout-Seiten /checkout/121/ und /en/checkout/121/). */
-  pair?: { de: string; en: string };
+  /** Seiten in drei Sprachen ohne Eintrag in PAIRS (z. B. die Checkout-Seiten /checkout/121/, /en/checkout/121/, /nl/checkout/121/). */
+  pair?: Trio;
 }
 const { lang, title, description, page, jsonld = [], noindex = false } = Astro.props;
 const path = Astro.url.pathname;
 const canonical = SITE + path;
 const pair = Astro.props.pair ?? (page !== 'other' ? PAIRS[page] : null);
-const twoLang = pair && !pair.en.includes('#');
-const alternates = twoLang ? [
-  { hrefLang: 'de', href: SITE + pair.de },
-  { hrefLang: 'en', href: SITE + pair.en },
+const multi = pair && !pair.en.includes('#');
+const alternates = multi ? [
+  ...LANGS.map((l) => ({ hrefLang: l, href: SITE + pair[l] })),
   { hrefLang: 'x-default', href: SITE + pair.en },
 ] : [];
-const other = pair ? (lang === 'de' ? pair.en : pair.de) : (lang === 'de' ? '/en/' : '/');
-const home = lang === 'de' ? '/' : '/en/';
-const tableUrl = lang === 'de' ? PAIRS.table.de : PAIRS.table.en;
-const helpUrl = lang === 'de' ? '/hilfe/' : '/hilfe/#en';
+// Sprachwahl: dieselbe Seite in den anderen Sprachen (Seiten ohne eigene Fassung: Startseite der Sprache).
+// Hilfe, Datenschutz und Impressum gibt es nur auf Deutsch und Englisch: „NL“ führt dort zur niederländischen Startseite.
+const langHref = (l: Lang) => (!pair ? PAIRS.home[l] : l === 'nl' && pair.nl.includes('#') ? PAIRS.home.nl : pair[l]);
+const home = PAIRS.home[lang];
+const tableUrl = PAIRS.table[lang];
+const helpUrl = PAIRS.help[lang];
 const ogImage = SITE + (lang === 'de' ? '/bilder/teilen-de.png' : '/bilder/teilen-en.png');
 const cur = (p: string) => (path === p ? 'page' : undefined);
-// Sprache wie in der App: Deutsch nur bei deutschem Browser, sonst Englisch. Nur deutsche Seiten leiten um.
-const autoEn = lang === 'de' && pair ? pair.en : '';
+// Sprache wie in der App: Deutsch bei deutschem Browser, Niederländisch bei niederländischem (auch Belgien),
+// sonst Englisch. Nur deutsche Seiten leiten um; wer selbst wählt, behält seine Wahl.
+const auto = lang === 'de' && pair ? { en: pair.en, nl: pair.nl } : null;
 ---
 <!doctype html>
 <html lang={lang}>
@@ -40,15 +42,17 @@ const autoEn = lang === 'de' && pair ? pair.en : '';
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="google-site-verification" content="xqjYmnjIgAbnpFwPlifyCOQIMAenbzP2rjhMhqL4Z38">
-  {autoEn && <script is:inline define:vars={{ autoEn }}>
+  {auto && <script is:inline define:vars={{ auto }}>
     (function () {
       try {
         var wahl = null;
         try { wahl = localStorage.getItem('dardo-sprache'); } catch (e) {}
-        var deutsch = /^de\b/i.test(navigator.language || '');
+        var sprache = (navigator.language || '').toLowerCase();
+        var ziel = wahl || (/^de\b/.test(sprache) ? 'de' : /^nl\b/.test(sprache) ? 'nl' : 'en');
         var bot = /bot|crawl|spider|slurp|lighthouse|headless|preview/i.test(navigator.userAgent || '');
         var intern = document.referrer && new URL(document.referrer).origin === location.origin;
-        if (wahl === 'de' || bot || intern || (deutsch && wahl !== 'en')) return;
+        if (ziel === 'de' || bot || intern) return;
+        var autoEn = auto[ziel] || auto.en;
         if (autoEn.indexOf('#') < 0) { location.replace(autoEn + location.search + location.hash); return; }
         if (location.hash) return;
         document.addEventListener('DOMContentLoaded', function () {
@@ -66,7 +70,7 @@ const autoEn = lang === 'de' && pair ? pair.en : '';
     languageAlternates={alternates}
     openGraph={{
       basic: { title, type: 'website', image: ogImage, url: canonical },
-      optional: { description, siteName: 'Dardo', locale: lang === 'de' ? 'de_DE' : 'en_GB' },
+      optional: { description, siteName: 'Dardo', locale: ({ de: 'de_DE', en: 'en_GB', nl: 'nl_NL' })[lang] },
       image: { width: 1200, height: 630, alt: 'Dardo: Darts Checkout Trainer' },
     }}
     twitter={{ card: 'summary_large_image', title, description, image: ogImage }}
@@ -89,9 +93,11 @@ const autoEn = lang === 'de' && pair ? pair.en : '';
     <header class="site-head gut"><div class="inner">
       <a class="brand" href={home}><Mark size={44} />Dardo</a>
       <nav aria-label={t(lang, 'Hauptmenü', 'Main menu')}>
-        <a href={tableUrl} aria-current={cur(tableUrl)}>Checkouts</a>
+        <a href={tableUrl} aria-current={cur(tableUrl)}>{t(lang, 'Checkouts', 'Checkouts', 'Uitgooien')}</a>
         <a href={helpUrl} aria-current={cur('/hilfe/')}>{t(lang, 'Hilfe', 'Help')}</a>
-        <a href={other} hreflang={lang === 'de' ? 'en' : 'de'} lang={lang === 'de' ? 'en' : 'de'} data-sprache={lang === 'de' ? 'en' : 'de'}>{lang === 'de' ? 'English' : 'Deutsch'}</a>
+        <span class="langs" role="group" aria-label={t(lang, 'Sprache', 'Language', 'Taal')}>{LANGS.map((l) => l === lang
+          ? <span class="on" aria-current="true" title={LANG_NAME[l]}>{l.toUpperCase()}</span>
+          : <a href={langHref(l)} hreflang={l} lang={l} title={LANG_NAME[l]} aria-label={LANG_NAME[l]} data-sprache={l}>{l.toUpperCase()}</a>)}</span>
       </nav>
     </div></header>
     <main id="inhalt"><slot /></main>
@@ -101,8 +107,8 @@ const autoEn = lang === 'de' && pair ? pair.en : '';
     <span>Dardo</span>
     <a href={tableUrl}>{t(lang, 'Checkout-Tabelle', 'Checkout chart')}</a>
     <a href={helpUrl}>{t(lang, 'Hilfe und Kontakt', 'Help and contact')}</a>
-    <a href={lang === 'de' ? '/datenschutz/' : '/datenschutz/#en'}>{t(lang, 'Datenschutz', 'Privacy')}</a>
-    <a href={lang === 'de' ? '/impressum/' : '/impressum/#en'}>{t(lang, 'Impressum', 'Imprint')}</a>
+    <a href={PAIRS.privacy[lang]}>{t(lang, 'Datenschutz', 'Privacy')}</a>
+    <a href={PAIRS.imprint[lang]}>{t(lang, 'Impressum', 'Imprint')}</a>
     <span>{t(lang, 'Kein Konto, keine Werbung, kein Tracking.', 'No account, no ads, no tracking.')}</span>
   </div></footer>
   <script is:inline>
