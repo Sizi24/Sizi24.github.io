@@ -85,6 +85,7 @@
    "route": "T18 · 18 · D16",
    "why": [
     "1. Dart: 104 − T18 = 50  ·  2. Dart: 50 − 18 = 32  ·  3. Dart: D16",
+    "Nach der Single 18 bleibt mit 86 (T18 · D16) ein besseres Doppel als nach der Single 20 mit 84 (T20 · D12).",
     "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8.",
     "Alternative mit zwei Darts: T18 · Bull. Das spart einen Dart, aber das Bull ist ein kleines Ziel."
    ]
@@ -140,18 +141,18 @@
   },
   "108": {
    "alts": [
-    "T19 · 19 · D16"
+    "T20 · 16 · D16"
    ],
    "miss": [
-    "1|T20|20|88|T20 · D14",
-    "2|16|-|32|D16"
+    "1|T19|19|89|T19 · D16",
+    "2|19|-|32|D16"
    ],
-   "route": "T20 · 16 · D16",
+   "route": "T19 · 19 · D16",
    "why": [
-    "1. Dart: 108 − T20 = 48  ·  2. Dart: 48 − 16 = 32  ·  3. Dart: D16",
-    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 48.",
+    "1. Dart: 108 − T19 = 51  ·  2. Dart: 51 − 19 = 32  ·  3. Dart: D16",
+    "Nach der Single 19 bleibt mit 89 (T19 · D16) ein besseres Doppel als nach der Single 20 mit 88 (T20 · D14).",
     "D16 ist ein beliebtes Doppel: Es lässt sich viermal halbieren (16 → 8 → 4 → 2 → 1). Trifft der Dart auf D16 nur die Single 16, bleiben 16 = D8.",
-    "Alternative, auch richtig: T19 · 19 · D16"
+    "Alternative, auch richtig: T20 · 16 · D16"
    ]
   },
   "109": {
@@ -267,18 +268,18 @@
   },
   "115": {
    "alts": [
-    "T19 · 18 · D20"
+    "T20 · 15 · D20"
    ],
    "miss": [
-    "1|T20|20|95|T19 · D19",
-    "2|15|-|40|D20"
+    "1|T19|19|96|T20 · D18",
+    "2|18|-|40|D20"
    ],
-   "route": "T20 · 15 · D20",
+   "route": "T19 · 18 · D20",
    "why": [
-    "1. Dart: 115 − T20 = 55  ·  2. Dart: 55 − 15 = 40  ·  3. Dart: D20",
-    "Start auf T20: Du bleibst auf deinem Scoring-Ziel, danach bleiben 55.",
+    "1. Dart: 115 − T19 = 58  ·  2. Dart: 58 − 18 = 40  ·  3. Dart: D20",
+    "115 ist ungerade: Das ungerade T19 macht den Rest gerade (58).",
     "D20 liegt oben an der 20, auf die du ohnehin wirfst. Trifft der Dart auf D20 nur die Single 20, bleiben 20 = D10.",
-    "Alternative, auch richtig: T19 · 18 · D20"
+    "Alternative, auch richtig: T20 · 15 · D20"
    ]
   },
   "116": {
@@ -2507,6 +2508,7 @@
    "route": "T18 · 18 · D16",
    "why": [
     "1st dart: 104 − T18 = 50  ·  2nd dart: 50 − 18 = 32  ·  3rd dart: D16",
+    "After single 18, 86 (T18 · D16) leaves a better double than 84 (T20 · D12) after single 20.",
     "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8.",
     "Two-dart alternative: T18 · Bull. It saves a dart, but the bull is a small target."
    ]
@@ -2562,18 +2564,18 @@
   },
   "108": {
    "alts": [
-    "T19 · 19 · D16"
+    "T20 · 16 · D16"
    ],
    "miss": [
-    "1|T20|20|88|T20 · D14",
-    "2|16|-|32|D16"
+    "1|T19|19|89|T19 · D16",
+    "2|19|-|32|D16"
    ],
-   "route": "T20 · 16 · D16",
+   "route": "T19 · 19 · D16",
    "why": [
-    "1st dart: 108 − T20 = 48  ·  2nd dart: 48 − 16 = 32  ·  3rd dart: D16",
-    "Start on T20: you stay on your scoring target, then 48 is left.",
+    "1st dart: 108 − T19 = 51  ·  2nd dart: 51 − 19 = 32  ·  3rd dart: D16",
+    "After single 19, 89 (T19 · D16) leaves a better double than 88 (T20 · D14) after single 20.",
     "D16 is a popular double: it halves four times (16 → 8 → 4 → 2 → 1). If the dart at D16 hits only single 16, 16 is left = D8.",
-    "Alternative, also correct: T19 · 19 · D16"
+    "Alternative, also correct: T20 · 16 · D16"
    ]
   },
   "109": {
@@ -2689,18 +2691,18 @@
   },
   "115": {
    "alts": [
-    "T19 · 18 · D20"
+    "T20 · 15 · D20"
    ],
    "miss": [
-    "1|T20|20|95|T19 · D19",
-    "2|15|-|40|D20"
+    "1|T19|19|96|T20 · D18",
+    "2|18|-|40|D20"
    ],
-   "route": "T20 · 15 · D20",
+   "route": "T19 · 18 · D20",
    "why": [
-    "1st dart: 115 − T20 = 55  ·  2nd dart: 55 − 15 = 40  ·  3rd dart: D20",
-    "Start on T20: you stay on your scoring target, then 55 is left.",
+    "1st dart: 115 − T19 = 58  ·  2nd dart: 58 − 18 = 40  ·  3rd dart: D20",
+    "115 is odd: the odd T19 leaves an even number (58).",
     "D20 sits at the top, where you throw anyway. If the dart at D20 hits only single 20, 20 is left = D10.",
-    "Alternative, also correct: T19 · 18 · D20"
+    "Alternative, also correct: T20 · 15 · D20"
    ]
   },
   "116": {
@@ -4929,6 +4931,7 @@
    "route": "T18 · 18 · D16",
    "why": [
     "1e pijl: 104 − T18 = 50  ·  2e pijl: 50 − 18 = 32  ·  3e pijl: D16",
+    "Na single 18 blijft met 86 (T18 · D16) een betere dubbel over dan na single 20 met 84 (T20 · D12).",
     "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over.",
     "Alternatief met twee pijlen: T18 · Bull. Dat scheelt een pijl, maar de bull is een klein doel."
    ]
@@ -4984,18 +4987,18 @@
   },
   "108": {
    "alts": [
-    "T19 · 19 · D16"
+    "T20 · 16 · D16"
    ],
    "miss": [
-    "1|T20|20|88|T20 · D14",
-    "2|16|-|32|D16"
+    "1|T19|19|89|T19 · D16",
+    "2|19|-|32|D16"
    ],
-   "route": "T20 · 16 · D16",
+   "route": "T19 · 19 · D16",
    "why": [
-    "1e pijl: 108 − T20 = 48  ·  2e pijl: 48 − 16 = 32  ·  3e pijl: D16",
-    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 48 over.",
+    "1e pijl: 108 − T19 = 51  ·  2e pijl: 51 − 19 = 32  ·  3e pijl: D16",
+    "Na single 19 blijft met 89 (T19 · D16) een betere dubbel over dan na single 20 met 88 (T20 · D14).",
     "D16 is een geliefde dubbel: hij is vier keer te halveren (16 → 8 → 4 → 2 → 1). Raakt de pijl op D16 alleen single 16, dan blijft 16 = D8 over.",
-    "Alternatief, ook goed: T19 · 19 · D16"
+    "Alternatief, ook goed: T20 · 16 · D16"
    ]
   },
   "109": {
@@ -5111,18 +5114,18 @@
   },
   "115": {
    "alts": [
-    "T19 · 18 · D20"
+    "T20 · 15 · D20"
    ],
    "miss": [
-    "1|T20|20|95|T19 · D19",
-    "2|15|-|40|D20"
+    "1|T19|19|96|T20 · D18",
+    "2|18|-|40|D20"
    ],
-   "route": "T20 · 15 · D20",
+   "route": "T19 · 18 · D20",
    "why": [
-    "1e pijl: 115 − T20 = 55  ·  2e pijl: 55 − 15 = 40  ·  3e pijl: D20",
-    "Begin op T20: je blijft op je scoringsdoel, daarna blijft 55 over.",
+    "1e pijl: 115 − T19 = 58  ·  2e pijl: 58 − 18 = 40  ·  3e pijl: D20",
+    "115 is oneven: de oneven T19 maakt de rest even (58).",
     "D20 ligt bovenaan bij de 20, waar je toch al op gooit. Raakt de pijl op D20 alleen single 20, dan blijft 20 = D10 over.",
-    "Alternatief, ook goed: T19 · 18 · D20"
+    "Alternatief, ook goed: T20 · 15 · D20"
    ]
   },
   "116": {
@@ -5858,7 +5861,7 @@
   },
   "159": {
    "bogey": {
-    "leave": "Finish met 1 pijlen: D16",
+    "leave": "Finish met 1 pijl: D16",
     "left": 32,
     "plan": "T20 · T19 · 10",
     "then": "D16"
@@ -5908,7 +5911,7 @@
   },
   "162": {
    "bogey": {
-    "leave": "Finish met 1 pijlen: D16",
+    "leave": "Finish met 1 pijl: D16",
     "left": 32,
     "plan": "T20 · T20 · 10",
     "then": "D16"
@@ -5919,7 +5922,7 @@
   },
   "163": {
    "bogey": {
-    "leave": "Finish met 1 pijlen: D16",
+    "leave": "Finish met 1 pijl: D16",
     "left": 32,
     "plan": "T20 · T20 · 11",
     "then": "D16"
@@ -5947,7 +5950,7 @@
   },
   "165": {
    "bogey": {
-    "leave": "Finish met 1 pijlen: D16",
+    "leave": "Finish met 1 pijl: D16",
     "left": 32,
     "plan": "T20 · T20 · 13",
     "then": "D16"
@@ -5958,7 +5961,7 @@
   },
   "166": {
    "bogey": {
-    "leave": "Finish met 1 pijlen: D16",
+    "leave": "Finish met 1 pijl: D16",
     "left": 32,
     "plan": "T20 · T20 · 14",
     "then": "D16"
@@ -5983,7 +5986,7 @@
   },
   "168": {
    "bogey": {
-    "leave": "Finish met 1 pijlen: D16",
+    "leave": "Finish met 1 pijl: D16",
     "left": 32,
     "plan": "T20 · T19 · 19",
     "then": "D16"
@@ -5994,7 +5997,7 @@
   },
   "169": {
    "bogey": {
-    "leave": "Finish met 1 pijlen: D16",
+    "leave": "Finish met 1 pijl: D16",
     "left": 32,
     "plan": "T20 · T20 · 17",
     "then": "D16"
@@ -7265,5 +7268,5 @@
    ]
   }
  },
- "quelle": "DartsTrainer/LogicTests (CheckoutEngine) @ a0ea7df (1.0.1, mit Niederländisch)"
+ "quelle": "DartsTrainer/LogicTests (CheckoutEngine) @ 70865da (1.0.2, Änderungen 368 bis 370)"
 }
