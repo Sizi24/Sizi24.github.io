@@ -94,6 +94,7 @@ const auto = lang === 'de' && pair ? { en: pair.en, nl: pair.nl } : null;
       <a class="brand" href={home}><Mark size={44} />Dardo</a>
       <nav aria-label={t(lang, 'Hauptmenü', 'Main menu')}>
         <a href={tableUrl} aria-current={cur(tableUrl)}>{t(lang, 'Checkouts', 'Checkouts', 'Uitgooien')}</a>
+        <a href={PAIRS.wissen[lang]} aria-current={path.startsWith(PAIRS.wissen[lang]) ? 'page' : undefined}>{t(lang, 'Wissen', 'Knowledge', 'Kennis')}</a>
         <a href={helpUrl} aria-current={cur('/hilfe/')}>{t(lang, 'Hilfe', 'Help')}</a>
         <span class="langs" role="group" aria-label={t(lang, 'Sprache', 'Language', 'Taal')}>{LANGS.map((l) => l === lang
           ? <span class="on" aria-current="true" title={LANG_NAME[l]}>{l.toUpperCase()}</span>
@@ -106,6 +107,7 @@ const auto = lang === 'de' && pair ? { en: pair.en, nl: pair.nl } : null;
   <footer class="foot gut"><div class="inner">
     <span>Dardo</span>
     <a href={tableUrl}>{t(lang, 'Checkout-Tabelle', 'Checkout chart')}</a>
+    <a href={PAIRS.wissen[lang]}>{t(lang, 'Darts-Wissen', 'Darts knowledge', 'Dartkennis')}</a>
     <a href={helpUrl}>{t(lang, 'Hilfe und Kontakt', 'Help and contact')}</a>
     <a href={PAIRS.privacy[lang]}>{t(lang, 'Datenschutz', 'Privacy')}</a>
     <a href={PAIRS.imprint[lang]}>{t(lang, 'Impressum', 'Imprint')}</a>

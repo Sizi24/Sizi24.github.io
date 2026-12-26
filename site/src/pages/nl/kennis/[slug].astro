@@ -1,0 +1,9 @@
+---
+// Wissen-Kapitel (nl), Inhalt aus der App (src/data/wissen.json).
+import ChapterPage from '../../../components/ChapterPage.astro';
+import { CHAPTERS, slug, chapterBySlug } from '../../../lib/wissen';
+export function getStaticPaths() {
+  return CHAPTERS.map((c) => ({ params: { slug: slug(c, 'nl') } }));
+}
+---
+<ChapterPage lang="nl" chapter={chapterBySlug('nl', Astro.params.slug!)} />

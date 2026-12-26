@@ -1,0 +1,90 @@
+---
+// Ein Wissen-Kapitel als Seite: /wissen/<adresse>/, /en/knowledge/<adresse>/, /nl/kennis/<adresse>/.
+// Texte genau wie im Reiter Wissen der App (src/data/wissen.json): Lernziel, Lektionen mit „Warum?“ und Board-Bildern,
+// „Das Wichtigste“. Der Kurztest bleibt in der App (Kasten unten mit den Store-Abzeichen).
+import Base from '../layouts/Base.astro';
+import Board from './Board.astro';
+import Badges from './Badges.astro';
+import { t, PAIRS, type Lang } from '../i18n';
+import { SITE } from '../config';
+import { CHAPTERS, LEVELS, WISSEN, LEXIKON, head, description, chapterPath, chapterTrio, type Chapter } from '../lib/wissen';
+interface Props { lang: Lang; chapter: Chapter }
+const { lang, chapter: c } = Astro.props;
+const L = (de: string, en: string, nl: string) => t(lang, de, en, nl);
+const level = LEVELS.find((l) => l.id === c.level)!;
+const i = CHAPTERS.indexOf(c);
+const prev = CHAPTERS[i - 1], next = CHAPTERS[i + 1];
+const h1 = head(c, lang);
+const desc = description(c, lang);
+const url = SITE + chapterPath(c, lang);
+const wissen = WISSEN[lang];
+// Kapitel mit Checkout-Wegen verweisen auf die Checkout-Tabelle.
+const toTable = ['first-finishes', 'setup'].includes(c.id);
+const jsonld = [
+  { '@context': 'https://schema.org', '@type': 'Article', headline: h1, description: desc, inLanguage: lang, url,
+    mainEntityOfPage: url, image: SITE + (lang === 'de' ? '/bilder/teilen-de.png' : '/bilder/teilen-en.png'),
+    author: { '@type': 'Organization', name: 'Dardo', url: SITE + PAIRS.home[lang] },
+    publisher: { '@type': 'Organization', name: 'Dardo', url: SITE + PAIRS.home[lang], logo: { '@type': 'ImageObject', url: SITE + '/icon-512.png' } },
+    articleSection: L('Darts-Wissen', 'Darts knowledge', 'Dartkennis') },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Dardo', item: SITE + PAIRS.home[lang] },
+    { '@type': 'ListItem', position: 2, name: L('Wissen', 'Knowledge', 'Kennis'), item: SITE + wissen },
+    { '@type': 'ListItem', position: 3, name: c.title[lang], item: url } ] },
+];
+---
+<Base lang={lang} page="other" pair={chapterTrio(c)} jsonld={jsonld} title={`${h1} | Dardo`} description={desc}>
+  <div class="gut"><article class="inner narrow wi" style="padding-block:18px 30px">
+    <nav class="crumb" aria-label={L('Brotkrumen', 'Breadcrumb', 'Kruimelpad')}><a href={PAIRS.home[lang]}>Dardo</a> › <a href={wissen}>{L('Wissen', 'Knowledge', 'Kennis')}</a> › {c.title[lang]}</nav>
+    <div class="page-head">
+      <p class="eyebrow wi-kick">{L(`Kapitel ${c.number}`, `Chapter ${c.number}`, `Hoofdstuk ${c.number}`)} · {level.title[lang]}</p>
+      <h1>{h1}</h1>
+    </div>
+    <div class="card wi-goal">
+      <b>{L('Das lernst du', 'What you’ll learn', 'Dit leer je')}</b>
+      <p>{c.goal[lang]}</p>
+    </div>
+    <nav class="wi-toc" aria-label={L('Inhalt', 'Contents', 'Inhoud')}>
+      <ol>{c.lessons.map((l) => <li><a href={'#' + l.id}>{l.title[lang]}</a></li>)}</ol>
+    </nav>
+
+    {c.lessons.map((l) => (
+      <section class="wi-lesson" id={l.id}>
+        <h2>{l.title[lang]}</h2>
+        {l.boards && (
+          <div class={'wi-boards' + (l.boards.length === 1 ? ' one' : '')}>
+            {l.boards.map((b) => (
+              <figure>
+                <Board parts={b.parts} label={b.caption[lang]} />
+                <figcaption>{b.caption[lang]}</figcaption>
+              </figure>
+            ))}
+          </div>
+        )}
+        <p class="wi-body">{l.body[lang]}</p>
+        <div class="wi-why">
+          <span class="wi-why-h"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6a4.6 4.6 0 0 0-2.7 8.3c.5.4.8.9.8 1.5v.4h3.8v-.4c0-.6.3-1.1.8-1.5A4.6 4.6 0 0 0 8 1.6zM6.2 13.4h3.6M6.7 14.9h2.6" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>{L('Warum?', 'Why?', 'Waarom?')}</span>
+          <p>{l.why[lang]}</p>
+        </div>
+      </section>
+    ))}
+
+    <section class="card wi-sum">
+      <h2>{L('Das Wichtigste', 'Key points', 'Het belangrijkste')}</h2>
+      <ul>{c.summary.map((s) => <li>{s[lang]}</li>)}</ul>
+    </section>
+
+    {toTable && <p class="wi-more">{L('Alle Checkout-Wege von 2 bis 170 mit Warum: ', 'Every checkout route from 2 to 170, with the why: ', 'Alle uitgooiroutes van 2 tot 170 met het waarom: ')}<a href={PAIRS.table[lang]}>{L('Checkout-Tabelle', 'Checkout chart', 'Uitgooitabel')}</a></p>}
+
+    <div class="card app-card wi-app">
+      <b>{L(`Teste dich: ${c.quizCount} Fragen zu diesem Kapitel`, `Test yourself: ${c.quizCount} questions on this chapter`, `Test jezelf: ${c.quizCount} vragen over dit hoofdstuk`)}</b>
+      <p>{L('Den Kurztest gibt es gratis in Dardo. Dazu übst du Checkouts, bis sie sitzen.', 'The quiz is free in Dardo. And you practise checkouts until they stick.', 'De quiz staat gratis in Dardo. En je oefent uitgooien tot het zit.')}</p>
+      <Badges lang={lang} />
+    </div>
+
+    <nav class="co-nav wi-nav" aria-label={L('Weitere Kapitel', 'More chapters', 'Meer hoofdstukken')}>
+      {prev ? <a href={chapterPath(prev, lang)}>‹ {prev.title[lang]}</a> : <span />}
+      <a href={wissen}>{L('Alle Kapitel', 'All chapters', 'Alle hoofdstukken')}</a>
+      {next ? <a href={chapterPath(next, lang)}>{next.title[lang]} ›</a> : <a href={LEXIKON[lang]}>{L('Lexikon', 'Glossary', 'Woordenlijst')} ›</a>}
+    </nav>
+  </article></div>
+</Base>

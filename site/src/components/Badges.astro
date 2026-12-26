@@ -1,0 +1,13 @@
+---
+// Nur die beiden offiziellen Store-Abzeichen (wie in StoreButtons.astro), z. B. unter einer Wissen-Seite.
+import { IOS_LIVE, ANDROID_LIVE, APP_STORE, GOOGLE_PLAY } from '../config';
+import { t, type Lang } from '../i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const APPLE_W = { de: 120, en: 120, nl: 120 } as const;
+const GP_W = { de: 135, en: 134, nl: 135 } as const;
+---
+<div class="stores-in">
+  {IOS_LIVE && <a class="badge" href={APP_STORE} aria-label={t(lang, 'Dardo im App Store laden', 'Download Dardo on the App Store')}><img src={`/bilder/stores/app-store-${lang}.svg`} alt={t(lang, 'Laden im App Store', 'Download on the App Store')} width={APPLE_W[lang]} height="40" loading="lazy" /></a>}
+  {ANDROID_LIVE && <a class="badge" href={GOOGLE_PLAY} aria-label={t(lang, 'Dardo bei Google Play laden', 'Get Dardo on Google Play')}><img src={`/bilder/stores/google-play-${lang}.png`} alt={t(lang, 'Jetzt bei Google Play', 'Get it on Google Play')} width={GP_W[lang]} height="40" loading="lazy" /></a>}
+</div>

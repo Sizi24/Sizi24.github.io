@@ -1,0 +1,52 @@
+---
+// Lexikon A–Z wie in der App (Glossary): /wissen/lexikon/, /en/knowledge/glossary/, /nl/kennis/woordenlijst/.
+// Sortiert nach dem Begriff in der Sprache der Seite, oben Sprungleiste der Anfangsbuchstaben, jeder Begriff mit eigenem Anker.
+import Base from '../layouts/Base.astro';
+import Badges from './Badges.astro';
+import { t, PAIRS, type Lang } from '../i18n';
+import { SITE } from '../config';
+import { TERMS, WISSEN, LEXIKON } from '../lib/wissen';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const L = (de: string, en: string, nl: string) => t(lang, de, en, nl);
+const locale = ({ de: 'de-DE', en: 'en-GB', nl: 'nl-NL' })[lang];
+const terms = [...TERMS].sort((a, b) => a.term[lang].localeCompare(b.term[lang], locale, { sensitivity: 'base' }));
+const letter = (s: string) => {
+  const ch = s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').charAt(0).toUpperCase();
+  return /[A-Z]/.test(ch) ? ch : '#';
+};
+const groups: [string, typeof terms][] = [];
+for (const x of terms) {
+  const k = letter(x.term[lang]);
+  const g = groups.find(([l]) => l === k);
+  g ? g[1].push(x) : groups.push([k, [x]]);
+}
+const title = L('Darts-Begriffe von A bis Z: das Lexikon', 'Darts glossary: terms from A to Z', 'Dartwoordenlijst: termen van A tot Z');
+const desc = L(`${terms.length} Darts-Begriffe kurz erklärt: Aufnahme, Average, Bogey, Checkout, Madhouse, Shanghai und mehr. Regeln nach dem PDC-Regelbuch.`,
+  `${terms.length} darts terms explained in a sentence or two: visit, average, bogey, checkout, madhouse, Shanghai and more. Rules as in the PDC rulebook.`,
+  `${terms.length} darttermen kort uitgelegd: beurt, gemiddelde, bogey, checkout, madhouse, Shanghai en meer. Regels volgens het PDC-reglement.`);
+const url = SITE + LEXIKON[lang];
+const jsonld = [{ '@context': 'https://schema.org', '@type': 'DefinedTermSet', name: title, description: desc, inLanguage: lang, url,
+  hasDefinedTerm: terms.map((x) => ({ '@type': 'DefinedTerm', name: x.term[lang], description: x.text[lang], url: url + '#' + x.id })) }];
+---
+<Base lang={lang} page="lexikon" jsonld={jsonld} title={`${title} | Dardo`} description={desc}>
+  <div class="gut"><div class="inner narrow wi" style="padding-block:18px 30px">
+    <nav class="crumb" aria-label={L('Brotkrumen', 'Breadcrumb', 'Kruimelpad')}><a href={PAIRS.home[lang]}>Dardo</a> › <a href={WISSEN[lang]}>{L('Wissen', 'Knowledge', 'Kennis')}</a> › {L('Lexikon', 'Glossary', 'Woordenlijst')}</nav>
+    <div class="page-head">
+      <h1>{L('Darts-Begriffe von A bis Z', 'Darts terms from A to Z', 'Darttermen van A tot Z')}</h1>
+      <p>{L('Was du am Board, im Verein und im TV hörst, kurz erklärt.', 'What you hear at the board, at the club and on TV, explained in brief.', 'Wat je aan het bord, bij de club en op tv hoort, kort uitgelegd.')}</p>
+    </div>
+    <nav class="wi-az" aria-label={L('Anfangsbuchstaben', 'Initial letters', 'Beginletters')}>{groups.map(([k]) => <a href={'#' + (k === '#' ? 'zahl' : k.toLowerCase())}>{k}</a>)}</nav>
+    {groups.map(([k, list]) => (
+      <section class="wi-group" id={k === '#' ? 'zahl' : k.toLowerCase()}>
+        <h2>{k}</h2>
+        <dl>{list.map((x) => <div class="wi-term" id={x.id}><dt>{x.term[lang]}</dt><dd>{x.text[lang]}</dd></div>)}</dl>
+      </section>
+    ))}
+    <div class="card app-card wi-app">
+      <b>{L('Das Lexikon gibt es auch in der App', 'The glossary is in the app too', 'De woordenlijst staat ook in de app')}</b>
+      <p>{L('Dazu 16 Kapitel Wissen mit Kurztests und Training für Checkouts von 2 bis 170.', 'Plus 16 knowledge chapters with quizzes and practice for checkouts from 2 to 170.', 'Plus 16 hoofdstukken kennis met quizzen en training voor uitgooien van 2 tot 170.')}</p>
+      <Badges lang={lang} />
+    </div>
+  </div></div>
+</Base>

@@ -1,0 +1,63 @@
+---
+// Board-Bild einer Wissen-Lektion wie in der App (BoardIllustration/LitBoard): echte Proportionen nach dem PDC-Regelbuch,
+// die wichtigen Felder hell mit Messing-Rand, der Rest abgedunkelt. Teile aus wissen.json:
+// "N20" ganzes Segment, "DRING"/"TRING" ganzer Ring, "T20"/"D16"/"S5"/"25"/"BULL" ein Feld. Ohne Teile ist alles hell.
+interface Props { parts: string[]; label: string }
+const { parts, label } = Astro.props;
+const ORDER = [20, 1, 18, 4, 13, 6, 10, 15, 2, 17, 3, 19, 7, 16, 11, 14, 9, 12, 5];
+// Radien in mm / 170 * 100 (Außenrand Doppel = 100), Zahlenring bis 120.
+const R = { bull: 6.35 / 1.7, outer: 15.9 / 1.7, tIn: 99 / 1.7, tOut: 107 / 1.7, dIn: 162 / 1.7, d: 100, num: 120 };
+const COL = { dark: '#17181B', light: '#CFC3A0', red: '#C22D3A', green: '#178C51', rim: '#101114', brass: '#ECD29A', wire: 'rgba(225,228,235,.32)' };
+type Region = { kind: 'S' | 'T' | 'D' | '25' | 'BULL'; n: number };
+const all = parts.length === 0;
+const lit = (r: Region) => all || parts.some((p) => {
+  if (p === 'DRING') return r.kind === 'D';
+  if (p === 'TRING') return r.kind === 'T';
+  if (p === 'BULL' || p === '25') return r.kind === p;
+  if (p[0] === 'N') return r.n === Number(p.slice(1)) && 'STD'.includes(r.kind);
+  return r.kind === p[0] && r.n === Number(p.slice(1));
+});
+const f = (x: number) => Math.round(x * 100) / 100;
+const pt = (r: number, a: number) => `${f(Math.cos((a * Math.PI) / 180) * r)} ${f(Math.sin((a * Math.PI) / 180) * r)}`;
+const sector = (r0: number, r1: number, a0: number, a1: number) =>
+  `M${pt(r1, a0)}A${f(r1)} ${f(r1)} 0 0 1 ${pt(r1, a1)}L${pt(r0, a1)}A${f(r0)} ${f(r0)} 0 0 0 ${pt(r0, a0)}Z`;
+const ring = (r0: number, r1: number) =>
+  `M${f(r1)} 0A${f(r1)} ${f(r1)} 0 1 1 ${-f(r1)} 0A${f(r1)} ${f(r1)} 0 1 1 ${f(r1)} 0ZM${f(r0)} 0A${f(r0)} ${f(r0)} 0 1 0 ${-f(r0)} 0A${f(r0)} ${f(r0)} 0 1 0 ${f(r0)} 0Z`;
+type Piece = { d: string; fill: string; on: boolean };
+const pieces: Piece[] = [];
+const nums: { n: number; x: number; y: number; on: boolean }[] = [];
+ORDER.forEach((n, i) => {
+  const a0 = i * 18 - 99, a1 = a0 + 18, dark = i % 2 === 0;
+  const single = dark ? COL.dark : COL.light, rc = dark ? COL.red : COL.green;
+  pieces.push({ d: sector(R.outer, R.tIn, a0, a1), fill: single, on: lit({ kind: 'S', n }) });
+  pieces.push({ d: sector(R.tIn, R.tOut, a0, a1), fill: rc, on: lit({ kind: 'T', n }) });
+  pieces.push({ d: sector(R.tOut, R.dIn, a0, a1), fill: single, on: lit({ kind: 'S', n }) });
+  pieces.push({ d: sector(R.dIn, R.d, a0, a1), fill: rc, on: lit({ kind: 'D', n }) });
+  const m = ((a0 + 9) * Math.PI) / 180;
+  nums.push({ n, x: f(Math.cos(m) * 110), y: f(Math.sin(m) * 110), on: lit({ kind: 'S', n }) || lit({ kind: 'T', n }) || lit({ kind: 'D', n }) });
+});
+pieces.push({ d: ring(R.bull, R.outer), fill: COL.green, on: lit({ kind: '25', n: 25 }) });
+pieces.push({ d: `M${f(R.bull)} 0A${f(R.bull)} ${f(R.bull)} 0 1 1 ${-f(R.bull)} 0A${f(R.bull)} ${f(R.bull)} 0 1 1 ${f(R.bull)} 0Z`, fill: COL.red, on: lit({ kind: 'BULL', n: 50 }) });
+const spokes = Array.from({ length: 20 }, (_, i) => `M${pt(R.outer, i * 18 - 99)}L${pt(R.d, i * 18 - 99)}`).join('');
+const uid = 'b' + Math.random().toString(36).slice(2, 8);
+---
+<svg class="lit-board" viewBox="-120 -120 240 240" role="img" aria-label={label}>
+  <defs>
+    <radialGradient id={uid + 'g'} cx="0" cy="-120" r="216" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color={COL.brass} stop-opacity=".16" /><stop offset="1" stop-color={COL.brass} stop-opacity="0" /></radialGradient>
+    <linearGradient id={uid + 'r'} x1="0" y1="-120" x2="0" y2="120" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ECD29A" /><stop offset=".55" stop-color="#C9A35B" /><stop offset="1" stop-color="#8A6A2C" /></linearGradient>
+  </defs>
+  <circle r="120" fill={COL.rim} />
+  <circle r="100" fill="#000" />
+  {pieces.map((p) => <path d={p.d} fill={p.fill} fill-opacity={p.on ? 1 : 0.2} fill-rule="evenodd" />)}
+  <circle r="101" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="2" />
+  <g fill="none" stroke={COL.wire} stroke-width=".4">
+    {[R.bull, R.outer, R.tIn, R.tOut, R.dIn, R.d].map((r) => <circle r={f(r)} />)}
+    <path d={spokes} />
+  </g>
+  {!all && pieces.filter((p) => p.on).map((p) => <path d={p.d} fill={COL.brass} fill-opacity=".22" stroke={COL.brass} stroke-width="1.1" fill-rule="evenodd" />)}
+  <g text-anchor="middle" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Rounded', 'Segoe UI', Roboto, sans-serif" font-size="10">
+    {nums.map((t) => <text x={t.x} y={t.y} fill="#fff" fill-opacity={t.on ? 0.95 : 0.3} font-weight={t.on && !all ? 800 : 600}>{t.n}</text>)}
+  </g>
+  <circle r="120" fill={`url(#${uid}g)`} />
+  <circle r="117.6" fill="none" stroke={`url(#${uid}r)`} stroke-width="4.8" />
+</svg>

@@ -1,0 +1,61 @@
+---
+// Übersicht Wissen: /wissen/, /en/knowledge/, /nl/kennis/. Drei Stufen wie in der App, je Kapitel eine Kachel, dazu das Lexikon.
+import Base from '../layouts/Base.astro';
+import Badges from './Badges.astro';
+import { t, PAIRS, type Lang } from '../i18n';
+import { SITE } from '../config';
+import { CHAPTERS, LEVELS, TERMS, WISSEN, LEXIKON, chapterPath } from '../lib/wissen';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const L = (de: string, en: string, nl: string) => t(lang, de, en, nl);
+const lessons = CHAPTERS.reduce((s, c) => s + c.lessons.length, 0);
+const title = L('Darts lernen: Regeln, Technik, Training und Finishes', 'Learn darts: rules, technique, practice and finishes', 'Darten leren: regels, techniek, training en finishes');
+const desc = L(`Darts-Wissen gratis: ${CHAPTERS.length} Kapitel mit ${lessons} kurzen Lektionen, von Dartpfeil und Dartscheibe über Regeln und Training bis zum Profi-Darts. Jede Regel mit Warum.`,
+  `Free darts knowledge: ${CHAPTERS.length} chapters with ${lessons} short lessons, from darts and dartboard to rules, practice and pro darts. Every rule with the why.`,
+  `Gratis dartkennis: ${CHAPTERS.length} hoofdstukken met ${lessons} korte lessen, van pijl en dartbord tot regels, training en profdarten. Elke regel met het waarom.`);
+const ICON = {
+  basics: '<path d="M13.6 2.4C7 2.4 3 5.6 3 10.2c0 1.2.3 2.2.8 3l1-1.1C5.9 9.6 8 7.6 10.6 6.2 8.4 7.9 6.6 10 5.4 12.8c.8.5 1.8.8 2.9.8 4.1 0 5.9-4.4 5.3-11.2z" fill="currentColor"/>',
+  advanced: '<path d="M8.4 1.3c.4 2.2-.6 3.4-1.7 4.6C5.6 7.1 4.4 8.4 4.4 10.4a3.6 3.6 0 0 0 7.2.3c.2-1.8-.6-3-1.1-3.7.1 1.1-.3 1.9-1 2.3.4-2.6-.1-5.6-1.1-8z" fill="currentColor"/>',
+  pro: '<path d="M2 5.2l3.2 2.4L8 3.2l2.8 4.4L14 5.2l-1.2 7H3.2zM3.2 13.4h9.6" fill="currentColor" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/>',
+} as Record<string, string>;
+const jsonld = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description: desc, inLanguage: lang, url: SITE + WISSEN[lang],
+  hasPart: CHAPTERS.map((c) => ({ '@type': 'Article', name: c.title[lang], url: SITE + chapterPath(c, lang) })) }];
+---
+<Base lang={lang} page="wissen" jsonld={jsonld} title={`${title} | Dardo`} description={desc}>
+  <div class="gut"><div class="inner narrow wi" style="padding-block:18px 30px">
+    <nav class="crumb" aria-label={L('Brotkrumen', 'Breadcrumb', 'Kruimelpad')}><a href={PAIRS.home[lang]}>Dardo</a> › {L('Wissen', 'Knowledge', 'Kennis')}</nav>
+    <div class="page-head">
+      <h1>{L('Darts lernen: das ganze Wissen, gratis', 'Learn darts: everything you need, free', 'Darten leren: alle kennis, gratis')}</h1>
+      <p>{L(`${CHAPTERS.length} Kapitel von den Grundlagen bis zum Profi. Kurz erklärt, jede Regel mit Warum, nach den DRA-Regeln, nach denen auch die PDC spielt.`,
+            `${CHAPTERS.length} chapters from the basics to the pros. Short, every rule with the why, based on the DRA rules the PDC plays by.`,
+            `${CHAPTERS.length} hoofdstukken van de basis tot de profs. Kort uitgelegd, elke regel met het waarom, volgens de DRA-regels waarmee ook de PDC speelt.`)}</p>
+    </div>
+    {LEVELS.map((lv) => (
+      <section class="wi-level">
+        <h2><span class="wi-lv-ico" aria-hidden="true"><svg viewBox="0 0 16 16" set:html={ICON[lv.id]} /></span>{lv.title[lang]}</h2>
+        <ul class="quick wi-list">
+          {CHAPTERS.filter((c) => c.level === lv.id).map((c) => (
+            <li><a class="tile qk wi-ch" href={chapterPath(c, lang)}>
+              <span class="wi-no" aria-hidden="true">{c.number}</span>
+              <span class="qt"><b>{c.title[lang]}</b><span>{c.subtitle[lang]}</span></span>
+              <span class="arr" aria-hidden="true">›</span>
+            </a></li>
+          ))}
+        </ul>
+      </section>
+    ))}
+    <section class="wi-level">
+      <h2>{L('Lexikon', 'Glossary', 'Woordenlijst')}</h2>
+      <ul class="quick wi-list"><li><a class="tile qk wi-ch" href={LEXIKON[lang]}>
+        <span class="wi-no" aria-hidden="true">A–Z</span>
+        <span class="qt"><b>{L('Darts-Begriffe von A bis Z', 'Darts terms from A to Z', 'Darttermen van A tot Z')}</b><span>{L(`${TERMS.length} Begriffe kurz erklärt`, `${TERMS.length} terms in a sentence or two`, `${TERMS.length} termen kort uitgelegd`)}</span></span>
+        <span class="arr" aria-hidden="true">›</span>
+      </a></li></ul>
+    </section>
+    <div class="card app-card wi-app">
+      <b>{L('Alles auch in der App, mit Kurztests', 'All of it in the app too, with quizzes', 'Alles ook in de app, met quizzen')}</b>
+      <p>{L('In Dardo liest du jedes Kapitel Karte für Karte und prüfst dich mit einem Kurztest. Wissen ist dort gratis.', 'In Dardo you read each chapter card by card and test yourself with a quiz. Knowledge is free there.', 'In Dardo lees je elk hoofdstuk kaart voor kaart en test je jezelf met een quiz. Kennis is daar gratis.')}</p>
+      <Badges lang={lang} />
+    </div>
+  </div></div>
+</Base>

@@ -9,6 +9,8 @@ export const PAIRS: Record<string, Trio> = {
   home: { de: '/', en: '/en/', nl: '/nl/' },
   table: { de: '/checkout-tabelle/', en: '/en/checkout-chart/', nl: '/nl/uitgooitabel/' },
   list: { de: '/checkout-liste/', en: '/en/checkout-list/', nl: '/nl/uitgooilijst/' },
+  wissen: { de: '/wissen/', en: '/en/knowledge/', nl: '/nl/kennis/' },
+  lexikon: { de: '/wissen/lexikon/', en: '/en/knowledge/glossary/', nl: '/nl/kennis/woordenlijst/' },
   help: { de: '/hilfe/', en: '/hilfe/#en', nl: '/hilfe/#en' },
   privacy: { de: '/datenschutz/', en: '/datenschutz/#en', nl: '/datenschutz/#en' },
   imprint: { de: '/impressum/', en: '/impressum/#en', nl: '/impressum/#en' },

@@ -353,3 +353,57 @@ button.row:hover { border-color: rgba(201,163,91,.45); }
 @media (hover: hover) { .row.lnk:hover .n { color: var(--brass); } }
 .row.lnk:focus-within { outline: 3px solid var(--brass); outline-offset: 2px; }
 .row.lnk .n a:focus-visible { outline: none; }
+
+/* Wissen (Kapitel, Übersicht, Lexikon): Texte wie im Reiter Wissen der App. */
+.wi-kick { margin: 10px 0 0; }
+.wi .page-head h1 { margin-top: 4px; }
+.wi-goal b, .wi-why-h { display: flex; align-items: center; gap: 6px; font-size: 13.5px; font-weight: 700; letter-spacing: .02em; color: var(--brass); }
+.wi-goal { background: var(--high); }
+.wi-goal p { margin: 4px 0 0; color: var(--text); font-size: 16.5px; }
+.wi-toc { margin: 18px 0 6px; }
+.wi-toc ol { margin: 0; padding: 0; list-style: none; counter-reset: wi; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 2px 18px; }
+.wi-toc li { counter-increment: wi; display: flex; gap: 10px; align-items: baseline; }
+.wi-toc li::before { content: counter(wi); flex: none; width: 22px; color: var(--t60); font-size: 14px; font-variant-numeric: tabular-nums; text-align: right; }
+.wi-toc a { color: var(--text); text-decoration: none; padding-block: 7px; font-size: 15.5px; }
+.wi-toc a:hover { color: var(--brass); }
+.wi-lesson { padding-top: 22px; margin-top: 22px; border-top: 1px solid var(--line); scroll-margin-top: 12px; }
+.wi-lesson h2, .wi-sum h2 { font-family: var(--display); font-size: 23px; line-height: 1.2; margin: 0 0 10px; text-wrap: balance; }
+.wi-body { margin: 0 0 12px; font-size: 18px; line-height: 1.5; }
+.wi-why { background: var(--high); border-radius: 14px; padding: 14px 16px; box-shadow: var(--edge); }
+.wi-why-h svg { width: 16px; height: 16px; }
+.wi-why-h { color: var(--t72); }
+.wi-why-h svg { color: var(--brass); }
+.wi-why p { margin: 6px 0 0; color: var(--t72); font-size: 16px; }
+.wi-boards { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px 14px; margin: 4px 0 16px; }
+.wi-boards.one { grid-template-columns: minmax(0, 270px); justify-content: center; }
+.wi-boards figure { margin: 0; text-align: center; }
+.lit-board { display: block; width: 100%; height: auto; max-width: 270px; margin: 0 auto; }
+.wi-boards figcaption { margin-top: 8px; font-size: 14.5px; font-weight: 600; line-height: 1.35; text-wrap: balance; }
+.wi-sum { margin-top: 28px; }
+.wi-sum h2 { color: var(--brass); }
+.wi-sum ul { margin: 0; padding-left: 20px; }
+.wi-sum li { margin-bottom: 8px; font-size: 16.5px; }
+.wi-sum li::marker { color: var(--brass); }
+.wi-more { margin: 18px 0 0; color: var(--t72); font-size: 15.5px; }
+.wi-app { margin-top: 20px; }
+.wi-app .stores-in { margin-top: 4px; }
+.wi-nav { gap: 12px; }
+.wi-nav a { max-width: 40%; }
+.wi-nav a:nth-child(2) { text-align: center; }
+.wi-nav a:last-child { text-align: right; }
+.wi-level { margin-top: 22px; }
+.wi-level h2 { display: flex; align-items: center; gap: 10px; font-family: var(--display); font-size: 22px; margin: 0 0 10px; }
+.wi-lv-ico { width: 30px; height: 30px; border-radius: 50%; border: 1.5px solid var(--brass); color: var(--brass); display: grid; place-items: center; }
+.wi-lv-ico svg { width: 15px; height: 15px; }
+.wi-list { margin: 0; }
+.tile.qk.wi-ch { grid-template-columns: 34px minmax(0, 1fr) auto; }
+.tile .wi-no, .wi-no { position: relative; z-index: 1; width: 34px; height: 34px; border-radius: 50%; background: var(--high); display: grid; place-items: center; font-weight: 700; font-size: 14px; color: var(--t72); font-variant-numeric: tabular-nums; }
+.wi-az { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 10px; }
+.wi-az a { min-width: 38px; text-align: center; padding: 9px 0; border-radius: 10px; background: var(--card); color: var(--text); text-decoration: none; font-weight: 700; box-shadow: var(--edge); }
+.wi-group { scroll-margin-top: 12px; }
+.wi-group h2 { font-family: var(--display); font-size: 22px; color: var(--brass); margin: 22px 0 6px; }
+.wi-group dl { margin: 0; display: grid; gap: 8px; }
+.wi-term { background: var(--card); border-radius: 12px; padding: 12px 14px; box-shadow: inset 0 1px 0 rgba(255,255,255,.12); scroll-margin-top: 12px; }
+.wi-term:target { outline: 2px solid var(--brass); }
+.wi-term dt { font-weight: 700; }
+.wi-term dd { margin: 3px 0 0; color: var(--t72); font-size: 15.5px; }

@@ -1,10 +1,12 @@
 // Dardo-Website: reine statische Seiten, ohne Skripte von fremden Servern, ohne Cookies.
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import { SLUG, WISSEN, LEXIKON } from './src/lib/wissen-adressen.mjs';
 
 const SITE = 'https://dardoapp.com';
 // Seiten in drei Sprachen wie in src/i18n.ts (nur Seiten mit eigener Adresse je Sprache).
-const PAIRS = [['/', '/en/', '/nl/'], ['/checkout-tabelle/', '/en/checkout-chart/', '/nl/uitgooitabel/'], ['/checkout-liste/', '/en/checkout-list/', '/nl/uitgooilijst/']];
+const PAIRS = [['/', '/en/', '/nl/'], [WISSEN.de, WISSEN.en, WISSEN.nl], [LEXIKON.de, LEXIKON.en, LEXIKON.nl],
+  ...Object.values(SLUG).map((s) => [WISSEN.de + s.de + '/', WISSEN.en + s.en + '/', WISSEN.nl + s.nl + '/']), ['/checkout-tabelle/', '/en/checkout-chart/', '/nl/uitgooitabel/'], ['/checkout-liste/', '/en/checkout-list/', '/nl/uitgooilijst/']];
 
 export default defineConfig({
   site: SITE,
